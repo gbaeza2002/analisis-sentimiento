@@ -7,6 +7,8 @@ import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt
 import pickle
+import os
+from pathlib import Path
 from sklearn.model_selection import train_test_split
 from tensorflow.keras.preprocessing.text import Tokenizer
 from tensorflow.keras.preprocessing.sequence import pad_sequences
@@ -24,7 +26,16 @@ print("=" * 60)
 print("1. CARGANDO DATASET LIMPIO")
 print("=" * 60)
 
-df = pd.read_csv('transporte_santiago_clean.csv')
+# Obtener la ruta del directorio del script
+script_dir = Path(__file__).parent
+csv_path = script_dir / 'transporte_santiago_clean.csv'
+
+# Intentar cargar el CSV desde la ruta del script
+if csv_path.exists():
+    df = pd.read_csv(csv_path)
+else:
+    # Si no existe, intentar desde el directorio actual
+    df = pd.read_csv('transporte_santiago_clean.csv')
 print(f"Dataset cargado exitosamente: {df.shape}")
 print(f"\nPrimeras filas del dataset:")
 print(df.head())
@@ -146,7 +157,7 @@ early_stopping = EarlyStopping(
 )
 
 checkpoint = ModelCheckpoint(
-    'mejor_modelo.h5',
+    str(script_dir / 'mejor_modelo.h5'),
     monitor='val_accuracy',
     save_best_only=True,
     verbose=1
@@ -188,7 +199,7 @@ plt.legend()
 plt.grid(True, alpha=0.3)
 
 plt.tight_layout()
-plt.savefig('metricas_entrenamiento.png', dpi=300, bbox_inches='tight')
+plt.savefig(str(script_dir / 'metricas_entrenamiento.png'), dpi=300, bbox_inches='tight')
 print("✓ Gráfico guardado: metricas_entrenamiento.png")
 plt.show()
 
@@ -229,18 +240,18 @@ plt.title('Matriz de Confusión', fontsize=14, fontweight='bold')
 plt.ylabel('Etiqueta Real')
 plt.xlabel('Etiqueta Predicha')
 plt.tight_layout()
-plt.savefig('matriz_confusion.png', dpi=300, bbox_inches='tight')
+plt.savefig(str(script_dir / 'matriz_confusion.png'), dpi=300, bbox_inches='tight')
 print("✓ Gráfico guardado: matriz_confusion.png")
 plt.show()
 
 # Guardar el modelo completo
 print("\n6.4 Guardando modelo...")
-modelo.save('modelo_sentimientos.h5')
+modelo.save(str(script_dir / 'modelo_sentimientos.h5'))
 print("✓ Modelo guardado: modelo_sentimientos.h5")
 
 # Guardar el tokenizer con pickle
 print("\n6.5 Guardando tokenizer con pickle...")
-with open('tokenizer.pkl', 'wb') as file:
+with open(str(script_dir / 'tokenizer.pkl'), 'wb') as file:
     pickle.dump(tokenizer, file)
 print("✓ Tokenizer guardado: tokenizer.pkl")
 
@@ -253,7 +264,7 @@ config = {
     'etiquetas_nombres': etiquetas_nombres
 }
 
-with open('config.pkl', 'wb') as file:
+with open(str(script_dir / 'config.pkl'), 'wb') as file:
     pickle.dump(config, file)
 print("✓ Configuración guardada: config.pkl")
 
