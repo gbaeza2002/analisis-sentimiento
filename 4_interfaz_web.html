@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Análisis de Sentimientos - Transporte Santiago</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            max-width: 800px;
+            width: 100%;
+            padding: 40px;
+            animation: fadeIn 0.5s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .header h1 {
+            color: #667eea;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        .header p {
+            color: #666;
+            font-size: 1.1em;
+        }
+
+        .icon {
+            font-size: 3em;
+            margin-bottom: 20px;
+        }
+
+        .input-section {
+            margin-bottom: 30px;
+        }
+
+        label {
+            display: block;
+            color: #333;
+            font-weight: 600;
+            margin-bottom: 10px;
+            font-size: 1.1em;
+        }
+
+        textarea {
+            width: 100%;
+            padding: 15px;
+            border: 2px solid #e0e0e0;
+            border-radius: 10px;
+            font-size: 1em;
+            font-family: inherit;
+            resize: vertical;
+            min-height: 120px;
+            transition: border-color 0.3s ease;
+        }
+
+        textarea:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+
+        .button-container {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+
+        button {
+            flex: 1;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 10px;
+            font-size: 1.1em;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .btn-analyze {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+
+        .btn-analyze:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(102, 126, 234, 0.4);
+        }
+
+        .btn-analyze:disabled {
+            background: #ccc;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        .btn-clear {
+            background: #f5f5f5;
+            color: #666;
+        }
+
+        .btn-clear:hover {
+            background: #e0e0e0;
+        }
+
+        .loading {
+            text-align: center;
+            padding: 20px;
+            display: none;
+        }
+
+        .spinner {
+            border: 4px solid #f3f3f3;
+            border-top: 4px solid #667eea;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            animation: spin 1s linear infinite;
+            margin: 0 auto 10px;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .result-container {
+            display: none;
+            animation: slideIn 0.5s ease-out;
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateX(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        .result-card {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            padding: 25px;
+            border-radius: 15px;
+            margin-bottom: 20px;
+        }
+
+        .sentiment-badge {
+            display: inline-block;
+            padding: 10px 25px;
+            border-radius: 25px;
+            font-size: 1.3em;
+            font-weight: 700;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .sentiment-positivo {
+            background: #10b981;
+            color: white;
+        }
+
+        .sentiment-negativo {
+            background: #ef4444;
+            color: white;
+        }
+
+        .sentiment-neutro {
+            background: #f59e0b;
+            color: white;
+        }
+
+        .confidence {
+            font-size: 1.2em;
+            color: #333;
+            margin-bottom: 20px;
+        }
+
+        .confidence strong {
+            color: #667eea;
+        }
+
+        .probabilities {
+            margin-top: 20px;
+        }
+
+        .probabilities h3 {
+            color: #333;
+            margin-bottom: 15px;
+            font-size: 1.2em;
+        }
+
+        .prob-bar {
+            margin-bottom: 15px;
+        }
+
+        .prob-label {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 5px;
+            font-weight: 600;
+            color: #555;
+        }
+
+        .prob-bar-container {
+            background: #e0e0e0;
+            border-radius: 10px;
+            height: 25px;
+            overflow: hidden;
+        }
+
+        .prob-bar-fill {
+            height: 100%;
+            border-radius: 10px;
+            transition: width 0.5s ease;
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            padding-right: 10px;
+            color: white;
+            font-weight: 600;
+            font-size: 0.9em;
+        }
+
+        .prob-positivo {
+            background: linear-gradient(90deg, #10b981 0%, #059669 100%);
+        }
+
+        .prob-negativo {
+            background: linear-gradient(90deg, #ef4444 0%, #dc2626 100%);
+        }
+
+        .prob-neutro {
+            background: linear-gradient(90deg, #f59e0b 0%, #d97706 100%);
+        }
+
+        .examples {
+            margin-top: 30px;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 10px;
+        }
+
+        .examples h3 {
+            color: #333;
+            margin-bottom: 15px;
+        }
+
+        .example-btn {
+            display: inline-block;
+            margin: 5px;
+            padding: 8px 15px;
+            background: white;
+            border: 2px solid #667eea;
+            color: #667eea;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 0.9em;
+            transition: all 0.3s ease;
+        }
+
+        .example-btn:hover {
+            background: #667eea;
+            color: white;
+        }
+
+        .error-message {
+            background: #fee2e2;
+            border: 2px solid #ef4444;
+            color: #dc2626;
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            display: none;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 2px solid #e0e0e0;
+            color: #666;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 20px;
+            }
+
+            .header h1 {
+                font-size: 1.8em;
+            }
+
+            .button-container {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <div class="icon">🚇</div>
+            <h1>Análisis de Sentimientos</h1>
+            <p>Transporte Público de Santiago</p>
+        </div>
+
+        <!-- Error Message -->
+        <div class="error-message" id="errorMessage"></div>
+
+        <!-- Input Section -->
+        <div class="input-section">
+            <label for="reviewText">Ingresa tu reseña del transporte:</label>
+            <textarea 
+                id="reviewText" 
+                placeholder="Ejemplo: El metro estaba limpio y llegó a tiempo. El conductor fue muy amable..."
+            ></textarea>
+        </div>
+
+        <!-- Buttons -->
+        <div class="button-container">
+            <button class="btn-analyze" id="analyzeBtn" onclick="analyzeReview()">
+                🔍 Analizar Sentimiento
+            </button>
+            <button class="btn-clear" onclick="clearForm()">
+                🗑️ Limpiar
+            </button>
+        </div>
+
+        <!-- Loading -->
+        <div class="loading" id="loading">
+            <div class="spinner"></div>
+            <p>Analizando sentimiento...</p>
+        </div>
+
+        <!-- Results -->
+        <div class="result-container" id="resultContainer">
+            <div class="result-card">
+                <div>
+                    <span class="sentiment-badge" id="sentimentBadge"></span>
+                </div>
+                <div class="confidence">
+                    Confianza: <strong id="confidence"></strong>
+                </div>
+
+                <div class="probabilities">
+                    <h3>📊 Distribución de Probabilidades</h3>
+                    
+                    <div class="prob-bar">
+                        <div class="prob-label">
+                            <span>😊 Positivo</span>
+                            <span id="probPositivoText"></span>
+                        </div>
+                        <div class="prob-bar-container">
+                            <div class="prob-bar-fill prob-positivo" id="probPositivo"></div>
+                        </div>
+                    </div>
+
+                    <div class="prob-bar">
+                        <div class="prob-label">
+                            <span>😐 Neutro</span>
+                            <span id="probNeutroText"></span>
+                        </div>
+                        <div class="prob-bar-container">
+                            <div class="prob-bar-fill prob-neutro" id="probNeutro"></div>
+                        </div>
+                    </div>
+
+                    <div class="prob-bar">
+                        <div class="prob-label">
+                            <span>😞 Negativo</span>
+                            <span id="probNegativoText"></span>
+                        </div>
+                        <div class="prob-bar-container">
+                            <div class="prob-bar-fill prob-negativo" id="probNegativo"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Examples -->
+        <div class="examples">
+            <h3>💡 Ejemplos de reseñas:</h3>
+            <button class="example-btn" onclick="setExample(0)">Viaje excelente</button>
+            <button class="example-btn" onclick="setExample(1)">Experiencia regular</button>
+            <button class="example-btn" onclick="setExample(2)">Muy mala experiencia</button>
+            <button class="example-btn" onclick="setExample(3)">Retraso menor</button>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <p>🤖 Powered by Deep Learning | TensorFlow & Flask</p>
+        </div>
+    </div>
+
+    <script>
+        // Configuración de la API
+        const API_URL = 'http://localhost:5000/predict';
+
+        // Ejemplos de reseñas
+        const examples = [
+            "El metro estaba limpio y llegó a tiempo. El conductor fue muy amable y el aire acondicionado funcionaba perfecto. Recomiendo esta ruta.",
+            "El viaje fue normal, no hubo mayores novedades. Me tocó ir de pie parte del trayecto.",
+            "Pésimo servicio, el bus se saltó la parada, mucha aglomeración y el chofer manejaba muy brusco. Deberían mejorar el servicio.",
+            "Hubo un leve retraso pero el bus llegó. La señalética estaba clara."
+        ];
+
+        // Función principal para analizar la reseña
+        async function analyzeReview() {
+            const reviewText = document.getElementById('reviewText').value.trim();
+            
+            // Validar que el texto no esté vacío
+            if (reviewText === '') {
+                showError('Por favor, ingresa una reseña antes de analizar.');
+                return;
+            }
+
+            // Ocultar elementos
+            hideError();
+            hideResults();
+            showLoading();
+            disableButton();
+
+            try {
+                // Hacer la petición al API
+                const response = await fetch(API_URL, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({ texto: reviewText })
+                });
+
+                // Verificar si la respuesta es exitosa
+                if (!response.ok) {
+                    throw new Error('Error en la comunicación con el servidor');
+                }
+
+                const data = await response.json();
+
+                // Verificar si hay error en la respuesta
+                if (data.error) {
+                    throw new Error(data.error);
+                }
+
+                // Mostrar resultados
+                displayResults(data);
+
+            } catch (error) {
+                console.error('Error:', error);
+                showError(`Error: ${error.message}. Asegúrate de que el servidor Flask esté corriendo.`);
+            } finally {
+                hideLoading();
+                enableButton();
+            }
+        }
+
+        // Mostrar los resultados
+        function displayResults(data) {
+            const sentimiento = data.sentimiento;
+            const confianza = data.confianza;
+            const probabilidades = data.probabilidades;
+
+            // Badge de sentimiento
+            const badge = document.getElementById('sentimentBadge');
+            badge.textContent = sentimiento;
+            badge.className = 'sentiment-badge sentiment-' + sentimiento.toLowerCase();
+
+            // Confianza
+            document.getElementById('confidence').textContent = (confianza * 100).toFixed(2) + '%';
+
+            // Probabilidades
+            updateProbabilityBar('probPositivo', 'probPositivoText', probabilidades.Positivo);
+            updateProbabilityBar('probNeutro', 'probNeutroText', probabilidades.Neutro);
+            updateProbabilityBar('probNegativo', 'probNegativoText', probabilidades.Negativo);
+
+            // Mostrar contenedor de resultados
+            showResults();
+        }
+
+        // Actualizar barra de probabilidad
+        function updateProbabilityBar(barId, textId, value) {
+            const percentage = (value * 100).toFixed(1);
+            const bar = document.getElementById(barId);
+            const text = document.getElementById(textId);
+            
+            bar.style.width = percentage + '%';
+            bar.textContent = percentage + '%';
+            text.textContent = percentage + '%';
+        }
+
+        // Funciones de UI
+        function showLoading() {
+            document.getElementById('loading').style.display = 'block';
+        }
+
+        function hideLoading() {
+            document.getElementById('loading').style.display = 'none';
+        }
+
+        function showResults() {
+            document.getElementById('resultContainer').style.display = 'block';
+        }
+
+        function hideResults() {
+            document.getElementById('resultContainer').style.display = 'none';
+        }
+
+        function showError(message) {
+            const errorDiv = document.getElementById('errorMessage');
+            errorDiv.textContent = message;
+            errorDiv.style.display = 'block';
+        }
+
+        function hideError() {
+            document.getElementById('errorMessage').style.display = 'none';
+        }
+
+        function disableButton() {
+            const btn = document.getElementById('analyzeBtn');
+            btn.disabled = true;
+            btn.textContent = '⏳ Analizando...';
+        }
+
+        function enableButton() {
+            const btn = document.getElementById('analyzeBtn');
+            btn.disabled = false;
+            btn.textContent = '🔍 Analizar Sentimiento';
+        }
+
+        // Limpiar formulario
+        function clearForm() {
+            document.getElementById('reviewText').value = '';
+            hideResults();
+            hideError();
+        }
+
+        // Cargar ejemplo
+        function setExample(index) {
+            document.getElementById('reviewText').value = examples[index];
+            hideResults();
+            hideError();
+        }
+
+        // Permitir envío con Enter + Ctrl
+        document.getElementById('reviewText').addEventListener('keydown', function(event) {
+            if (event.ctrlKey && event.key === 'Enter') {
+                analyzeReview();
+            }
+        });
+
+        // Mensaje de bienvenida en consola
+        console.log('%c🚇 Análisis de Sentimientos - Transporte Santiago', 'font-size: 20px; color: #667eea; font-weight: bold;');
+        console.log('%cAPI URL: ' + API_URL, 'font-size: 12px; color: #666;');
+    </script>
+</body>
+</html>
+

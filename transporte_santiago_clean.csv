@@ -1,0 +1,955 @@
+id,fecha,medio_transporte,empresa_bus,linea_metro,barrio,review_text,rating,tiempo_espera_min,duracion_viaje_min,likes,respuestas,satisfaccion
+e109c0a0,2024-05-20 18:29:00,Metrotren,No especificado,No especificado,Huechuraba,"Viajé por bus interurbano, en noche con clima soleado, el bus llegó a tiempo",4.0,9,38,7,0,Positivo
+4766d047,2025-04-09 19:05:00,Bus Interurbano,Alsacia,No especificado,Recoleta,"Tomé trolebús en puente alto, en noche con clima lluvia, la señalética estaba clara",5.0,4,28,1,1,Positivo
+90dc111f,2024-09-12 03:30:00,Metro,No especificado,L2,Pedro Aguirre Cerda,"Tomé bus interurbano en maipú, el bus se saltó la parada, deberían mejorar el servicio",1.0,14,18,4,1,Negativo
+b1442305,2024-05-09 18:30:00,Bus Interurbano,Redbus,No especificado,Renca,La aplicación funcionó perfecto,5.0,0,20,8,0,Positivo
+0c540bfc,2024-06-21 21:53:00,Metro,No especificado,L3,Providencia,"Tomé trolebús en renca, en noche con clima lluvia, no hubo novedades",3.0,12,22,6,1,Neutro
+77ea8e4f,2024-10-07 23:11:00,Red Bus,Stp,No especificado,Puente Alto,"Tomé red bus en san bernardo, en mediodía con clima lluvia, la señalética estaba clara, recomiendo la ruta",4.0,13,32,3,2,Positivo
+9a89faa9,2024-08-02 16:42:00,Bus Interurbano,Stp,No especificado,Las Condes,"Tomé trolebús en la pintana, el aire acondicionado estaba adecuado, recomiendo la ruta",5.0,15,37,11,1,Positivo
+a09fc9d0,2024-05-12 08:27:00,Trolebús,No especificado,No especificado,Lo Barnechea,"Tomé metro en la florida, en mediodía con clima soleado, me tocó ir de pie parte del trayecto",3.0,16,33,8,1,Neutro
+f3013a22,2024-03-24 01:09:00,Metrotren,No especificado,No especificado,Cerrillos,"Tomé trolebús en huechuraba, en hora punta mañana con clima lluvia, mucha aglomeración",2.0,20,53,4,1,Negativo
+6f98f48d,2025-06-27 02:20:00,Metrotren,No especificado,No especificado,Pedro Aguirre Cerda,"Tomé trolebús en providencia, mucha aglomeración, deberían mejorar el servicio",1.0,23,47,7,0,Negativo
+d7a8624d,2024-11-05 15:27:00,Bus Interurbano,Stp,No especificado,Pedro Aguirre Cerda,"Viajé por metrotren, cambio de andén de último minuto",3.0,11,35,9,0,Neutro
+84b4e1ca,2024-06-24 10:26:00,Bus Interurbano,Subus,No especificado,Peñalolén,"Tomé bus interurbano en recoleta, en mediodía con clima viento, el conductor fue amable, recomiendo la ruta",4.0,5,25,0,1,Positivo
+126dbf05,2024-05-14 11:13:00,Trolebús,No especificado,No especificado,San Miguel,"Viajé por bus interurbano, sistema de pago falló",2.0,14,31,0,1,Negativo
+69d3bed2,2025-02-02 11:07:00,Red Bus,Alsacia,No especificado,La Pintana,"Tomé red bus en las condes, hubo fiscalización",3.0,15,23,9,1,Neutro
+5f118084,2024-03-20 18:55:00,Trolebús,No especificado,No especificado,Providencia,"Viajé por metrotren, cambio de andén de último minuto",3.0,12,38,5,0,Neutro
+df03a9bf,2024-03-27 10:00:00,Red Bus,Alsacia,No especificado,Conchalí,"Viajé por trolebús, el bus se saltó la parada",1.0,18,29,2,0,Negativo
+28038835,2025-03-06 13:28:00,Bus Interurbano,Stp,No especificado,Estación Central,"Viajé por trolebús, demora excesiva",1.0,13,26,3,0,Negativo
+8a9e8610,2024-01-03 01:05:00,Trolebús,No especificado,No especificado,Cerrillos,"Ruidos molestos, deberían mejorar el servicio",1.0,19,40,1,0,Negativo
+220bb56c,2024-02-04 06:43:00,Red Bus,Subus,No especificado,San Bernardo,"Tomé metrotren en macul, mal olor en el vagón",2.0,10,14,7,2,Negativo
+9e19df05,2024-02-01 14:28:00,Trolebús,No especificado,No especificado,Lo Barnechea,"Viajé por bus interurbano, el metro estaba limpio",4.0,0,26,9,1,Positivo
+101c5555,2025-01-06 22:00:00,Red Bus,Metbus,No especificado,La Florida,"Viajé por metrotren, el chofer manejaba brusco",1.0,14,26,14,0,Negativo
+8d1ea9d2,2024-11-06 04:02:00,Bus Interurbano,Stp,No especificado,Maipú,"Viajé por trolebús, hubo fiscalización",3.0,16,32,7,0,Neutro
+014057f2,2025-02-14 02:07:00,Metrotren,No especificado,No especificado,Santiago Centro,"Viajé por red bus, en hora punta mañana con clima lluvia, el bus se saltó la parada",1.0,14,32,5,0,Negativo
+bb7a9143,2025-05-20 12:46:00,Red Bus,Metbus,No especificado,Ñuñoa,"Viajé por metro, en hora punta mañana con clima nublado, no hubo novedades",3.0,22,32,7,1,Neutro
+78a50aa3,2024-03-07 02:25:00,Trolebús,No especificado,No especificado,Independencia,"Viajé por metrotren, la señalética estaba clara",4.0,5,32,4,0,Positivo
+892777fd,2025-06-02 08:06:00,Trolebús,No especificado,No especificado,San Miguel,"Viajé por metrotren, en mediodía con clima nublado, ruidos molestos, deberían mejorar el servicio",1.0,23,27,5,2,Negativo
+6365aee4,2024-07-11 07:03:00,Metro,No especificado,L4A,Maipú,"Tomé red bus en independencia, en hora punta tarde con clima soleado, el chofer manejaba brusco",1.0,21,40,10,1,Negativo
+2942b6c6,2025-05-28 04:38:00,Red Bus,Redbus,No especificado,Cerrillos,Me tocó ir de pie parte del trayecto,3.0,12,37,4,0,Neutro
+741fa6f1,2024-11-16 05:53:00,Bus Interurbano,Redbus,No especificado,San Miguel,"Tomé metro en maipú, bajó mucha gente en la estación",3.0,1,34,7,1,Neutro
+4e363c4b,2025-01-19 00:00:00,Metro,No especificado,L4,Ñuñoa,"En mediodía con clima soleado, el bus llegó a tiempo",4.0,16,53,4,1,Positivo
+6b174fe4,2024-05-20 01:32:00,Metrotren,No especificado,No especificado,Conchalí,"Tomé bus interurbano en renca, en noche con clima viento, ruidos molestos",1.0,6,26,6,0,Negativo
+1ca7c449,2024-11-01 06:54:00,Metrotren,No especificado,No especificado,Peñalolén,"Viajé por red bus, en noche con clima lluvia, el conductor fue amable",4.0,19,24,6,1,Positivo
+aba260e1,2025-01-05 00:06:00,Metrotren,No especificado,No especificado,Renca,"Viajé por metro, en hora punta mañana con clima viento, hubo fiscalización",3.0,11,25,0,0,Neutro
+168a132f,2024-09-18 22:28:00,Bus Interurbano,Redbus,No especificado,Maipú,"Viajé por red bus, poca frecuencia",2.0,12,28,11,1,Negativo
+0c49a5a6,2024-01-05 17:53:00,Metro,No especificado,L4,Renca,El chofer manejaba brusco,2.0,18,23,12,2,Negativo
+ee770f04,2024-03-21 14:58:00,Red Bus,Stp,No especificado,Pedro Aguirre Cerda,No hubo novedades,3.0,9,41,1,3,Neutro
+943af289,2025-01-27 16:44:00,Metro,No especificado,L1,Santiago Centro,"Tomé metro en la pintana, en noche con clima lluvia, me sentí inseguro por discusión entre pasajeros",1.0,21,20,2,0,Negativo
+53ea12d4,2025-04-14 22:36:00,Trolebús,No especificado,No especificado,Huechuraba,"El tiempo de espera fue bajo, recomiendo la ruta",5.0,9,26,3,2,Positivo
+49170945,2024-10-21 16:17:00,Metro,No especificado,L6,Ñuñoa,"Tomé red bus en independencia, en noche con clima nublado, el bus se saltó la parada",1.0,19,39,9,2,Negativo
+49613c4e,2025-03-03 19:55:00,Bus Interurbano,Alsacia,No especificado,Puente Alto,"La señalética estaba clara, recomiendo la ruta",5.0,9,47,2,1,Positivo
+dc1eaf73,2024-11-26 01:16:00,Bus Interurbano,Metbus,No especificado,Cerrillos,"En hora punta tarde con clima nublado, el bus llegó a tiempo, recomiendo la ruta",4.0,13,32,3,1,Positivo
+ea72d06b,2024-03-18 11:22:00,Bus Interurbano,Metbus,No especificado,La Florida,"Viajé por metro, en hora punta tarde con clima nublado, cambio de andén de último minuto",3.0,15,37,9,0,Neutro
+ea6be502,2024-01-07 01:25:00,Metrotren,No especificado,No especificado,La Pintana,"Tomé metrotren en renca, el conductor fue amable",4.0,12,30,8,1,Positivo
+93881995,2024-09-03 15:18:00,Red Bus,Alsacia,No especificado,Recoleta,Muy buen servicio,5.0,11,28,7,0,Positivo
+fa963dbe,2024-08-20 20:54:00,Metrotren,No especificado,No especificado,No especificado,"Viajé por bus interurbano, en hora punta mañana con clima nublado, el tiempo de espera fue bajo, recomiendo la ruta",4.0,8,53,8,0,Positivo
+26e05747,2024-02-02 07:01:00,Metro,No especificado,L5,Las Condes,Me sentí seguro durante el viaje,4.0,1,32,2,0,Positivo
+7a7eb543,2024-06-30 04:35:00,Metrotren,No especificado,No especificado,Providencia,"Viajé por metro, el metro estaba limpio",4.0,4,39,5,0,Positivo
+cbdfe994,2025-03-06 20:22:00,Metrotren,No especificado,No especificado,Cerrillos,"Viajé por metro, mal olor en el vagón",2.0,19,39,5,1,Negativo
+669ecabc,2025-06-06 00:38:00,Red Bus,Stp,No especificado,Quilicura,"Demora excesiva, deberían mejorar el servicio",1.0,20,37,2,2,Negativo
+0cd2b886,2024-11-03 18:18:00,Bus Interurbano,Vule,No especificado,Independencia,"Tomé bus interurbano en san bernardo, los asientos estaban disponibles, recomiendo la ruta",4.0,9,37,4,1,Positivo
+d21bb90c,2024-01-30 11:58:00,Red Bus,Stp,No especificado,Estación Central,"Tomé red bus en conchalí, ruidos molestos",1.0,25,21,5,1,Negativo
+a0ea7d6d,2024-05-28 10:50:00,Metro,No especificado,L1,Maipú,No hubo novedades,3.0,11,49,9,0,Neutro
+3fae2539,2025-04-25 16:49:00,Red Bus,Vule,No especificado,Recoleta,"Viajé por metrotren, me sentí seguro durante el viaje, recomiendo la ruta",4.0,7,20,10,0,Positivo
+800a3b57,2024-09-04 00:12:00,Red Bus,Alsacia,No especificado,San Bernardo,"Viajé por trolebús, demora excesiva",2.0,21,39,4,1,Negativo
+9bdf865f,2024-01-03 10:28:00,Metro,No especificado,L6,Peñalolén,"Viajé por metro, la señalética estaba clara, recomiendo la ruta",4.0,14,44,9,0,Positivo
+9ef5c96b,2024-05-03 09:10:00,Metro,No especificado,L6,Maipú,"Tomé bus interurbano en conchalí, la aplicación funcionó perfecto, recomiendo la ruta",5.0,15,21,7,0,Positivo
+a3f73441,2024-10-30 15:48:00,Bus Interurbano,Alsacia,No especificado,Maipú,"Tomé metrotren en maipú, los asientos estaban disponibles",4.0,7,51,10,0,Positivo
+68d77c55,2024-06-07 21:49:00,Metrotren,No especificado,No especificado,Peñalolén,"Viajé por trolebús, en mediodía con clima nublado, ruidos molestos",2.0,14,17,0,0,Negativo
+9b819181,2024-12-13 09:11:00,Metrotren,No especificado,No especificado,Estación Central,"Tomé bus interurbano en san bernardo, en hora punta mañana con clima soleado, el bus se saltó la parada, deberían mejorar el servicio",2.0,14,40,13,1,Negativo
+aed75bd4,2024-03-06 18:20:00,Trolebús,No especificado,No especificado,Las Condes,"Tomé bus interurbano en estación central, bajó mucha gente en la estación",3.0,7,47,5,2,Neutro
+55333854,2025-06-26 14:13:00,Red Bus,Metbus,No especificado,Las Condes,"Viajé por bus interurbano, el bus se saltó la parada",1.0,15,18,0,1,Negativo
+5c8c5f0d,2024-07-04 21:53:00,Red Bus,Alsacia,No especificado,Ñuñoa,"Viajé por metro, el viaje fue normal",3.0,14,40,9,1,Neutro
+ec248862,2025-03-29 21:18:00,Red Bus,Alsacia,No especificado,Pedro Aguirre Cerda,"En noche con clima soleado, el aire acondicionado no funcionaba",1.0,14,44,9,0,Negativo
+69754710,2025-05-20 19:59:00,Trolebús,No especificado,No especificado,Conchalí,"En hora punta tarde con clima lluvia, no hubo novedades",3.0,12,39,0,1,Neutro
+89e17a18,2025-02-27 03:53:00,Red Bus,Alsacia,No especificado,Estación Central,"En hora punta mañana con clima viento, el chofer manejaba brusco",2.0,13,37,2,1,Negativo
+d205fcb5,2024-09-28 09:28:00,Bus Interurbano,Stp,No especificado,Santiago Centro,"Viajé por metro, en hora punta tarde con clima soleado, bajó mucha gente en la estación",3.0,9,31,8,2,Neutro
+356e80ad,2024-11-19 17:50:00,Metrotren,No especificado,No especificado,Independencia,"Tomé metro en independencia, en hora punta tarde con clima soleado, el conductor fue amable",4.0,10,37,2,0,Positivo
+1e7b651b,2024-08-23 02:54:00,Bus Interurbano,Alsacia,No especificado,Maipú,"Tomé metro en lo barnechea, sistema de pago falló, deberían mejorar el servicio",2.0,19,37,4,0,Negativo
+f76830c4,2024-07-08 17:29:00,Red Bus,Vule,No especificado,Independencia,"Viajé por red bus, el bus llegó a tiempo",5.0,15,31,0,0,Positivo
+37a40629,2025-04-05 15:45:00,Metrotren,No especificado,No especificado,Quilicura,"En hora punta mañana con clima soleado, el metro estaba limpio, recomiendo la ruta",5.0,12,32,6,0,Positivo
+c224f2fa,2024-03-01 01:02:00,Metro,No especificado,L1,Pedro Aguirre Cerda,"Tomé metrotren en las condes, en mediodía con clima viento, el aire acondicionado estaba adecuado",5.0,2,41,9,1,Positivo
+56014a7b,2025-03-06 02:30:00,Red Bus,Subus,No especificado,San Bernardo,"Viajé por bus interurbano, el chofer manejaba brusco, deberían mejorar el servicio",1.0,9,22,8,0,Negativo
+17732376,2024-09-23 10:49:00,Metrotren,No especificado,No especificado,Las Condes,"Tomé metro en macul, en hora punta tarde con clima viento, muy buen servicio",5.0,8,30,7,1,Positivo
+50271eef,2025-02-17 16:12:00,Trolebús,No especificado,No especificado,Lo Barnechea,"Viajé por metro, en mediodía con clima soleado, el tiempo de espera fue bajo, recomiendo la ruta",4.0,9,40,8,0,Positivo
+59a3c1da,2024-05-03 18:59:00,Metrotren,No especificado,No especificado,Las Condes,"Tomé bus interurbano en la pintana, hubo un leve retraso",3.0,5,27,7,2,Neutro
+efca7e41,2024-02-10 01:22:00,Metrotren,No especificado,No especificado,San Bernardo,"Tomé red bus en renca, bajó mucha gente en la estación",3.0,13,12,9,0,Neutro
+3cbe13aa,2024-05-22 10:33:00,Metro,No especificado,L3,Peñalolén,El viaje fue normal,3.0,11,52,0,0,Neutro
+cd8f8d26,2025-04-22 21:08:00,Metrotren,No especificado,No especificado,Las Condes,"Viajé por trolebús, en noche con clima viento, hubo una detención prolongada sin explicación",2.0,5,31,0,0,Negativo
+6bbd5889,2024-03-27 09:03:00,Red Bus,Metbus,No especificado,Recoleta,"Tomé trolebús en puente alto, me tocó ir de pie parte del trayecto",3.0,12,33,0,0,Neutro
+3042e5ca,2024-08-10 23:03:00,Metro,No especificado,L5,La Pintana,"Tomé metrotren en quilicura, en hora punta mañana con clima soleado, no hubo novedades",3.0,8,35,9,2,Neutro
+7ca1449b,2024-05-29 22:44:00,Metrotren,No especificado,No especificado,Independencia,"Viajé por metrotren, cambio de andén de último minuto",3.0,6,26,2,0,Neutro
+c86b7e52,2025-04-03 17:13:00,Trolebús,No especificado,No especificado,Las Condes,"Tomé metro en estación central, el chofer manejaba brusco",2.0,23,42,4,0,Negativo
+7227b69a,2024-04-27 09:14:00,Trolebús,No especificado,No especificado,Cerrillos,El bus se saltó la parada,1.0,11,37,4,0,Negativo
+95e3eec6,2024-09-18 08:15:00,Trolebús,No especificado,No especificado,Recoleta,"En noche con clima lluvia, la aplicación funcionó perfecto, recomiendo la ruta",4.0,12,41,13,1,Positivo
+3ebf8d56,2025-04-17 07:15:00,Metro,No especificado,L3,Maipú,"Tomé red bus en macul, en noche con clima viento, poca frecuencia",2.0,24,38,2,1,Negativo
+d35429c3,2025-01-09 20:02:00,Bus Interurbano,Redbus,No especificado,San Miguel,"Tomé metrotren en macul, la aplicación funcionó perfecto",4.0,2,38,10,0,Positivo
+3f4d070a,2024-04-25 22:33:00,Bus Interurbano,Metbus,No especificado,San Bernardo,,4.0,4,21,0,0,Positivo
+129502a6,2024-12-16 17:59:00,Red Bus,Metbus,No especificado,Independencia,"Viajé por metro, en mediodía con clima lluvia, mal olor en el vagón",2.0,17,18,9,1,Negativo
+902ac158,2025-07-02 18:28:00,Trolebús,No especificado,No especificado,Ñuñoa,"Viajé por bus interurbano, sistema de pago falló, deberían mejorar el servicio",2.0,18,49,3,1,Negativo
+3ac51bee,2024-11-03 23:27:00,Metro,No especificado,L5,Las Condes,"Tomé red bus en conchalí, el aire acondicionado estaba adecuado, recomiendo la ruta",4.0,11,30,2,0,Positivo
+cec57d6f,2024-06-13 07:13:00,Metrotren,No especificado,No especificado,San Bernardo,"Tomé red bus en renca, el tiempo de espera fue bajo",5.0,8,39,11,0,Positivo
+e190e796,2024-10-25 07:37:00,Red Bus,Alsacia,No especificado,Conchalí,,2.0,20,18,5,2,Negativo
+2fe3b6eb,2025-01-20 04:19:00,Bus Interurbano,Subus,No especificado,Independencia,"Tomé metrotren en providencia, mal olor en el vagón",2.0,17,44,7,0,Negativo
+cb47cfed,2025-02-23 12:49:00,Metrotren,No especificado,No especificado,Pedro Aguirre Cerda,"Viajé por trolebús, en noche con clima soleado, la aplicación funcionó perfecto, recomiendo la ruta",4.0,3,23,4,0,Positivo
+4aab50b4,2024-06-27 17:39:00,Metrotren,No especificado,No especificado,Puente Alto,"Viajé por metrotren, la aplicación funcionó perfecto",5.0,3,5,5,0,Positivo
+97c75ebf,2025-04-29 09:27:00,Metrotren,No especificado,No especificado,La Pintana,"Viajé por bus interurbano, en hora punta tarde con clima soleado, hubo un leve retraso",3.0,15,44,7,0,Neutro
+7453c822,2025-05-18 03:57:00,Red Bus,Metbus,No especificado,Quilicura,"Tomé metrotren en peñalolén, en hora punta mañana con clima nublado, sistema de pago falló",2.0,5,39,5,0,Negativo
+e14fe961,2024-06-29 09:55:00,Red Bus,Subus,No especificado,Maipú,"Tomé bus interurbano en la pintana, en hora punta mañana con clima viento, mal olor en el vagón",1.0,25,26,1,1,Negativo
+ed9f36f9,2024-08-18 12:54:00,Trolebús,No especificado,No especificado,La Florida,"Tomé bus interurbano en pedro aguirre cerda, mucha aglomeración",2.0,11,28,8,0,Negativo
+8c87533a,2024-03-30 20:46:00,Bus Interurbano,Metbus,No especificado,La Pintana,"En hora punta tarde con clima soleado, me sentí seguro durante el viaje, recomiendo la ruta",5.0,15,41,5,0,Positivo
+c588cd1a,2024-01-20 12:48:00,Bus Interurbano,Alsacia,No especificado,Macul,"Viajé por metro, en hora punta tarde con clima lluvia, mucha aglomeración",1.0,15,39,4,0,Negativo
+306b04db,2024-12-01 03:11:00,Metrotren,No especificado,No especificado,San Miguel,"Viajé por metro, en hora punta tarde con clima nublado, me sentí seguro durante el viaje",4.0,4,27,9,1,Positivo
+39652b6c,2025-04-20 10:40:00,Metro,No especificado,L2,Huechuraba,"Tomé bus interurbano en quilicura, en mediodía con clima nublado, el bus llegó a tiempo, recomiendo la ruta",5.0,10,39,4,0,Positivo
+4220161e,2025-03-29 16:03:00,Metrotren,No especificado,No especificado,Independencia,"En noche con clima soleado, el metro estaba limpio",4.0,4,46,10,0,Positivo
+b51fe752,2024-08-15 21:11:00,Red Bus,Alsacia,No especificado,Lo Barnechea,"Viajé por metrotren, en hora punta tarde con clima lluvia, los asientos estaban disponibles",4.0,18,39,12,0,Positivo
+31c57354,2024-11-09 03:35:00,Trolebús,No especificado,No especificado,Las Condes,Los asientos estaban disponibles,4.0,9,43,0,1,Positivo
+0ccac77c,2025-01-08 07:50:00,Metrotren,No especificado,No especificado,Providencia,"Tomé metro en ñuñoa, en mediodía con clima lluvia, no hubo novedades",3.0,20,46,5,0,Neutro
+64f2365b,2024-07-22 23:57:00,Metrotren,No especificado,No especificado,Independencia,"Tomé trolebús en renca, en noche con clima soleado, poca frecuencia, deberían mejorar el servicio",2.0,17,38,3,3,Negativo
+419b3e25,2024-09-28 03:43:00,Trolebús,No especificado,No especificado,Estación Central,"Viajé por bus interurbano, ruidos molestos",1.0,12,42,0,2,Negativo
+762bda01,2024-12-05 15:09:00,Bus Interurbano,Stp,No especificado,Recoleta,"En noche con clima lluvia, hubo una detención prolongada sin explicación",2.0,5,50,8,2,Negativo
+6145b77c,2024-05-23 02:57:00,Red Bus,Alsacia,No especificado,Lo Barnechea,"Viajé por metro, mal olor en el vagón",1.0,20,30,4,0,Negativo
+668dd7a6,2024-09-21 07:36:00,Metro,No especificado,L4,Pedro Aguirre Cerda,"Viajé por bus interurbano, la ruta fue rápida, recomiendo la ruta",5.0,8,31,7,0,Positivo
+a774010b,2024-08-09 23:18:00,Red Bus,Metbus,No especificado,Conchalí,"Tomé red bus en lo barnechea, en hora punta tarde con clima nublado, el conductor fue amable, recomiendo la ruta",4.0,16,35,9,1,Positivo
+1ef6221d,2024-06-01 17:30:00,Metro,No especificado,L4,San Bernardo,"La señalética estaba clara, recomiendo la ruta",4.0,10,49,0,2,Positivo
+5be178cf,2024-11-11 08:36:00,Trolebús,No especificado,No especificado,Huechuraba,"Tomé trolebús en providencia, bajó mucha gente en la estación",3.0,0,32,8,1,Neutro
+65fd08fb,2024-02-05 21:45:00,Trolebús,No especificado,No especificado,Quilicura,"Tomé metrotren en lo barnechea, el aire acondicionado estaba adecuado",5.0,10,38,8,0,Positivo
+42a02293,2024-02-20 00:00:00,Trolebús,No especificado,No especificado,Cerrillos,"Tomé red bus en san bernardo, mucha aglomeración",1.0,18,36,1,0,Negativo
+7f329ce7,2024-08-09 08:38:00,Trolebús,No especificado,No especificado,La Florida,La señalética estaba clara,4.0,12,40,6,1,Positivo
+4d3864ed,2025-02-01 09:28:00,Metrotren,No especificado,No especificado,Puente Alto,"Tomé red bus en la florida, en hora punta tarde con clima viento, la señalética estaba clara",4.0,3,43,4,2,Positivo
+21f5f73b,2024-04-05 13:32:00,Bus Interurbano,Alsacia,No especificado,Quilicura,"Viajé por metro, en mediodía con clima soleado, el viaje fue normal",3.0,14,33,8,0,Neutro
+41b2e7a0,2024-02-18 08:48:00,Bus Interurbano,Metbus,No especificado,San Bernardo,Cambio de andén de último minuto,3.0,2,37,0,0,Neutro
+ad8867e8,2025-07-02 21:29:00,Metro,No especificado,L3,Lo Barnechea,"En noche con clima nublado, bajó mucha gente en la estación",3.0,10,21,7,1,Neutro
+96e48cf2,2025-03-28 18:20:00,Trolebús,No especificado,No especificado,Renca,"Viajé por metro, en hora punta tarde con clima lluvia, ruidos molestos, deberían mejorar el servicio",2.0,14,27,2,1,Negativo
+965a7012,2024-12-05 00:03:00,Metro,No especificado,L6,San Miguel,El metro estaba limpio,4.0,4,33,6,0,Positivo
+aeec6e98,2025-03-27 16:55:00,Metrotren,No especificado,No especificado,Recoleta,"Tomé trolebús en peñalolén, la ruta fue rápida",5.0,0,39,1,1,Positivo
+8776c3e3,2024-08-02 14:47:00,Red Bus,Alsacia,No especificado,Recoleta,"Viajé por metrotren, en hora punta tarde con clima viento, hubo un leve retraso",3.0,1,29,8,3,Neutro
+c52e3384,2025-01-14 00:38:00,Trolebús,No especificado,No especificado,San Bernardo,"Viajé por metro, en hora punta mañana con clima viento, sistema de pago falló",2.0,7,45,0,0,Negativo
+904c148a,2025-03-09 16:43:00,Metro,No especificado,L6,La Pintana,"Me sentí seguro durante el viaje, recomiendo la ruta",4.0,9,33,5,0,Positivo
+b991c3d2,2025-02-08 09:57:00,Metrotren,No especificado,No especificado,Renca,"Tomé red bus en las condes, la aplicación funcionó perfecto",5.0,9,33,7,0,Positivo
+b7027558,2024-10-02 15:13:00,Red Bus,Subus,No especificado,Maipú,"Tomé bus interurbano en san miguel, en mediodía con clima soleado, no hubo novedades",3.0,12,30,2,2,Neutro
+1b5127b0,2024-04-29 03:55:00,Trolebús,No especificado,No especificado,Lo Barnechea,"Viajé por red bus, en mediodía con clima lluvia, el aire acondicionado estaba adecuado",4.0,9,39,7,2,Positivo
+ff1b17fa,2025-03-13 04:45:00,Metrotren,No especificado,No especificado,Peñalolén,"Viajé por trolebús, mal olor en el vagón, deberían mejorar el servicio",2.0,29,41,5,0,Negativo
+01927628,2024-10-26 22:55:00,Red Bus,Alsacia,No especificado,Recoleta,"Tomé metro en santiago centro, el chofer manejaba brusco",2.0,20,34,8,0,Negativo
+2168541b,2024-07-25 09:24:00,Trolebús,No especificado,No especificado,San Bernardo,"En mediodía con clima soleado, muy buen servicio",5.0,2,31,6,1,Positivo
+aabd360d,2024-06-14 08:56:00,Red Bus,Metbus,No especificado,Las Condes,"Tomé trolebús en san bernardo, el aire acondicionado estaba adecuado",4.0,16,45,4,0,Positivo
+53b2517a,2024-12-10 22:53:00,Red Bus,Subus,No especificado,Las Condes,"Tomé trolebús en puente alto, hubo una detención prolongada sin explicación",2.0,20,27,9,0,Negativo
+f406e758,2025-01-14 04:22:00,Red Bus,Alsacia,No especificado,Providencia,"Tomé metrotren en la pintana, en hora punta tarde con clima viento, muy buen servicio, recomiendo la ruta",4.0,5,44,15,1,Positivo
+0fcd3cc1,2024-08-18 08:25:00,Metrotren,No especificado,No especificado,San Miguel,"Viajé por metro, la aplicación funcionó perfecto",5.0,15,31,7,1,Positivo
+7cdd4fb0,2024-12-26 16:37:00,Red Bus,Vule,No especificado,Lo Barnechea,"Viajé por bus interurbano, el aire acondicionado estaba adecuado, recomiendo la ruta",4.0,13,39,12,1,Positivo
+13c78f3c,2024-10-24 18:47:00,Trolebús,No especificado,No especificado,Peñalolén,"Viajé por bus interurbano, en mediodía con clima nublado, poca frecuencia",1.0,21,31,7,0,Negativo
+ee95ac3a,2025-01-24 15:09:00,Metrotren,No especificado,No especificado,Independencia,"Viajé por red bus, en noche con clima soleado, mucha aglomeración",2.0,16,13,5,1,Negativo
+711055ae,2025-04-09 19:09:00,Metro,No especificado,L4A,Ñuñoa,"Viajé por bus interurbano, hubo una detención prolongada sin explicación",2.0,22,45,2,1,Negativo
+5ffd88ba,2024-12-27 04:14:00,Metro,No especificado,L3,Conchalí,Cambio de andén de último minuto,3.0,12,29,5,0,Neutro
+f03f5c27,2024-02-05 10:52:00,Metrotren,No especificado,No especificado,Maipú,"Tomé metro en la pintana, el bus llegó a tiempo",4.0,0,26,9,1,Positivo
+e8015d14,2024-03-02 10:47:00,Metrotren,No especificado,No especificado,Macul,El chofer manejaba brusco,2.0,19,33,11,2,Negativo
+2c99d6ff,2024-12-28 03:43:00,Metrotren,No especificado,No especificado,San Bernardo,"Tomé red bus en renca, en mediodía con clima soleado, la señalética estaba clara, recomiendo la ruta",5.0,0,27,8,0,Positivo
+de1f6e47,2025-02-04 21:00:00,Bus Interurbano,Stp,No especificado,La Florida,"Viajé por bus interurbano, la ruta fue rápida, recomiendo la ruta",4.0,6,36,4,0,Positivo
+17c549bb,2024-04-26 02:48:00,Metro,No especificado,L1,Providencia,,4.0,8,38,1,1,Positivo
+a72ad74a,2024-10-29 10:53:00,Bus Interurbano,Alsacia,No especificado,La Florida,"Viajé por metrotren, en mediodía con clima viento, demora excesiva",2.0,16,27,0,1,Negativo
+35c2bb63,2024-07-06 13:48:00,Metro,No especificado,L4A,Independencia,"Tomé bus interurbano en huechuraba, demora excesiva",1.0,18,35,5,0,Negativo
+7b2cf7d6,2024-01-17 21:06:00,Bus Interurbano,Metbus,No especificado,Estación Central,"Tomé metrotren en peñalolén, en hora punta tarde con clima soleado, mal olor en el vagón",2.0,17,34,2,1,Negativo
+67c8bced,2025-01-13 03:59:00,Red Bus,Vule,No especificado,Conchalí,"La señalética estaba clara, recomiendo la ruta",5.0,8,38,5,0,Positivo
+0aef3130,2024-02-26 00:27:00,Metro,No especificado,L3,Conchalí,"Tomé trolebús en renca, el metro estaba limpio",4.0,13,27,7,0,Positivo
+6f41a4f8,2024-02-15 09:42:00,Bus Interurbano,Redbus,No especificado,La Florida,Los asientos estaban disponibles,5.0,9,33,6,1,Positivo
+5a0ffb39,2024-07-27 06:56:00,Metrotren,No especificado,No especificado,Las Condes,"Tomé metro en las condes, en hora punta mañana con clima viento, demora excesiva, deberían mejorar el servicio",1.0,22,45,7,1,Negativo
+685de5f7,2024-05-10 05:49:00,Metro,No especificado,L4A,La Pintana,"Viajé por trolebús, la señalética estaba clara, recomiendo la ruta",4.0,6,36,5,1,Positivo
+1fd22ed1,2024-06-28 12:18:00,Trolebús,No especificado,No especificado,Recoleta,"Tomé metrotren en quilicura, en hora punta mañana con clima nublado, hubo fiscalización",3.0,6,24,4,1,Neutro
+ee4fc8ca,2025-02-13 13:23:00,Trolebús,No especificado,No especificado,La Pintana,"En hora punta tarde con clima soleado, el tiempo de espera fue bajo",5.0,5,26,9,0,Positivo
+e8b07d76,2025-03-22 10:34:00,Metro,No especificado,L1,La Pintana,"Viajé por trolebús, en hora punta mañana con clima viento, la señalética estaba clara",4.0,3,33,10,2,Positivo
+7f6e13ec,2025-06-14 04:48:00,Trolebús,No especificado,No especificado,Recoleta,"Viajé por metrotren, poca frecuencia",2.0,24,16,7,1,Negativo
+ef76fd74,2025-03-23 18:23:00,Metrotren,No especificado,No especificado,Conchalí,"En hora punta tarde con clima nublado, me tocó ir de pie parte del trayecto",3.0,13,43,3,2,Neutro
+8d654668,2025-03-23 22:59:00,Metrotren,No especificado,No especificado,Renca,"Viajé por metrotren, en hora punta tarde con clima nublado, la aplicación funcionó perfecto",4.0,8,39,6,1,Positivo
+77db6d0c,2025-02-27 11:06:00,Trolebús,No especificado,No especificado,Santiago Centro,"Tomé bus interurbano en recoleta, en hora punta mañana con clima soleado, la ruta fue rápida",4.0,8,25,7,0,Positivo
+9fe8b7f3,2024-07-06 17:40:00,Bus Interurbano,Stp,No especificado,Santiago Centro,"Viajé por red bus, en hora punta mañana con clima lluvia, los asientos estaban disponibles, recomiendo la ruta",4.0,7,35,5,0,Positivo
+a17e1285,2025-05-03 20:06:00,Metro,No especificado,L6,Lo Barnechea,,5.0,15,42,4,1,Positivo
+e2c75985,2024-06-15 03:56:00,Bus Interurbano,Alsacia,No especificado,Providencia,"En mediodía con clima lluvia, me tocó ir de pie parte del trayecto",3.0,12,28,2,0,Neutro
+f467de86,2025-05-18 03:11:00,Metro,No especificado,L4,Lo Barnechea,"Viajé por red bus, los asientos estaban disponibles",5.0,5,43,0,0,Positivo
+3a9dafa1,2025-02-01 21:07:00,Trolebús,No especificado,No especificado,Puente Alto,"Tomé metro en macul, en mediodía con clima nublado, mal olor en el vagón",2.0,21,33,1,0,Negativo
+a9867c70,2024-04-27 18:06:00,Trolebús,No especificado,No especificado,Las Condes,"Viajé por metrotren, bajó mucha gente en la estación",3.0,7,35,5,0,Neutro
+8814c2b3,2025-01-29 00:40:00,Red Bus,Vule,No especificado,Las Condes,"Viajé por metro, en hora punta tarde con clima soleado, la aplicación funcionó perfecto, recomiendo la ruta",4.0,9,27,5,0,Positivo
+0198d1f6,2024-07-12 23:34:00,Bus Interurbano,Metbus,No especificado,Conchalí,"Tomé metrotren en recoleta, en mediodía con clima lluvia, la aplicación funcionó perfecto",4.0,13,21,7,1,Positivo
+e0e71dbd,2025-06-22 23:34:00,Trolebús,No especificado,No especificado,La Pintana,,2.0,13,37,9,1,Negativo
+7b50ff14,2024-05-08 16:01:00,Bus Interurbano,Alsacia,No especificado,Macul,"En noche con clima nublado, ruidos molestos",1.0,18,27,1,0,Negativo
+a025244a,2025-01-24 22:38:00,Trolebús,No especificado,No especificado,La Pintana,"En hora punta tarde con clima soleado, poca frecuencia, deberían mejorar el servicio",2.0,23,46,5,1,Negativo
+18dae4f5,2024-07-20 07:31:00,Metrotren,No especificado,No especificado,Recoleta,"Tomé bus interurbano en estación central, en mediodía con clima viento, el bus se saltó la parada, deberían mejorar el servicio",1.0,19,38,6,0,Negativo
+c8e6395f,2025-04-30 08:26:00,Metro,No especificado,L6,Macul,"Viajé por trolebús, me sentí seguro durante el viaje",4.0,4,17,6,1,Positivo
+dea363d7,2025-05-02 05:24:00,Bus Interurbano,Vule,No especificado,Quilicura,"Tomé bus interurbano en san bernardo, en mediodía con clima soleado, el aire acondicionado estaba adecuado",5.0,6,37,6,1,Positivo
+0a694a4a,2024-04-21 06:20:00,Metrotren,No especificado,No especificado,La Pintana,"Viajé por metrotren, en hora punta tarde con clima nublado, ruidos molestos",1.0,14,25,10,3,Negativo
+2598300a,2024-07-22 00:30:00,Bus Interurbano,Metbus,No especificado,Cerrillos,"Tomé trolebús en maipú, en hora punta mañana con clima soleado, mucha aglomeración",2.0,23,41,4,1,Negativo
+3bffbc83,2024-01-29 08:35:00,Red Bus,Subus,No especificado,Santiago Centro,"Viajé por bus interurbano, en noche con clima soleado, hubo un leve retraso",3.0,7,31,2,0,Neutro
+a9aba012,2024-04-13 15:53:00,Red Bus,Stp,No especificado,Ñuñoa,"Viajé por metro, en mediodía con clima viento, hubo una detención prolongada sin explicación",1.0,11,34,1,2,Negativo
+ef4e8177,2024-11-10 18:32:00,Trolebús,No especificado,No especificado,Estación Central,Me sentí inseguro por discusión entre pasajeros,2.0,21,43,8,2,Negativo
+3324acf9,2025-01-25 10:14:00,Trolebús,No especificado,No especificado,Pedro Aguirre Cerda,"Viajé por red bus, el chofer manejaba brusco",2.0,14,25,9,1,Negativo
+8a0defd7,2024-10-23 06:22:00,Metrotren,No especificado,No especificado,Huechuraba,"Viajé por bus interurbano, en mediodía con clima lluvia, el metro estaba limpio",4.0,9,33,3,0,Positivo
+fc0a0b81,2024-10-02 19:32:00,Metrotren,No especificado,No especificado,Cerrillos,"En hora punta tarde con clima viento, el aire acondicionado estaba adecuado, recomiendo la ruta",4.0,7,55,1,2,Positivo
+7f17d721,2024-04-16 03:22:00,Bus Interurbano,Subus,No especificado,Macul,"Tomé metro en quilicura, la ruta fue rápida",4.0,6,59,3,2,Positivo
+01088fc7,2024-11-07 01:33:00,Metrotren,No especificado,No especificado,Cerrillos,Poca frecuencia,1.0,17,24,2,0,Negativo
+510e3061,2024-09-12 19:05:00,Metro,No especificado,L6,Conchalí,"Viajé por trolebús, mucha aglomeración",2.0,17,47,0,0,Negativo
+60b36b58,2025-04-20 17:16:00,Trolebús,No especificado,No especificado,Maipú,"La ruta fue rápida, recomiendo la ruta",5.0,3,29,3,0,Positivo
+05b1e188,2024-02-10 11:50:00,Trolebús,No especificado,No especificado,Pedro Aguirre Cerda,,5.0,5,40,10,0,Positivo
+8cb165f5,2024-06-21 03:29:00,Bus Interurbano,Alsacia,No especificado,Independencia,"En hora punta tarde con clima nublado, mal olor en el vagón, deberían mejorar el servicio",2.0,13,35,1,1,Negativo
+5f6662a7,2025-01-20 07:29:00,Metro,No especificado,L1,San Miguel,"Tomé metrotren en peñalolén, en hora punta tarde con clima soleado, mucha aglomeración",2.0,12,28,3,2,Negativo
+4f16bead,2025-07-03 01:02:00,Red Bus,Redbus,No especificado,Estación Central,"En mediodía con clima viento, mal olor en el vagón, deberían mejorar el servicio",2.0,25,33,2,2,Negativo
+5161ea2b,2024-12-10 05:24:00,Bus Interurbano,Redbus,No especificado,Huechuraba,"En mediodía con clima lluvia, el chofer manejaba brusco",1.0,14,42,0,1,Negativo
+47a84ada,2025-04-17 19:37:00,Bus Interurbano,Subus,No especificado,Estación Central,"El metro estaba limpio, recomiendo la ruta",5.0,2,37,9,0,Positivo
+753e5c37,2024-07-15 09:07:00,Red Bus,Stp,No especificado,Independencia,Bajó mucha gente en la estación,3.0,5,37,0,2,Neutro
+742eaa3a,2025-01-13 20:51:00,Red Bus,Redbus,No especificado,Cerrillos,"Viajé por trolebús, ruidos molestos",2.0,22,22,2,2,Negativo
+3fbf6a2b,2025-05-14 15:54:00,Metro,No especificado,L1,La Pintana,"Viajé por metro, el aire acondicionado estaba adecuado",5.0,11,27,7,0,Positivo
+94fa1519,2024-03-15 09:19:00,Red Bus,Subus,No especificado,La Florida,"Viajé por metro, en hora punta mañana con clima viento, el tiempo de espera fue bajo",5.0,5,24,0,0,Positivo
+f39177cb,2024-07-27 22:20:00,Bus Interurbano,Redbus,No especificado,La Pintana,"En mediodía con clima nublado, demora excesiva",2.0,19,48,4,1,Negativo
+ce644a49,2024-12-14 05:38:00,Metro,No especificado,L6,Estación Central,"Viajé por red bus, en hora punta tarde con clima soleado, me sentí inseguro por discusión entre pasajeros",2.0,19,69,2,0,Negativo
+2109eba2,2024-07-29 01:02:00,Trolebús,No especificado,No especificado,Lo Barnechea,"En hora punta tarde con clima nublado, la señalética estaba clara, recomiendo la ruta",4.0,12,31,3,2,Positivo
+82965154,2024-06-02 21:51:00,Trolebús,No especificado,No especificado,Pedro Aguirre Cerda,"Tomé red bus en la pintana, el conductor fue amable, recomiendo la ruta",4.0,3,26,0,0,Positivo
+3109723a,2024-06-24 06:32:00,Metrotren,No especificado,No especificado,Huechuraba,"Viajé por trolebús, el bus se saltó la parada",2.0,20,43,9,0,Negativo
+88b2f3f0,2024-04-21 21:17:00,Trolebús,No especificado,No especificado,La Pintana,"Tomé metrotren en renca, el bus llegó a tiempo",4.0,0,25,0,1,Positivo
+02b39328,2024-10-26 09:33:00,Bus Interurbano,Redbus,No especificado,Las Condes,"Tomé bus interurbano en san miguel, el bus llegó a tiempo",5.0,13,32,5,1,Positivo
+9b8a01c2,2024-11-12 15:17:00,Metro,No especificado,L5,Ñuñoa,"Viajé por bus interurbano, en hora punta tarde con clima lluvia, el bus llegó a tiempo, recomiendo la ruta",4.0,8,31,3,0,Positivo
+571c88b9,2024-12-02 09:51:00,Bus Interurbano,Subus,No especificado,Independencia,"Viajé por metro, el aire acondicionado no funcionaba",2.0,15,29,0,0,Negativo
+e3771e14,2024-04-23 20:05:00,Red Bus,Subus,No especificado,Ñuñoa,"Tomé bus interurbano en ñuñoa, los asientos estaban disponibles",4.0,14,29,0,0,Positivo
+c1c46843,2024-12-23 05:08:00,Red Bus,Subus,No especificado,Puente Alto,"Tomé metrotren en lo barnechea, en mediodía con clima soleado, me sentí seguro durante el viaje, recomiendo la ruta",5.0,6,28,6,1,Positivo
+803e5579,2025-01-15 18:05:00,Metrotren,No especificado,No especificado,Quilicura,"Tomé trolebús en pedro aguirre cerda, en hora punta mañana con clima lluvia, el aire acondicionado estaba adecuado",4.0,5,44,7,0,Positivo
+a50057c2,2024-04-29 11:21:00,Metrotren,No especificado,No especificado,Recoleta,"Tomé trolebús en maipú, en noche con clima lluvia, mal olor en el vagón",1.0,15,26,7,2,Negativo
+3e902b27,2024-09-14 20:38:00,Trolebús,No especificado,No especificado,Peñalolén,"Tomé trolebús en puente alto, en hora punta mañana con clima lluvia, el viaje fue normal",3.0,9,44,5,0,Neutro
+403e9024,2024-08-25 06:50:00,Metro,No especificado,L5,Lo Barnechea,"Tomé trolebús en peñalolén, en noche con clima viento, mucha aglomeración, deberían mejorar el servicio",1.0,11,38,14,1,Negativo
+649f758e,2025-01-06 16:24:00,Trolebús,No especificado,No especificado,Conchalí,"Tomé red bus en macul, en hora punta tarde con clima nublado, no hubo novedades",3.0,16,28,3,1,Neutro
+f3737e2d,2024-01-18 09:53:00,Metro,No especificado,L4,Quilicura,"Tomé metrotren en recoleta, en hora punta tarde con clima lluvia, bajó mucha gente en la estación",3.0,8,28,7,0,Neutro
+39db8e51,2025-04-24 00:12:00,Trolebús,No especificado,No especificado,Ñuñoa,"Tomé red bus en san bernardo, no hubo novedades",3.0,11,35,6,1,Neutro
+349ea238,2024-05-25 21:52:00,Metro,No especificado,L4A,Lo Barnechea,"Tomé trolebús en san bernardo, en mediodía con clima nublado, el conductor fue amable",4.0,14,5,7,0,Positivo
+cfc22342,2024-09-27 08:31:00,Trolebús,No especificado,No especificado,Lo Barnechea,"Tomé metro en peñalolén, en hora punta mañana con clima nublado, me tocó ir de pie parte del trayecto",3.0,7,38,3,3,Neutro
+cb353495,2024-04-24 08:12:00,Metrotren,No especificado,No especificado,Peñalolén,"Tomé trolebús en maipú, poca frecuencia",1.0,22,29,0,1,Negativo
+39d5785c,2024-07-13 02:28:00,Bus Interurbano,Metbus,No especificado,Providencia,"Tomé bus interurbano en independencia, el conductor fue amable, recomiendo la ruta",4.0,7,47,6,1,Positivo
+c768e672,2025-06-22 09:05:00,Metro,No especificado,L4,Cerrillos,"Tomé metro en conchalí, la señalética estaba clara, recomiendo la ruta",4.0,12,20,11,0,Positivo
+16d1a9db,2024-02-01 14:05:00,Trolebús,No especificado,No especificado,Maipú,"Tomé trolebús en la pintana, el tiempo de espera fue bajo",4.0,6,21,8,0,Positivo
+f722157f,2025-03-29 20:13:00,Trolebús,No especificado,No especificado,Pedro Aguirre Cerda,"En hora punta mañana con clima lluvia, me sentí inseguro por discusión entre pasajeros",2.0,18,25,10,2,Negativo
+38da5f46,2025-03-08 13:08:00,Red Bus,Alsacia,No especificado,Independencia,"En hora punta mañana con clima viento, mucha aglomeración, deberían mejorar el servicio",2.0,28,37,9,1,Negativo
+92091883,2025-04-25 23:37:00,Red Bus,Alsacia,No especificado,La Pintana,"Viajé por metrotren, mucha aglomeración",2.0,14,35,0,0,Negativo
+6551e632,2024-07-20 12:36:00,Red Bus,Alsacia,No especificado,Independencia,"Viajé por metro, hubo una detención prolongada sin explicación",1.0,24,44,0,3,Negativo
+041093d8,2025-03-29 15:56:00,Red Bus,Stp,No especificado,No especificado,"Viajé por metrotren, en hora punta tarde con clima nublado, cambio de andén de último minuto",3.0,11,38,4,2,Neutro
+27e14de2,2024-04-29 21:41:00,Metro,No especificado,L4A,Peñalolén,"Viajé por red bus, en noche con clima soleado, mal olor en el vagón",1.0,22,48,7,1,Negativo
+1cedba78,2024-07-10 17:18:00,Red Bus,Metbus,No especificado,No especificado,"Tomé red bus en pedro aguirre cerda, en hora punta mañana con clima lluvia, bajó mucha gente en la estación",3.0,13,25,10,0,Neutro
+40c49815,2025-07-04 00:42:00,Metro,No especificado,L4,San Miguel,"Tomé trolebús en maipú, el aire acondicionado no funcionaba",2.0,16,21,7,0,Negativo
+b57994a4,2025-02-18 01:23:00,Red Bus,Alsacia,No especificado,Lo Barnechea,"Viajé por metro, en hora punta mañana con clima nublado, mal olor en el vagón, deberían mejorar el servicio",2.0,16,5,11,0,Negativo
+d32034e1,2024-07-15 06:16:00,Metrotren,No especificado,No especificado,Santiago Centro,"El aire acondicionado estaba adecuado, recomiendo la ruta",4.0,5,39,4,0,Positivo
+c2234b4c,2024-09-03 08:49:00,Metrotren,No especificado,No especificado,San Bernardo,"Tomé metro en maipú, en hora punta mañana con clima soleado, el tiempo de espera fue bajo, recomiendo la ruta",5.0,9,27,6,1,Positivo
+6941ba3a,2024-07-04 16:13:00,Bus Interurbano,Redbus,No especificado,La Pintana,"Viajé por trolebús, mucha aglomeración, deberían mejorar el servicio",2.0,13,37,6,0,Negativo
+9818ace9,2024-11-21 04:53:00,Metro,No especificado,L1,Maipú,"Tomé red bus en independencia, en hora punta mañana con clima soleado, los asientos estaban disponibles",5.0,8,31,2,2,Positivo
+d4de5c0a,2024-10-31 20:47:00,Trolebús,No especificado,No especificado,Providencia,"Viajé por metro, en noche con clima soleado, me sentí seguro durante el viaje, recomiendo la ruta",4.0,2,12,6,2,Positivo
+23e54098,2024-08-21 20:10:00,Bus Interurbano,Redbus,No especificado,Santiago Centro,"Viajé por metro, me tocó ir de pie parte del trayecto",3.0,11,45,10,0,Neutro
+d2154ae5,2024-05-18 14:08:00,Trolebús,No especificado,No especificado,Recoleta,"Viajé por metro, el aire acondicionado estaba adecuado",4.0,2,52,3,1,Positivo
+0d59b3c2,2025-03-01 14:58:00,Metrotren,No especificado,No especificado,Macul,"Tomé metrotren en lo barnechea, mal olor en el vagón, deberían mejorar el servicio",2.0,18,37,10,3,Negativo
+0107ad6e,2024-07-21 20:03:00,Red Bus,Subus,No especificado,Quilicura,"Tomé bus interurbano en pedro aguirre cerda, el bus se saltó la parada",2.0,19,45,4,1,Negativo
+b393c295,2025-04-20 21:26:00,Metrotren,No especificado,No especificado,Conchalí,"En mediodía con clima soleado, el bus llegó a tiempo, recomiendo la ruta",5.0,14,17,2,0,Positivo
+686cac72,2025-03-31 19:47:00,Metro,No especificado,L4,Independencia,"Tomé metrotren en santiago centro, mucha aglomeración",2.0,13,38,3,0,Negativo
+1ac29be0,2024-02-28 05:43:00,Trolebús,No especificado,No especificado,Estación Central,"Viajé por metrotren, el aire acondicionado estaba adecuado",5.0,14,37,11,1,Positivo
+37f75e43,2024-04-28 06:50:00,Trolebús,No especificado,No especificado,Huechuraba,"Los asientos estaban disponibles, recomiendo la ruta",4.0,6,27,0,0,Positivo
+1406988a,2024-11-01 02:22:00,Red Bus,Metbus,No especificado,Peñalolén,"Tomé metro en la florida, el chofer manejaba brusco, deberían mejorar el servicio",1.0,13,23,3,1,Negativo
+dec47003,2025-06-20 06:59:00,Bus Interurbano,Redbus,No especificado,San Bernardo,"Viajé por red bus, en noche con clima soleado, hubo una detención prolongada sin explicación",2.0,12,39,0,1,Negativo
+bf52e23c,2025-01-31 05:27:00,Bus Interurbano,Vule,No especificado,Ñuñoa,El chofer manejaba brusco,1.0,15,34,6,1,Negativo
+ce0f9bcb,2025-06-16 17:36:00,Trolebús,No especificado,No especificado,Huechuraba,"Tomé metro en conchalí, en hora punta mañana con clima viento, bajó mucha gente en la estación",3.0,24,38,6,2,Neutro
+c7c1a8e8,2025-05-20 10:12:00,Metro,No especificado,L1,Santiago Centro,"Viajé por trolebús, en noche con clima nublado, cambio de andén de último minuto",3.0,16,33,2,0,Neutro
+df419a76,2024-04-01 19:57:00,Trolebús,No especificado,No especificado,Ñuñoa,"Tomé bus interurbano en renca, en hora punta mañana con clima nublado, el tiempo de espera fue bajo, recomiendo la ruta",4.0,13,26,2,3,Positivo
+fbea9ff1,2024-11-11 07:14:00,Red Bus,Stp,No especificado,Lo Barnechea,"Viajé por red bus, en hora punta mañana con clima lluvia, mucha aglomeración",2.0,9,31,2,1,Negativo
+0dd0b6ce,2024-01-17 05:05:00,Red Bus,Redbus,No especificado,Conchalí,"En hora punta mañana con clima nublado, el bus se saltó la parada",2.0,18,16,2,2,Negativo
+2e8e15d8,2025-03-05 18:02:00,Bus Interurbano,Redbus,No especificado,Puente Alto,,5.0,10,45,0,1,Positivo
+fb7c232a,2024-03-15 21:07:00,Metrotren,No especificado,No especificado,San Bernardo,Me sentí seguro durante el viaje,4.0,12,29,0,0,Positivo
+08bf6ac3,2025-02-14 02:46:00,Metro,No especificado,L6,La Pintana,"Tomé red bus en puente alto, el bus se saltó la parada",2.0,11,30,3,0,Negativo
+25b05e56,2024-09-08 06:14:00,Red Bus,Subus,No especificado,Quilicura,"Tomé bus interurbano en recoleta, en hora punta mañana con clima viento, cambio de andén de último minuto",3.0,9,15,2,0,Neutro
+69aa645b,2025-04-16 18:51:00,Metro,No especificado,L4,Conchalí,Me sentí seguro durante el viaje,5.0,15,32,11,1,Positivo
+960a642e,2024-02-12 00:31:00,Metro,No especificado,L3,Cerrillos,"En hora punta mañana con clima soleado, ruidos molestos",1.0,13,41,10,0,Negativo
+9caa4aeb,2025-04-19 07:28:00,Metro,No especificado,L4A,Las Condes,"En noche con clima lluvia, ruidos molestos",2.0,16,21,13,1,Negativo
+287aa7f5,2024-09-28 08:18:00,Trolebús,No especificado,No especificado,Providencia,"En noche con clima lluvia, poca frecuencia, deberían mejorar el servicio",2.0,13,38,4,3,Negativo
+fee0bd21,2024-05-23 00:14:00,Trolebús,No especificado,No especificado,Las Condes,"Viajé por red bus, muy buen servicio, recomiendo la ruta",4.0,15,45,0,0,Positivo
+06665eeb,2025-03-26 02:18:00,Bus Interurbano,Alsacia,No especificado,Huechuraba,"En noche con clima soleado, cambio de andén de último minuto",3.0,7,49,5,2,Neutro
+e1c43139,2024-04-09 01:57:00,Metrotren,No especificado,No especificado,Lo Barnechea,"Viajé por bus interurbano, en hora punta mañana con clima nublado, el bus se saltó la parada, deberían mejorar el servicio",1.0,8,41,5,1,Negativo
+7e205205,2025-04-25 02:36:00,Metro,No especificado,L1,Providencia,"Viajé por trolebús, hubo fiscalización",3.0,10,30,6,0,Neutro
+a6a47c93,2024-03-11 21:39:00,Red Bus,Subus,No especificado,Santiago Centro,"Tomé red bus en puente alto, en noche con clima viento, no hubo novedades",3.0,7,37,7,0,Neutro
+026edc78,2025-03-28 21:59:00,Trolebús,No especificado,No especificado,Huechuraba,"Viajé por red bus, en mediodía con clima soleado, la ruta fue rápida, recomiendo la ruta",4.0,0,32,3,0,Positivo
+129cd41d,2024-09-10 10:33:00,Trolebús,No especificado,No especificado,Providencia,"Tomé metro en pedro aguirre cerda, en noche con clima nublado, la señalética estaba clara, recomiendo la ruta",5.0,3,48,6,0,Positivo
+18651cac,2025-01-07 18:30:00,Red Bus,Redbus,No especificado,La Florida,"Tomé trolebús en macul, en hora punta mañana con clima soleado, el conductor fue amable, recomiendo la ruta",4.0,16,53,0,0,Positivo
+4e2448b4,2025-05-20 13:03:00,Metrotren,No especificado,No especificado,Providencia,"Tomé metro en cerrillos, el viaje fue normal",3.0,19,50,7,3,Neutro
+5d43897c,2024-03-30 12:17:00,Bus Interurbano,Redbus,No especificado,Independencia,"Tomé red bus en lo barnechea, me sentí inseguro por discusión entre pasajeros, deberían mejorar el servicio",1.0,20,41,10,1,Negativo
+0ffaf80f,2024-09-06 20:19:00,Red Bus,Subus,No especificado,San Bernardo,"En hora punta tarde con clima lluvia, me sentí inseguro por discusión entre pasajeros",1.0,14,21,3,1,Negativo
+c3e3166f,2024-06-08 18:43:00,Trolebús,No especificado,No especificado,Peñalolén,"Viajé por metro, demora excesiva",2.0,17,28,0,1,Negativo
+df8cecc5,2024-01-16 01:17:00,Red Bus,Alsacia,No especificado,Puente Alto,"Viajé por metrotren, hubo fiscalización",3.0,8,40,4,1,Neutro
+d1d93f39,2024-11-05 12:20:00,Bus Interurbano,Alsacia,No especificado,Providencia,"Viajé por metrotren, en hora punta mañana con clima lluvia, cambio de andén de último minuto",3.0,7,49,0,0,Neutro
+a00cd9ae,2024-03-13 02:43:00,Trolebús,No especificado,No especificado,Quilicura,"Tomé metrotren en conchalí, el bus se saltó la parada, deberían mejorar el servicio",2.0,19,40,0,1,Negativo
+1176e9dd,2024-10-06 21:26:00,Bus Interurbano,Redbus,No especificado,Peñalolén,"En hora punta mañana con clima nublado, mucha aglomeración",1.0,30,45,2,1,Negativo
+c6fb6644,2025-03-23 08:41:00,Trolebús,No especificado,No especificado,No especificado,"En mediodía con clima lluvia, cambio de andén de último minuto",3.0,13,16,6,0,Neutro
+0ba929b5,2024-12-01 00:21:00,Red Bus,Alsacia,No especificado,Lo Barnechea,"Mucha aglomeración, deberían mejorar el servicio",1.0,15,20,0,2,Negativo
+c47050f2,2025-06-22 02:15:00,Metro,No especificado,L5,La Pintana,"Viajé por trolebús, en hora punta tarde con clima soleado, hubo fiscalización",3.0,10,31,9,0,Neutro
+dbf8a0c0,2025-02-26 18:43:00,Metrotren,No especificado,No especificado,Ñuñoa,"Viajé por red bus, los asientos estaban disponibles, recomiendo la ruta",4.0,16,36,0,1,Positivo
+6d6974d3,2024-07-14 00:12:00,Metrotren,No especificado,No especificado,La Pintana,Mal olor en el vagón,1.0,10,33,5,1,Negativo
+c1b09827,2024-05-31 03:17:00,Trolebús,No especificado,No especificado,Independencia,"Tomé trolebús en conchalí, el aire acondicionado estaba adecuado",4.0,6,22,5,1,Positivo
+48a5bd0b,2024-09-25 23:32:00,Bus Interurbano,Metbus,No especificado,San Miguel,"En hora punta mañana con clima lluvia, me tocó ir de pie parte del trayecto",3.0,12,33,7,1,Neutro
+3bdf9686,2024-04-19 01:16:00,Red Bus,Redbus,No especificado,Ñuñoa,"Viajé por red bus, en hora punta mañana con clima nublado, el metro estaba limpio",4.0,14,19,0,0,Positivo
+99ea1d95,2024-04-07 20:17:00,Metrotren,No especificado,No especificado,San Miguel,"Tomé trolebús en ñuñoa, en hora punta mañana con clima viento, el chofer manejaba brusco",2.0,21,37,5,1,Negativo
+6aad245d,2025-04-26 05:43:00,Metrotren,No especificado,No especificado,No especificado,"Tomé trolebús en ñuñoa, el chofer manejaba brusco, deberían mejorar el servicio",2.0,8,34,9,0,Negativo
+e271d55b,2024-12-15 04:39:00,Metro,No especificado,L6,No especificado,"Tomé metro en conchalí, en hora punta mañana con clima soleado, mal olor en el vagón",1.0,11,22,7,1,Negativo
+f87981db,2025-01-12 15:45:00,Red Bus,Vule,No especificado,San Bernardo,"Viajé por bus interurbano, la ruta fue rápida",4.0,7,35,2,0,Positivo
+392d17c3,2025-02-19 11:24:00,Red Bus,Redbus,No especificado,Las Condes,El chofer manejaba brusco,1.0,30,35,3,0,Negativo
+5cc2f2e8,2024-03-17 03:37:00,Bus Interurbano,Redbus,No especificado,Pedro Aguirre Cerda,"Viajé por metrotren, en hora punta tarde con clima viento, no hubo novedades",3.0,17,22,3,1,Neutro
+992fe633,2024-05-05 22:07:00,Metrotren,No especificado,No especificado,La Florida,Poca frecuencia,2.0,19,31,1,1,Negativo
+1a7518e7,2024-07-25 00:41:00,Trolebús,No especificado,No especificado,Renca,"Tomé red bus en lo barnechea, en hora punta mañana con clima viento, el aire acondicionado estaba adecuado",4.0,11,27,6,0,Positivo
+f36dbfa9,2024-01-21 16:46:00,Red Bus,Redbus,No especificado,La Pintana,"Tomé metro en quilicura, hubo fiscalización",3.0,17,22,2,1,Neutro
+8b0a9b05,2024-12-22 19:22:00,Metro,No especificado,L4,Santiago Centro,"Tomé bus interurbano en quilicura, en hora punta tarde con clima viento, bajó mucha gente en la estación",3.0,10,34,6,1,Neutro
+53ec5df3,2025-03-31 16:18:00,Bus Interurbano,Metbus,No especificado,Maipú,"Tomé metro en santiago centro, en noche con clima lluvia, poca frecuencia",1.0,18,38,15,0,Negativo
+ac421284,2024-06-13 12:41:00,Metrotren,No especificado,No especificado,Macul,"Viajé por trolebús, en hora punta tarde con clima soleado, el viaje fue normal",3.0,8,38,13,1,Neutro
+d1eb7518,2024-05-02 13:15:00,Metro,No especificado,L6,Santiago Centro,"Viajé por trolebús, en noche con clima viento, los asientos estaban disponibles",4.0,6,39,13,1,Positivo
+fa0f8689,2025-03-21 18:36:00,Metrotren,No especificado,No especificado,San Bernardo,"En mediodía con clima lluvia, hubo una detención prolongada sin explicación, deberían mejorar el servicio",1.0,10,45,6,0,Negativo
+9c5d090d,2025-05-11 18:55:00,Bus Interurbano,Vule,No especificado,Renca,"Tomé trolebús en las condes, en noche con clima viento, el bus se saltó la parada",1.0,17,49,7,0,Negativo
+69e24060,2024-01-19 11:49:00,Bus Interurbano,Redbus,No especificado,Renca,"Viajé por metro, en hora punta mañana con clima soleado, el tiempo de espera fue bajo",4.0,7,58,0,0,Positivo
+f0216054,2025-01-09 05:05:00,Trolebús,No especificado,No especificado,La Florida,Me tocó ir de pie parte del trayecto,3.0,8,26,10,0,Neutro
+3721e6f6,2024-05-10 03:00:00,Metro,No especificado,L4A,Las Condes,"En hora punta tarde con clima nublado, hubo una detención prolongada sin explicación",2.0,25,43,11,1,Negativo
+3fee9a79,2024-09-22 10:50:00,Red Bus,Metbus,No especificado,Macul,"Tomé bus interurbano en santiago centro, me sentí seguro durante el viaje",4.0,14,33,10,1,Positivo
+42916d14,2024-03-23 04:50:00,Red Bus,Redbus,No especificado,Estación Central,"Viajé por metrotren, en hora punta mañana con clima viento, el chofer manejaba brusco, deberían mejorar el servicio",1.0,7,22,1,1,Negativo
+944555f5,2024-11-03 11:53:00,Trolebús,No especificado,No especificado,Maipú,"Viajé por metrotren, en noche con clima nublado, poca frecuencia",2.0,17,31,9,0,Negativo
+9981d103,2025-06-24 01:24:00,Bus Interurbano,Redbus,No especificado,Recoleta,"Tomé red bus en estación central, en mediodía con clima soleado, cambio de andén de último minuto",3.0,11,31,5,2,Neutro
+840f59c6,2024-09-27 07:08:00,Trolebús,No especificado,No especificado,Ñuñoa,"Viajé por red bus, me sentí seguro durante el viaje",4.0,6,20,0,0,Positivo
+bceef038,2025-04-23 02:05:00,Red Bus,Redbus,No especificado,Providencia,"Viajé por red bus, en noche con clima soleado, el aire acondicionado estaba adecuado",4.0,0,40,0,2,Positivo
+b5b1ae83,2024-03-30 09:10:00,Red Bus,Alsacia,No especificado,Quilicura,"En hora punta tarde con clima soleado, me sentí seguro durante el viaje",4.0,10,47,9,4,Positivo
+0922cf3d,2024-06-11 13:13:00,Trolebús,No especificado,No especificado,Maipú,Mucha aglomeración,2.0,16,51,9,0,Negativo
+0a08b036,2024-01-13 15:58:00,Red Bus,Alsacia,No especificado,Santiago Centro,"En hora punta tarde con clima lluvia, me sentí seguro durante el viaje",5.0,0,45,4,1,Positivo
+53c8b0d9,2024-06-27 18:39:00,Bus Interurbano,Redbus,No especificado,La Florida,"Sistema de pago falló, deberían mejorar el servicio",1.0,19,19,3,2,Negativo
+f98021b6,2024-09-09 00:59:00,Red Bus,Stp,No especificado,Renca,"En hora punta mañana con clima soleado, el chofer manejaba brusco",1.0,23,10,3,1,Negativo
+6c153bb2,2025-04-11 11:34:00,Metro,No especificado,L6,La Pintana,La aplicación funcionó perfecto,4.0,5,5,6,1,Positivo
+85927768,2024-03-25 00:20:00,Metrotren,No especificado,No especificado,Huechuraba,"En noche con clima nublado, el chofer manejaba brusco, deberían mejorar el servicio",2.0,19,31,4,1,Negativo
+ba79f868,2024-11-11 17:03:00,Bus Interurbano,Vule,No especificado,San Miguel,"Me sentí seguro durante el viaje, recomiendo la ruta",5.0,10,35,5,0,Positivo
+f0c4a9c0,2024-09-19 16:28:00,Metro,No especificado,L6,San Miguel,"En noche con clima nublado, poca frecuencia",2.0,12,44,5,0,Negativo
+95b6c45a,2024-03-27 13:23:00,Metro,No especificado,L4A,Pedro Aguirre Cerda,"Viajé por red bus, en noche con clima viento, el aire acondicionado estaba adecuado",5.0,1,29,5,0,Positivo
+cb623be4,2024-07-25 15:42:00,Metrotren,No especificado,No especificado,Conchalí,"En noche con clima soleado, el aire acondicionado estaba adecuado",5.0,11,31,1,1,Positivo
+c4ce994a,2025-02-14 23:19:00,Trolebús,No especificado,No especificado,La Pintana,"En hora punta tarde con clima nublado, hubo un leve retraso",3.0,11,31,0,1,Neutro
+02fb464d,2025-06-07 14:20:00,Bus Interurbano,Vule,No especificado,Pedro Aguirre Cerda,"Viajé por metrotren, el tiempo de espera fue bajo, recomiendo la ruta",5.0,9,41,10,0,Positivo
+1328758d,2025-01-03 12:45:00,Metrotren,No especificado,No especificado,Puente Alto,Sistema de pago falló,2.0,18,39,5,0,Negativo
+da83ffd7,2025-01-23 02:16:00,Trolebús,No especificado,No especificado,Recoleta,"Viajé por trolebús, en hora punta mañana con clima viento, demora excesiva",2.0,18,26,7,0,Negativo
+caa2c731,2025-01-06 15:20:00,Bus Interurbano,Stp,No especificado,Recoleta,"Viajé por trolebús, el aire acondicionado no funcionaba",1.0,13,34,1,0,Negativo
+18f214ee,2024-07-21 12:18:00,Bus Interurbano,Redbus,No especificado,Ñuñoa,"En noche con clima viento, el aire acondicionado estaba adecuado",4.0,11,47,1,1,Positivo
+4e172261,2025-01-03 17:19:00,Bus Interurbano,Metbus,No especificado,Ñuñoa,"Viajé por metrotren, en hora punta mañana con clima viento, hubo fiscalización",3.0,1,34,1,0,Neutro
+a5b5221a,2025-05-02 04:38:00,Bus Interurbano,Stp,No especificado,Peñalolén,"En noche con clima soleado, el bus se saltó la parada",1.0,6,38,3,0,Negativo
+8c5e1ba9,2025-06-06 10:47:00,Bus Interurbano,Subus,No especificado,Santiago Centro,"Viajé por metrotren, el chofer manejaba brusco",1.0,14,40,8,0,Negativo
+dcb7c157,2024-02-05 11:06:00,Metrotren,No especificado,No especificado,La Pintana,,1.0,22,36,7,0,Negativo
+2b87967f,2024-12-27 08:30:00,Red Bus,Alsacia,No especificado,Renca,"Viajé por metro, el metro estaba limpio, recomiendo la ruta",4.0,4,37,7,1,Positivo
+1869573f,2025-03-22 06:34:00,Bus Interurbano,Metbus,No especificado,Recoleta,"Tomé red bus en recoleta, mal olor en el vagón",2.0,15,40,11,0,Negativo
+6e1fb89d,2024-04-30 16:59:00,Bus Interurbano,Stp,No especificado,Lo Barnechea,,4.0,3,37,5,0,Positivo
+12500723,2025-02-17 20:45:00,Bus Interurbano,Subus,No especificado,San Bernardo,"Tomé metro en pedro aguirre cerda, sistema de pago falló",2.0,17,35,0,1,Negativo
+19ae9b8d,2024-02-14 01:13:00,Bus Interurbano,Stp,No especificado,Lo Barnechea,"Tomé bus interurbano en puente alto, en hora punta mañana con clima lluvia, el tiempo de espera fue bajo",5.0,8,36,5,1,Positivo
+261c23e3,2024-02-21 12:28:00,Red Bus,Alsacia,No especificado,Renca,"Tomé trolebús en huechuraba, en noche con clima viento, demora excesiva, deberían mejorar el servicio",1.0,17,19,0,0,Negativo
+7b1dafdf,2025-04-12 16:28:00,Metro,No especificado,L3,Ñuñoa,"Tomé red bus en peñalolén, en mediodía con clima lluvia, poca frecuencia",2.0,16,33,7,2,Negativo
+cbbaf9ad,2025-01-28 09:19:00,Red Bus,Redbus,No especificado,Providencia,"Viajé por bus interurbano, me sentí inseguro por discusión entre pasajeros",1.0,16,39,1,1,Negativo
+81bf6282,2025-03-04 14:03:00,Red Bus,Redbus,No especificado,Estación Central,"Viajé por trolebús, en hora punta tarde con clima nublado, cambio de andén de último minuto",3.0,9,30,9,1,Neutro
+af3c9605,2024-04-21 23:15:00,Metrotren,No especificado,No especificado,Recoleta,"Viajé por metrotren, en hora punta tarde con clima viento, sistema de pago falló",2.0,12,25,3,1,Negativo
+e8e55192,2024-07-28 12:06:00,Metro,No especificado,L2,Lo Barnechea,"En hora punta tarde con clima soleado, muy buen servicio",5.0,7,36,9,0,Positivo
+73d0ba3c,2024-02-19 13:43:00,Metrotren,No especificado,No especificado,Estación Central,"La señalética estaba clara, recomiendo la ruta",5.0,10,41,6,0,Positivo
+c01c70ed,2024-05-09 18:08:00,Metrotren,No especificado,No especificado,Cerrillos,"La señalética estaba clara, recomiendo la ruta",5.0,6,41,8,0,Positivo
+3e664e79,2024-11-06 17:03:00,Trolebús,No especificado,No especificado,Providencia,"En hora punta mañana con clima nublado, muy buen servicio",4.0,5,27,6,2,Positivo
+1d55da32,2024-06-03 13:40:00,Metro,No especificado,L1,La Florida,Mucha aglomeración,2.0,15,25,1,0,Negativo
+5ef01093,2025-01-01 11:51:00,Metro,No especificado,L2,Renca,"Tomé red bus en puente alto, muy buen servicio",4.0,5,32,7,0,Positivo
+73459be0,2025-05-26 11:09:00,Trolebús,No especificado,No especificado,Cerrillos,"Viajé por trolebús, la señalética estaba clara",4.0,3,31,7,1,Positivo
+bb1bc17e,2024-03-16 17:28:00,Trolebús,No especificado,No especificado,Quilicura,"Viajé por trolebús, en hora punta mañana con clima viento, el conductor fue amable",4.0,6,33,0,0,Positivo
+84cfdf4b,2024-02-26 17:33:00,Metro,No especificado,L5,Renca,"En hora punta mañana con clima soleado, el conductor fue amable, recomiendo la ruta",4.0,2,52,0,1,Positivo
+83a130b8,2024-01-02 00:21:00,Red Bus,Stp,No especificado,Peñalolén,"Viajé por trolebús, la aplicación funcionó perfecto",5.0,13,24,4,1,Positivo
+2e9b2d5b,2024-07-25 19:12:00,Metro,No especificado,L4A,Ñuñoa,Demora excesiva,2.0,27,51,10,0,Negativo
+0db64035,2025-01-02 04:37:00,Red Bus,Stp,No especificado,Ñuñoa,"Viajé por metrotren, el metro estaba limpio",5.0,0,35,10,0,Positivo
+f23a2a0e,2024-01-16 03:28:00,Metro,No especificado,L4A,La Pintana,"Tomé bus interurbano en quilicura, en hora punta tarde con clima nublado, el chofer manejaba brusco",2.0,15,21,3,1,Negativo
+d0f175ef,2024-10-03 13:43:00,Red Bus,Alsacia,No especificado,Recoleta,"En mediodía con clima viento, me sentí seguro durante el viaje",5.0,9,32,9,1,Positivo
+791f202b,2024-12-26 08:08:00,Bus Interurbano,Redbus,No especificado,Lo Barnechea,"En hora punta tarde con clima nublado, el metro estaba limpio",4.0,11,50,6,2,Positivo
+aa206a87,2025-03-31 22:43:00,Metro,No especificado,L5,Huechuraba,"Tomé bus interurbano en puente alto, en hora punta mañana con clima viento, ruidos molestos, deberían mejorar el servicio",2.0,6,47,8,1,Negativo
+621eb03a,2025-04-03 09:57:00,Metrotren,No especificado,No especificado,Providencia,Cambio de andén de último minuto,3.0,22,27,8,0,Neutro
+c183c68b,2025-02-01 08:40:00,Metro,No especificado,L2,Quilicura,"Tomé metro en puente alto, en hora punta tarde con clima viento, demora excesiva, deberían mejorar el servicio",2.0,25,25,7,1,Negativo
+c823532d,2025-03-13 08:45:00,Metrotren,No especificado,No especificado,La Pintana,"Viajé por bus interurbano, hubo una detención prolongada sin explicación, deberían mejorar el servicio",1.0,13,39,3,2,Negativo
+3b95acb2,2024-04-17 02:34:00,Red Bus,Subus,No especificado,Huechuraba,"Tomé metrotren en providencia, en hora punta tarde con clima soleado, muy buen servicio",5.0,5,25,3,0,Positivo
+bac26154,2024-06-10 12:59:00,Metrotren,No especificado,No especificado,Conchalí,El aire acondicionado no funcionaba,1.0,8,46,6,0,Negativo
+9ce1d21a,2025-02-16 22:13:00,Red Bus,Stp,No especificado,La Florida,"Viajé por metro, me tocó ir de pie parte del trayecto",3.0,9,22,1,2,Neutro
+695008e1,2024-08-21 19:33:00,Red Bus,Redbus,No especificado,La Florida,"Viajé por metrotren, hubo una detención prolongada sin explicación, deberían mejorar el servicio",1.0,13,38,11,0,Negativo
+f3b7592f,2024-12-31 21:06:00,Metrotren,No especificado,No especificado,Renca,"Viajé por red bus, en hora punta tarde con clima soleado, me sentí seguro durante el viaje, recomiendo la ruta",4.0,9,28,8,1,Positivo
+f0000050,2024-10-10 01:25:00,Trolebús,No especificado,No especificado,Providencia,"Tomé bus interurbano en san miguel, en hora punta tarde con clima viento, bajó mucha gente en la estación",3.0,16,30,9,0,Neutro
+ee20cb8d,2024-02-14 07:12:00,Bus Interurbano,Stp,No especificado,La Florida,Mal olor en el vagón,2.0,11,37,5,0,Negativo
+24f9b89d,2025-05-27 16:08:00,Trolebús,No especificado,No especificado,Maipú,"Tomé metro en san miguel, sistema de pago falló, deberían mejorar el servicio",1.0,24,32,0,0,Negativo
+329c7cdb,2024-04-12 11:30:00,Red Bus,Stp,No especificado,Puente Alto,"Tomé trolebús en macul, los asientos estaban disponibles, recomiendo la ruta",5.0,12,33,3,1,Positivo
+bb559d48,2024-02-17 19:00:00,Metro,No especificado,L2,Puente Alto,"Viajé por metro, bajó mucha gente en la estación",3.0,12,45,2,1,Neutro
+d97b7d02,2024-09-29 22:04:00,Red Bus,Vule,No especificado,Peñalolén,,5.0,6,45,0,1,Positivo
+f40eace9,2024-04-19 17:30:00,Metrotren,No especificado,No especificado,San Miguel,"En noche con clima soleado, me tocó ir de pie parte del trayecto",3.0,10,26,2,1,Neutro
+a5c6531f,2025-07-01 05:07:00,Trolebús,No especificado,No especificado,Independencia,"Tomé metro en puente alto, mal olor en el vagón",1.0,11,35,8,0,Negativo
+b6d2a254,2024-10-28 18:31:00,Trolebús,No especificado,No especificado,Estación Central,"Viajé por trolebús, me sentí seguro durante el viaje",5.0,14,47,8,2,Positivo
+0f3de193,2024-01-25 06:44:00,Bus Interurbano,Alsacia,No especificado,Recoleta,"Tomé metrotren en maipú, en mediodía con clima soleado, hubo fiscalización",3.0,11,34,4,0,Neutro
+443082ed,2025-06-07 20:33:00,Metrotren,No especificado,No especificado,Recoleta,"Tomé metrotren en san miguel, mucha aglomeración, deberían mejorar el servicio",2.0,17,34,0,0,Negativo
+c81ecfda,2024-02-07 05:34:00,Trolebús,No especificado,No especificado,Macul,"Tomé trolebús en san bernardo, el tiempo de espera fue bajo, recomiendo la ruta",4.0,7,39,6,1,Positivo
+c98fa653,2025-01-27 12:17:00,Trolebús,No especificado,No especificado,La Florida,"Tomé metrotren en santiago centro, cambio de andén de último minuto",3.0,6,42,6,0,Neutro
+11ceeaed,2024-01-31 07:32:00,Metrotren,No especificado,No especificado,Independencia,"En noche con clima soleado, el tiempo de espera fue bajo, recomiendo la ruta",4.0,1,10,3,2,Positivo
+2caf2c31,2025-05-16 06:03:00,Metro,No especificado,L2,Providencia,"Viajé por bus interurbano, en hora punta mañana con clima lluvia, sistema de pago falló",1.0,22,46,6,0,Negativo
+3346f4ee,2024-05-08 23:26:00,Trolebús,No especificado,No especificado,San Bernardo,"Tomé red bus en providencia, en hora punta tarde con clima viento, ruidos molestos",2.0,15,35,3,0,Negativo
+80095e9d,2024-05-14 12:00:00,Bus Interurbano,Stp,No especificado,Conchalí,No hubo novedades,3.0,15,36,10,0,Neutro
+378e4b5c,2024-04-18 22:28:00,Red Bus,Vule,No especificado,Conchalí,"Viajé por metrotren, no hubo novedades",3.0,17,45,10,2,Neutro
+60248d4a,2024-01-27 04:29:00,Trolebús,No especificado,No especificado,San Miguel,"Tomé metro en cerrillos, hubo un leve retraso",3.0,7,29,3,1,Neutro
+8495fb8d,2025-04-07 01:58:00,Red Bus,Metbus,No especificado,Macul,"Viajé por metrotren, la señalética estaba clara",4.0,10,33,6,0,Positivo
+f0c39c16,2024-08-25 22:16:00,Metrotren,No especificado,No especificado,Quilicura,"Tomé red bus en recoleta, en hora punta mañana con clima nublado, los asientos estaban disponibles",5.0,10,34,9,1,Positivo
+2249cdcc,2025-05-14 04:26:00,Bus Interurbano,Subus,No especificado,Lo Barnechea,"En hora punta mañana con clima nublado, ruidos molestos, deberían mejorar el servicio",2.0,16,40,7,1,Negativo
+cfba85fc,2024-02-21 08:32:00,Metro,No especificado,L3,Conchalí,"Viajé por red bus, bajó mucha gente en la estación",3.0,4,39,7,1,Neutro
+8a27e6c9,2025-04-03 22:21:00,Metro,No especificado,L5,Maipú,"En hora punta tarde con clima soleado, mucha aglomeración",1.0,17,39,3,1,Negativo
+7846e0fc,2025-03-05 19:51:00,Metrotren,No especificado,No especificado,Pedro Aguirre Cerda,"Viajé por trolebús, en hora punta mañana con clima nublado, me sentí seguro durante el viaje",4.0,15,26,4,2,Positivo
+54c1ea62,2024-08-15 11:38:00,Red Bus,Subus,No especificado,Maipú,"Viajé por metro, poca frecuencia",1.0,23,32,6,2,Negativo
+442ea8ca,2024-04-03 03:23:00,Metro,No especificado,L1,Macul,Mucha aglomeración,2.0,23,32,11,0,Negativo
+9ab7a8b6,2024-09-13 02:57:00,Metrotren,No especificado,No especificado,Huechuraba,"En mediodía con clima lluvia, la ruta fue rápida",4.0,7,44,6,1,Positivo
+fc9866a9,2025-06-17 12:06:00,Metrotren,No especificado,No especificado,Ñuñoa,"En hora punta tarde con clima lluvia, muy buen servicio",4.0,13,29,2,0,Positivo
+bf2434da,2025-04-15 18:27:00,Metrotren,No especificado,No especificado,Providencia,"Viajé por metro, en mediodía con clima nublado, cambio de andén de último minuto",3.0,9,28,3,2,Neutro
+c56996f6,2025-03-11 21:56:00,Trolebús,No especificado,No especificado,Recoleta,"Tomé red bus en huechuraba, muy buen servicio",5.0,0,33,0,0,Positivo
+04f37895,2024-09-27 04:09:00,Red Bus,Metbus,No especificado,No especificado,"Tomé metrotren en recoleta, el bus se saltó la parada",2.0,18,36,6,1,Negativo
+de760550,2025-02-25 13:53:00,Trolebús,No especificado,No especificado,No especificado,"Viajé por bus interurbano, el conductor fue amable",4.0,4,35,12,1,Positivo
+478f593f,2024-04-08 23:51:00,Metro,No especificado,L1,Santiago Centro,"Tomé bus interurbano en quilicura, muy buen servicio, recomiendo la ruta",4.0,2,45,8,1,Positivo
+0c0b8c86,2024-12-18 08:05:00,Trolebús,No especificado,No especificado,Renca,"Tomé trolebús en puente alto, en hora punta tarde con clima lluvia, el aire acondicionado no funcionaba, deberían mejorar el servicio",2.0,19,29,7,1,Negativo
+9f758f76,2024-01-03 09:35:00,Metrotren,No especificado,No especificado,Macul,"Viajé por metrotren, en hora punta mañana con clima nublado, demora excesiva",1.0,11,33,4,0,Negativo
+00ec5b68,2025-06-14 03:14:00,Bus Interurbano,Redbus,No especificado,La Pintana,"Tomé red bus en renca, el bus llegó a tiempo",4.0,4,49,2,1,Positivo
+253a4ab6,2025-05-15 18:34:00,Red Bus,Subus,No especificado,San Miguel,"Tomé trolebús en recoleta, el metro estaba limpio, recomiendo la ruta",4.0,3,31,5,0,Positivo
+549aca4c,2024-05-12 19:12:00,Bus Interurbano,Vule,No especificado,Cerrillos,"Hubo una detención prolongada sin explicación, deberían mejorar el servicio",1.0,16,31,10,1,Negativo
+cea8cc91,2024-08-15 22:55:00,Bus Interurbano,Stp,No especificado,Quilicura,"En hora punta tarde con clima nublado, muy buen servicio",4.0,0,32,7,2,Positivo
+98c327d0,2025-03-27 03:07:00,Bus Interurbano,Alsacia,No especificado,Macul,"Tomé metro en conchalí, en noche con clima lluvia, la ruta fue rápida, recomiendo la ruta",5.0,9,29,3,2,Positivo
+c1b1da0f,2024-01-26 22:58:00,Metrotren,No especificado,No especificado,La Florida,"Tomé trolebús en conchalí, el bus se saltó la parada",2.0,20,25,6,0,Negativo
+11ab549b,2024-08-02 12:18:00,Metro,No especificado,L6,Las Condes,Demora excesiva,1.0,16,21,8,0,Negativo
+4f868e81,2025-02-18 01:30:00,Trolebús,No especificado,No especificado,Quilicura,"Viajé por bus interurbano, hubo fiscalización",3.0,6,48,3,0,Neutro
+e127f4fb,2024-01-03 22:11:00,Metrotren,No especificado,No especificado,Estación Central,"Viajé por red bus, muy buen servicio",4.0,2,30,6,0,Positivo
+86f26a2f,2025-05-27 15:15:00,Bus Interurbano,Alsacia,No especificado,Conchalí,"Tomé trolebús en huechuraba, en hora punta mañana con clima lluvia, no hubo novedades",3.0,14,38,4,0,Neutro
+3ca8b185,2024-05-26 23:16:00,Red Bus,Alsacia,No especificado,Renca,"Tomé trolebús en recoleta, me tocó ir de pie parte del trayecto",3.0,11,42,6,1,Neutro
+f13f55bf,2024-09-26 00:15:00,Metrotren,No especificado,No especificado,Las Condes,"Viajé por trolebús, en hora punta mañana con clima viento, muy buen servicio",5.0,14,51,6,0,Positivo
+a97f0a60,2024-07-17 02:36:00,Trolebús,No especificado,No especificado,San Bernardo,"Tomé red bus en recoleta, en mediodía con clima lluvia, hubo fiscalización",3.0,15,49,4,0,Neutro
+1810daf0,2024-11-14 14:12:00,Metrotren,No especificado,No especificado,Macul,"Viajé por trolebús, el viaje fue normal",3.0,12,47,3,0,Neutro
+9a8598bb,2024-04-14 11:42:00,Metrotren,No especificado,No especificado,Ñuñoa,"En noche con clima viento, hubo un leve retraso",3.0,15,31,11,0,Neutro
+ef958a2d,2024-04-19 23:53:00,Red Bus,Stp,No especificado,Providencia,"Tomé bus interurbano en renca, en hora punta tarde con clima viento, los asientos estaban disponibles",4.0,16,39,1,2,Positivo
+1718bf74,2024-08-08 21:06:00,Metro,No especificado,L1,La Florida,"En noche con clima soleado, hubo un leve retraso",3.0,7,29,1,0,Neutro
+4fd6206e,2025-03-18 08:55:00,Trolebús,No especificado,No especificado,Estación Central,"En mediodía con clima viento, el viaje fue normal",3.0,16,5,1,1,Neutro
+155be19f,2025-06-30 13:09:00,Trolebús,No especificado,No especificado,San Miguel,"Viajé por metro, en mediodía con clima soleado, los asientos estaban disponibles, recomiendo la ruta",4.0,4,30,1,0,Positivo
+e016f84f,2024-09-12 02:11:00,Trolebús,No especificado,No especificado,Ñuñoa,"Tomé metro en estación central, en hora punta mañana con clima viento, el bus llegó a tiempo, recomiendo la ruta",4.0,7,28,2,3,Positivo
+38bed815,2024-03-28 19:49:00,Metro,No especificado,L6,Estación Central,"Viajé por red bus, me tocó ir de pie parte del trayecto",3.0,4,18,7,0,Neutro
+81a90aa2,2025-06-20 08:56:00,Metro,No especificado,L2,Macul,"Tomé bus interurbano en recoleta, mal olor en el vagón, deberían mejorar el servicio",1.0,23,35,8,0,Negativo
+296a5317,2024-11-19 12:51:00,Bus Interurbano,Subus,No especificado,Santiago Centro,"Tomé bus interurbano en maipú, la ruta fue rápida, recomiendo la ruta",5.0,10,39,11,0,Positivo
+a27f7959,2024-06-09 14:27:00,Metrotren,No especificado,No especificado,Ñuñoa,"En mediodía con clima viento, el conductor fue amable, recomiendo la ruta",4.0,9,27,5,1,Positivo
+5515e181,2024-06-09 08:32:00,Metrotren,No especificado,No especificado,Renca,"Viajé por metrotren, hubo una detención prolongada sin explicación",2.0,17,31,9,2,Negativo
+5b83fe2b,2024-11-03 19:35:00,Bus Interurbano,Vule,No especificado,Conchalí,"En noche con clima nublado, ruidos molestos, deberían mejorar el servicio",2.0,26,37,3,0,Negativo
+f9f9556a,2024-04-10 13:13:00,Bus Interurbano,Subus,No especificado,Quilicura,"Tomé bus interurbano en la pintana, mal olor en el vagón",2.0,16,32,0,3,Negativo
+67820994,2024-01-22 07:50:00,Trolebús,No especificado,No especificado,La Pintana,"Viajé por red bus, en noche con clima viento, no hubo novedades",3.0,19,26,0,2,Neutro
+b34608e8,2025-03-22 17:49:00,Bus Interurbano,Metbus,No especificado,La Florida,"Tomé metrotren en las condes, en noche con clima lluvia, el aire acondicionado no funcionaba, deberían mejorar el servicio",2.0,18,49,6,1,Negativo
+5a0f01d8,2024-10-08 06:04:00,Metrotren,No especificado,No especificado,Renca,El aire acondicionado no funcionaba,2.0,13,33,9,0,Negativo
+e6d097dc,2025-06-03 00:31:00,Red Bus,Metbus,No especificado,La Florida,"Viajé por red bus, mal olor en el vagón, deberían mejorar el servicio",2.0,18,40,8,2,Negativo
+f904e763,2024-05-18 07:08:00,Red Bus,Subus,No especificado,La Pintana,"Viajé por trolebús, el chofer manejaba brusco",1.0,7,25,5,1,Negativo
+ef5ce4f2,2024-09-11 07:01:00,Metro,No especificado,L2,Providencia,"Tomé trolebús en la pintana, en hora punta mañana con clima nublado, muy buen servicio, recomiendo la ruta",5.0,10,24,0,0,Positivo
+ed1ec89b,2025-05-09 19:01:00,Red Bus,Redbus,No especificado,Pedro Aguirre Cerda,"Viajé por red bus, en noche con clima soleado, el chofer manejaba brusco",1.0,26,51,6,1,Negativo
+1a79164e,2024-04-07 02:13:00,Metrotren,No especificado,No especificado,Providencia,"Tomé red bus en ñuñoa, en hora punta mañana con clima nublado, el metro estaba limpio",4.0,6,50,3,0,Positivo
+ead0381f,2025-05-27 10:48:00,Bus Interurbano,Alsacia,No especificado,La Florida,"En noche con clima lluvia, mal olor en el vagón",2.0,11,34,0,0,Negativo
+845ebc12,2025-04-08 15:59:00,Red Bus,Subus,No especificado,Estación Central,"Tomé metrotren en huechuraba, en hora punta mañana con clima soleado, me sentí inseguro por discusión entre pasajeros, deberían mejorar el servicio",2.0,6,54,1,1,Negativo
+91c4c4db,2024-03-01 10:19:00,Bus Interurbano,Vule,No especificado,Santiago Centro,"Viajé por bus interurbano, me sentí seguro durante el viaje",4.0,3,34,3,1,Positivo
+ae6a455e,2024-09-22 21:06:00,Red Bus,Alsacia,No especificado,Conchalí,"Tomé metro en cerrillos, en noche con clima nublado, mucha aglomeración, deberían mejorar el servicio",2.0,19,49,9,1,Negativo
+75c403a6,2024-07-11 12:42:00,Red Bus,Metbus,No especificado,Ñuñoa,"Viajé por metro, muy buen servicio",4.0,6,29,6,0,Positivo
+cd3a763f,2024-01-13 09:53:00,Red Bus,Alsacia,No especificado,Recoleta,"Viajé por bus interurbano, en noche con clima nublado, me tocó ir de pie parte del trayecto",3.0,10,40,5,0,Neutro
+685962f8,2024-02-11 20:17:00,Trolebús,No especificado,No especificado,Pedro Aguirre Cerda,"Tomé metro en san bernardo, en noche con clima nublado, sistema de pago falló",1.0,11,38,6,0,Negativo
+95fc1723,2025-05-21 20:24:00,Bus Interurbano,Redbus,No especificado,Lo Barnechea,"Viajé por metro, en mediodía con clima nublado, el bus se saltó la parada",2.0,22,44,1,0,Negativo
+d48d24af,2024-04-30 13:18:00,Trolebús,No especificado,No especificado,Cerrillos,"Tomé trolebús en conchalí, en hora punta tarde con clima viento, cambio de andén de último minuto",3.0,13,18,0,2,Neutro
+b84f52a8,2025-05-05 11:25:00,Metrotren,No especificado,No especificado,Huechuraba,"En noche con clima lluvia, el metro estaba limpio, recomiendo la ruta",5.0,6,22,5,1,Positivo
+3eed68dd,2024-11-27 20:45:00,Trolebús,No especificado,No especificado,Estación Central,"En noche con clima lluvia, el bus se saltó la parada, deberían mejorar el servicio",2.0,22,34,3,0,Negativo
+d93c9dd7,2025-02-18 15:14:00,Metrotren,No especificado,No especificado,Providencia,"Viajé por bus interurbano, la señalética estaba clara",5.0,10,42,0,0,Positivo
+e2f74230,2024-10-22 15:52:00,Red Bus,Stp,No especificado,Lo Barnechea,Demora excesiva,1.0,16,42,2,1,Negativo
+1f43eb18,2024-05-30 11:19:00,Metro,No especificado,L4A,Recoleta,"Tomé bus interurbano en huechuraba, en noche con clima lluvia, muy buen servicio, recomiendo la ruta",4.0,6,30,10,0,Positivo
+a1c0ef09,2024-08-16 18:10:00,Red Bus,Redbus,No especificado,Peñalolén,"En hora punta tarde con clima soleado, me tocó ir de pie parte del trayecto",3.0,9,37,7,2,Neutro
+0620f8c6,2024-02-14 15:15:00,Metrotren,No especificado,No especificado,La Pintana,"Viajé por metrotren, en mediodía con clima nublado, hubo un leve retraso",3.0,13,48,4,0,Neutro
+8d7d50bb,2024-01-24 03:40:00,Trolebús,No especificado,No especificado,Independencia,"En hora punta mañana con clima nublado, mucha aglomeración",1.0,13,42,10,0,Negativo
+4ac1665e,2024-11-20 02:12:00,Metro,No especificado,L1,Ñuñoa,"Viajé por red bus, hubo un leve retraso",3.0,18,51,3,1,Neutro
+46fc4fda,2024-01-16 05:09:00,Metro,No especificado,L2,Las Condes,"En noche con clima nublado, hubo un leve retraso",3.0,17,29,5,1,Neutro
+4ef7b1e1,2024-01-07 05:28:00,Red Bus,Stp,No especificado,San Miguel,"Tomé trolebús en quilicura, en noche con clima lluvia, demora excesiva",2.0,8,46,7,1,Negativo
+00efe836,2024-02-24 04:24:00,Metrotren,No especificado,No especificado,San Miguel,"Viajé por metrotren, en mediodía con clima viento, demora excesiva",2.0,19,43,10,2,Negativo
+aa94f74e,2025-03-19 20:38:00,Trolebús,No especificado,No especificado,Huechuraba,"Tomé bus interurbano en providencia, me sentí inseguro por discusión entre pasajeros, deberían mejorar el servicio",2.0,16,39,8,0,Negativo
+868969e8,2024-12-17 00:45:00,Metrotren,No especificado,No especificado,Ñuñoa,"Tomé red bus en huechuraba, en noche con clima nublado, hubo un leve retraso",3.0,12,18,3,0,Neutro
+26c897f4,2024-03-29 14:14:00,Red Bus,Redbus,No especificado,Lo Barnechea,El viaje fue normal,3.0,13,24,5,1,Neutro
+40f3ccdb,2025-06-23 03:04:00,Trolebús,No especificado,No especificado,Macul,"En mediodía con clima viento, bajó mucha gente en la estación",3.0,2,44,1,0,Neutro
+8e2bb00d,2024-12-16 12:56:00,Metrotren,No especificado,No especificado,Lo Barnechea,"En mediodía con clima viento, el aire acondicionado estaba adecuado, recomiendo la ruta",5.0,6,56,11,1,Positivo
+8afdde02,2024-05-19 22:01:00,Bus Interurbano,Subus,No especificado,Ñuñoa,"Tomé trolebús en san miguel, en hora punta tarde con clima viento, el aire acondicionado no funcionaba, deberían mejorar el servicio",2.0,14,48,9,0,Negativo
+05e29c61,2025-03-25 04:47:00,Metro,No especificado,L3,Santiago Centro,"Viajé por red bus, cambio de andén de último minuto",3.0,14,33,3,0,Neutro
+a43ae012,2024-11-28 07:56:00,Red Bus,Vule,No especificado,Renca,"Tomé bus interurbano en renca, en hora punta tarde con clima soleado, la ruta fue rápida",4.0,9,43,5,1,Positivo
+2dc9f054,2024-07-10 07:03:00,Metrotren,No especificado,No especificado,San Miguel,"Tomé red bus en quilicura, en noche con clima viento, hubo un leve retraso",3.0,8,29,7,0,Neutro
+db119539,2024-11-06 04:10:00,Red Bus,Alsacia,No especificado,Puente Alto,"Mal olor en el vagón, deberían mejorar el servicio",2.0,14,33,3,0,Negativo
+abdc01b9,2024-06-07 18:25:00,Metrotren,No especificado,No especificado,Quilicura,"Viajé por red bus, en mediodía con clima viento, el viaje fue normal",3.0,10,31,3,2,Neutro
+877c383b,2024-04-26 19:32:00,Metro,No especificado,L5,Las Condes,"Tomé bus interurbano en providencia, me sentí seguro durante el viaje",5.0,11,47,2,1,Positivo
+f6d3aeb6,2024-09-22 15:38:00,Trolebús,No especificado,No especificado,San Miguel,"Tomé metrotren en puente alto, la aplicación funcionó perfecto",4.0,15,32,8,2,Positivo
+84a452cf,2025-02-27 06:48:00,Red Bus,Subus,No especificado,San Bernardo,"Tomé metrotren en cerrillos, en mediodía con clima lluvia, poca frecuencia",2.0,22,31,3,2,Negativo
+116b4905,2024-08-15 21:08:00,Bus Interurbano,Stp,No especificado,Recoleta,"Viajé por metro, en hora punta tarde con clima lluvia, el tiempo de espera fue bajo, recomiendo la ruta",5.0,9,49,2,0,Positivo
+e2efafc2,2024-09-11 05:38:00,Metrotren,No especificado,No especificado,No especificado,"Tomé metrotren en la florida, en hora punta mañana con clima lluvia, el bus se saltó la parada",1.0,16,30,2,2,Negativo
+5dc68921,2024-03-30 18:18:00,Red Bus,Vule,No especificado,Pedro Aguirre Cerda,"Viajé por red bus, en mediodía con clima soleado, el bus se saltó la parada",2.0,13,35,1,1,Negativo
+3ac86387,2024-07-09 12:28:00,Metro,No especificado,L2,No especificado,"Tomé metrotren en puente alto, los asientos estaban disponibles",5.0,2,20,0,2,Positivo
+51a0b03b,2024-09-11 06:31:00,Bus Interurbano,Metbus,No especificado,Recoleta,"Viajé por metrotren, el metro estaba limpio",4.0,6,28,0,1,Positivo
+da5011ff,2024-08-06 07:38:00,Trolebús,No especificado,No especificado,Independencia,"Tomé metro en macul, en hora punta mañana con clima lluvia, mal olor en el vagón, deberían mejorar el servicio",2.0,22,36,1,0,Negativo
+bba43c17,2024-05-31 21:36:00,Red Bus,Subus,No especificado,Peñalolén,"Viajé por trolebús, el metro estaba limpio, recomiendo la ruta",5.0,0,31,4,0,Positivo
+1e0e7acc,2025-06-12 12:34:00,Trolebús,No especificado,No especificado,La Florida,"Tomé metro en macul, en hora punta tarde con clima soleado, ruidos molestos",1.0,14,27,6,1,Negativo
+5293a83a,2024-05-13 17:24:00,Metro,No especificado,L3,Maipú,"Viajé por metrotren, en mediodía con clima nublado, demora excesiva",1.0,23,38,15,0,Negativo
+c6f7ab7a,2024-09-07 10:57:00,Trolebús,No especificado,No especificado,Lo Barnechea,"Tomé trolebús en ñuñoa, muy buen servicio",4.0,2,38,0,0,Positivo
+5eff391c,2024-10-21 18:46:00,Metrotren,No especificado,No especificado,Ñuñoa,"Sistema de pago falló, deberían mejorar el servicio",2.0,23,29,2,0,Negativo
+7cc2d8ad,2025-04-18 23:37:00,Metro,No especificado,L2,Santiago Centro,"Viajé por trolebús, en mediodía con clima viento, no hubo novedades",3.0,5,29,9,1,Neutro
+6c0d8c38,2025-03-14 02:49:00,Metro,No especificado,L2,Huechuraba,"Viajé por bus interurbano, en hora punta mañana con clima lluvia, me sentí seguro durante el viaje",5.0,1,35,1,0,Positivo
+97d1ae20,2024-07-19 20:56:00,Red Bus,Stp,No especificado,Renca,"El metro estaba limpio, recomiendo la ruta",5.0,6,33,0,2,Positivo
+96b6e982,2024-08-27 04:45:00,Metrotren,No especificado,No especificado,La Pintana,"Viajé por metrotren, el chofer manejaba brusco, deberían mejorar el servicio",1.0,15,42,0,0,Negativo
+a4595d26,2025-06-12 15:37:00,Metrotren,No especificado,No especificado,La Pintana,"En noche con clima viento, el aire acondicionado no funcionaba",2.0,16,45,4,1,Negativo
+8b34ed7b,2025-02-01 19:34:00,Trolebús,No especificado,No especificado,Estación Central,"Tomé metro en providencia, en mediodía con clima lluvia, muy buen servicio, recomiendo la ruta",4.0,3,28,0,2,Positivo
+ff38c046,2024-09-07 02:20:00,Metro,No especificado,L5,Pedro Aguirre Cerda,Los asientos estaban disponibles,4.0,8,59,4,0,Positivo
+112a5489,2025-01-15 01:29:00,Trolebús,No especificado,No especificado,Quilicura,"Viajé por trolebús, cambio de andén de último minuto",3.0,10,31,7,1,Neutro
+18c03552,2024-08-25 04:43:00,Metrotren,No especificado,No especificado,Las Condes,"Viajé por trolebús, ruidos molestos",1.0,15,30,4,0,Negativo
+ce2660eb,2024-12-14 07:48:00,Metrotren,No especificado,No especificado,Macul,"Tomé bus interurbano en independencia, mal olor en el vagón, deberían mejorar el servicio",2.0,18,27,2,1,Negativo
+be62a30e,2025-05-01 15:53:00,Red Bus,Metbus,No especificado,Lo Barnechea,Me tocó ir de pie parte del trayecto,3.0,17,40,10,0,Neutro
+cecb77e6,2024-03-13 04:40:00,Bus Interurbano,Stp,No especificado,Independencia,"En mediodía con clima soleado, mal olor en el vagón",1.0,21,42,4,0,Negativo
+ab9c40ea,2024-05-06 08:17:00,Trolebús,No especificado,No especificado,Quilicura,"En mediodía con clima viento, muy buen servicio, recomiendo la ruta",5.0,8,51,1,2,Positivo
+2b70190c,2025-02-10 00:23:00,Trolebús,No especificado,No especificado,Lo Barnechea,"Tomé red bus en cerrillos, en hora punta tarde con clima soleado, el aire acondicionado estaba adecuado, recomiendo la ruta",5.0,11,23,0,0,Positivo
+f1b1c901,2024-10-25 06:50:00,Metrotren,No especificado,No especificado,Santiago Centro,Muy buen servicio,4.0,4,35,2,0,Positivo
+9b4ff67e,2024-10-12 14:10:00,Metrotren,No especificado,No especificado,Macul,"Viajé por red bus, en hora punta tarde con clima soleado, la aplicación funcionó perfecto",4.0,11,13,4,0,Positivo
+fd348700,2024-02-23 05:51:00,Bus Interurbano,Subus,No especificado,Puente Alto,"En mediodía con clima viento, ruidos molestos",1.0,21,42,4,0,Negativo
+b6bfbc59,2025-06-11 13:47:00,Metrotren,No especificado,No especificado,San Miguel,"Viajé por metro, hubo un leve retraso",3.0,19,45,0,1,Neutro
+88226a64,2025-06-16 20:23:00,Trolebús,No especificado,No especificado,Estación Central,"Viajé por metro, en mediodía con clima nublado, me tocó ir de pie parte del trayecto",3.0,4,47,7,0,Neutro
+db0cfcad,2025-04-23 21:16:00,Metrotren,No especificado,No especificado,Ñuñoa,"Tomé red bus en la pintana, en noche con clima viento, el chofer manejaba brusco, deberían mejorar el servicio",1.0,12,34,4,1,Negativo
+85530baa,2024-05-22 15:15:00,Metrotren,No especificado,No especificado,Recoleta,"Tomé bus interurbano en peñalolén, hubo un leve retraso",3.0,8,29,0,0,Neutro
+98bfa5ca,2024-01-06 02:00:00,Trolebús,No especificado,No especificado,No especificado,"Viajé por bus interurbano, en hora punta tarde con clima viento, sistema de pago falló",2.0,22,26,3,0,Negativo
+0888e7fa,2024-01-28 09:06:00,Red Bus,Vule,No especificado,Lo Barnechea,"Tomé trolebús en santiago centro, muy buen servicio, recomiendo la ruta",4.0,9,43,8,1,Positivo
+c8683bb4,2024-06-04 00:42:00,Metrotren,No especificado,No especificado,Independencia,"Viajé por metro, mucha aglomeración",2.0,11,44,0,2,Negativo
+5fc18799,2024-10-22 04:33:00,Metrotren,No especificado,No especificado,Santiago Centro,"Viajé por metrotren, en hora punta mañana con clima soleado, me sentí inseguro por discusión entre pasajeros",2.0,26,50,0,1,Negativo
+10deb801,2024-09-08 17:19:00,Trolebús,No especificado,No especificado,San Bernardo,"Tomé metrotren en las condes, en noche con clima soleado, muy buen servicio",4.0,4,32,9,2,Positivo
+c64b5727,2024-07-25 18:43:00,Metrotren,No especificado,No especificado,Macul,"Tomé bus interurbano en la pintana, en mediodía con clima lluvia, la aplicación funcionó perfecto, recomiendo la ruta",4.0,0,42,3,1,Positivo
+3e5b1de1,2025-06-18 05:18:00,Bus Interurbano,Redbus,No especificado,Quilicura,"Tomé red bus en quilicura, en mediodía con clima soleado, demora excesiva",2.0,16,34,6,2,Negativo
+93ef7e71,2024-01-06 22:00:00,Metro,No especificado,L3,La Pintana,"Viajé por metro, el metro estaba limpio, recomiendo la ruta",5.0,0,42,8,1,Positivo
+b5e9457b,2025-05-23 19:47:00,Trolebús,No especificado,No especificado,Quilicura,"Viajé por trolebús, en hora punta mañana con clima lluvia, poca frecuencia",1.0,17,33,4,1,Negativo
+85e8e797,2025-02-12 07:37:00,Metrotren,No especificado,No especificado,La Pintana,"Viajé por metrotren, la aplicación funcionó perfecto",5.0,8,33,5,0,Positivo
+bbbf270c,2025-01-25 08:37:00,Bus Interurbano,Redbus,No especificado,Maipú,"Viajé por trolebús, en hora punta tarde con clima nublado, sistema de pago falló, deberían mejorar el servicio",2.0,16,43,2,0,Negativo
+51915646,2024-11-13 09:59:00,Red Bus,Alsacia,No especificado,Ñuñoa,"Tomé metrotren en la pintana, en hora punta mañana con clima nublado, ruidos molestos, deberían mejorar el servicio",2.0,18,47,5,0,Negativo
+256cb36c,2025-03-27 22:16:00,Bus Interurbano,Stp,No especificado,Ñuñoa,"Viajé por metrotren, en noche con clima viento, demora excesiva",2.0,13,36,5,0,Negativo
+2f854778,2024-05-04 01:14:00,Bus Interurbano,Redbus,No especificado,Huechuraba,"Tomé bus interurbano en providencia, mucha aglomeración, deberían mejorar el servicio",2.0,10,29,3,0,Negativo
+50ad9a32,2024-06-21 15:51:00,Metro,No especificado,L6,Pedro Aguirre Cerda,"Viajé por metrotren, el bus se saltó la parada",1.0,16,32,12,1,Negativo
+d70586e7,2024-08-12 03:12:00,Red Bus,Vule,No especificado,Lo Barnechea,"En hora punta tarde con clima soleado, hubo fiscalización",3.0,14,32,8,1,Neutro
+5799fd19,2025-06-30 01:32:00,Trolebús,No especificado,No especificado,Independencia,"En mediodía con clima lluvia, el aire acondicionado no funcionaba, deberían mejorar el servicio",1.0,15,38,1,0,Negativo
+07687fc1,2024-01-30 22:26:00,Metrotren,No especificado,No especificado,Huechuraba,"Viajé por metro, la aplicación funcionó perfecto, recomiendo la ruta",5.0,11,35,2,1,Positivo
+e19bd9a2,2024-06-27 11:04:00,Red Bus,Subus,No especificado,San Miguel,"Tomé trolebús en renca, sistema de pago falló",2.0,22,26,7,0,Negativo
+36ea9ad0,2024-09-26 09:08:00,Trolebús,No especificado,No especificado,Renca,"Tomé metro en independencia, me sentí seguro durante el viaje, recomiendo la ruta",4.0,15,34,4,1,Positivo
+5ee12100,2025-03-17 06:45:00,Bus Interurbano,Subus,No especificado,Independencia,"Tomé bus interurbano en independencia, el conductor fue amable",4.0,8,24,10,1,Positivo
+321ba0e5,2025-02-07 00:50:00,Metrotren,No especificado,No especificado,La Florida,"Viajé por metrotren, en hora punta tarde con clima viento, mal olor en el vagón",1.0,14,26,8,2,Negativo
+fdb3cbac,2024-05-26 18:14:00,Metro,No especificado,L5,Huechuraba,"Tomé trolebús en macul, en noche con clima nublado, los asientos estaban disponibles",4.0,5,21,5,0,Positivo
+24b8dce1,2024-12-30 21:45:00,Metro,No especificado,L5,Las Condes,"Viajé por metro, en noche con clima viento, hubo una detención prolongada sin explicación",1.0,18,18,4,1,Negativo
+a8f3a2e2,2024-08-26 04:04:00,Metro,No especificado,L3,Las Condes,"Tomé bus interurbano en santiago centro, la ruta fue rápida",5.0,12,25,10,0,Positivo
+c4a19e64,2024-09-14 22:24:00,Red Bus,Redbus,No especificado,Maipú,"En mediodía con clima viento, me tocó ir de pie parte del trayecto",3.0,6,13,11,1,Neutro
+15811726,2025-03-05 13:04:00,Trolebús,No especificado,No especificado,Puente Alto,"Viajé por metrotren, hubo fiscalización",3.0,8,23,0,1,Neutro
+63a0fa16,2024-01-17 03:46:00,Metrotren,No especificado,No especificado,La Pintana,"Tomé metrotren en puente alto, en hora punta tarde con clima lluvia, no hubo novedades",3.0,8,39,11,1,Neutro
+9a72b682,2024-07-08 21:11:00,Trolebús,No especificado,No especificado,Independencia,"Viajé por metrotren, el metro estaba limpio",5.0,14,14,4,1,Positivo
+75ee5465,2025-01-16 01:38:00,Metrotren,No especificado,No especificado,Cerrillos,"Viajé por bus interurbano, hubo un leve retraso",3.0,12,27,6,0,Neutro
+11af3eba,2024-05-13 19:15:00,Metrotren,No especificado,No especificado,Quilicura,"Tomé metro en conchalí, el aire acondicionado no funcionaba",2.0,20,51,3,0,Negativo
+2c826523,2024-04-30 13:47:00,Red Bus,Alsacia,No especificado,Lo Barnechea,Me tocó ir de pie parte del trayecto,3.0,10,45,2,0,Neutro
+29037ef6,2025-02-26 00:51:00,Trolebús,No especificado,No especificado,Pedro Aguirre Cerda,"En noche con clima nublado, la señalética estaba clara, recomiendo la ruta",5.0,6,25,4,0,Positivo
+ecc0d470,2025-02-03 13:19:00,Metrotren,No especificado,No especificado,Quilicura,La ruta fue rápida,4.0,0,42,9,1,Positivo
+9a882c30,2024-05-04 10:01:00,Bus Interurbano,Alsacia,No especificado,Independencia,"Viajé por trolebús, la aplicación funcionó perfecto",4.0,9,57,5,1,Positivo
+8fa75e25,2025-01-27 19:59:00,Red Bus,Stp,No especificado,Lo Barnechea,"Viajé por red bus, en mediodía con clima viento, poca frecuencia, deberían mejorar el servicio",1.0,18,51,1,0,Negativo
+837bb1cb,2025-03-14 08:24:00,Bus Interurbano,Redbus,No especificado,No especificado,"Viajé por red bus, poca frecuencia",1.0,22,35,0,1,Negativo
+40a0e2bd,2024-01-20 17:22:00,Red Bus,Metbus,No especificado,Peñalolén,"Tomé red bus en providencia, en mediodía con clima viento, me sentí seguro durante el viaje, recomiendo la ruta",4.0,4,44,0,0,Positivo
+080208c3,2024-01-07 12:48:00,Metrotren,No especificado,No especificado,Renca,"En noche con clima soleado, la aplicación funcionó perfecto",4.0,12,18,4,1,Positivo
+484f8c26,2024-08-25 21:58:00,Trolebús,No especificado,No especificado,Las Condes,"Tomé trolebús en las condes, en noche con clima nublado, poca frecuencia",1.0,14,31,8,0,Negativo
+1114a08f,2024-12-21 04:34:00,Red Bus,Vule,No especificado,Cerrillos,"Sistema de pago falló, deberían mejorar el servicio",1.0,11,17,7,1,Negativo
+0085c0c1,2024-06-03 13:28:00,Trolebús,No especificado,No especificado,Conchalí,"Tomé metro en macul, sistema de pago falló, deberían mejorar el servicio",1.0,23,30,5,0,Negativo
+f5a26b67,2024-02-14 06:57:00,Metro,No especificado,L4,Huechuraba,"Viajé por trolebús, en noche con clima viento, hubo una detención prolongada sin explicación",2.0,10,37,3,1,Negativo
+6518602c,2025-06-08 11:02:00,Bus Interurbano,Subus,No especificado,Ñuñoa,"Tomé metrotren en maipú, en hora punta mañana con clima lluvia, bajó mucha gente en la estación",3.0,12,41,8,1,Neutro
+39d37cae,2025-06-03 04:53:00,Metrotren,No especificado,No especificado,La Pintana,La aplicación funcionó perfecto,4.0,9,48,0,0,Positivo
+4922ab00,2024-03-13 04:00:00,Trolebús,No especificado,No especificado,Ñuñoa,"Tomé metrotren en providencia, muy buen servicio, recomiendo la ruta",4.0,8,53,6,0,Positivo
+50a2f7fe,2024-03-25 07:15:00,Bus Interurbano,Alsacia,No especificado,Las Condes,"Viajé por red bus, en hora punta tarde con clima lluvia, los asientos estaban disponibles",5.0,23,60,6,0,Positivo
+6659a77b,2024-05-16 06:58:00,Bus Interurbano,Redbus,No especificado,Macul,"Viajé por red bus, en hora punta tarde con clima soleado, muy buen servicio, recomiendo la ruta",5.0,15,45,6,0,Positivo
+22f7d675,2024-02-28 02:54:00,Metrotren,No especificado,No especificado,Huechuraba,Demora excesiva,1.0,16,32,2,0,Negativo
+85eeba28,2024-09-03 14:49:00,Bus Interurbano,Redbus,No especificado,Quilicura,"Tomé bus interurbano en santiago centro, en hora punta tarde con clima lluvia, hubo un leve retraso",3.0,18,17,2,0,Neutro
+8e8e664a,2025-02-06 17:43:00,Metrotren,No especificado,No especificado,Peñalolén,"Viajé por metro, el aire acondicionado estaba adecuado",4.0,4,50,9,1,Positivo
+6ee564f0,2024-10-19 13:27:00,Trolebús,No especificado,No especificado,Lo Barnechea,"Viajé por trolebús, el tiempo de espera fue bajo, recomiendo la ruta",4.0,6,23,4,0,Positivo
+b22582b8,2024-09-04 09:56:00,Trolebús,No especificado,No especificado,Peñalolén,"Tomé metrotren en conchalí, en noche con clima viento, hubo fiscalización",3.0,11,36,11,1,Neutro
+cfd06c82,2025-04-01 12:47:00,Metro,No especificado,L6,San Bernardo,"Tomé bus interurbano en peñalolén, en mediodía con clima nublado, ruidos molestos",1.0,16,24,6,2,Negativo
+41785d0b,2024-04-04 06:16:00,Metrotren,No especificado,No especificado,San Bernardo,"Tomé trolebús en ñuñoa, en hora punta mañana con clima soleado, mal olor en el vagón",1.0,20,42,0,1,Negativo
+ed76d669,2024-02-18 03:29:00,Trolebús,No especificado,No especificado,San Bernardo,Sistema de pago falló,2.0,9,34,6,0,Negativo
+3dc9373b,2025-04-05 10:43:00,Metrotren,No especificado,No especificado,Ñuñoa,"Mal olor en el vagón, deberían mejorar el servicio",1.0,16,20,2,0,Negativo
+90f7c403,2025-03-22 01:07:00,Trolebús,No especificado,No especificado,San Bernardo,"Viajé por metro, en hora punta mañana con clima nublado, la aplicación funcionó perfecto",5.0,17,8,7,0,Positivo
+535213e3,2024-03-21 19:16:00,Bus Interurbano,Metbus,No especificado,Las Condes,"Mal olor en el vagón, deberían mejorar el servicio",2.0,18,25,4,1,Negativo
+23623e8b,2024-09-14 22:17:00,Trolebús,No especificado,No especificado,Estación Central,"Tomé metro en lo barnechea, el aire acondicionado estaba adecuado, recomiendo la ruta",4.0,2,31,11,0,Positivo
+2659741c,2024-06-08 08:27:00,Red Bus,Alsacia,No especificado,San Miguel,"Viajé por red bus, en hora punta tarde con clima nublado, el metro estaba limpio, recomiendo la ruta",4.0,11,18,1,1,Positivo
+8197dc3c,2024-03-18 22:03:00,Metro,No especificado,L4A,Estación Central,Cambio de andén de último minuto,3.0,15,37,4,0,Neutro
+a6f295dd,2024-02-05 13:45:00,Trolebús,No especificado,No especificado,Conchalí,"En hora punta tarde con clima nublado, el conductor fue amable",5.0,12,31,1,3,Positivo
+2bcb0bdc,2024-07-02 21:01:00,Trolebús,No especificado,No especificado,Lo Barnechea,"Tomé metro en ñuñoa, poca frecuencia",2.0,15,53,5,2,Negativo
+0871cfb2,2024-07-21 18:04:00,Bus Interurbano,Stp,No especificado,Las Condes,"Tomé metro en las condes, el metro estaba limpio, recomiendo la ruta",4.0,13,41,10,0,Positivo
+922aa35b,2024-02-19 19:08:00,Bus Interurbano,Subus,No especificado,San Bernardo,"Viajé por metrotren, en hora punta mañana con clima lluvia, me tocó ir de pie parte del trayecto",3.0,11,38,8,1,Neutro
+a247a0df,2024-11-25 08:11:00,Metro,No especificado,L1,Las Condes,"Tomé trolebús en macul, en mediodía con clima viento, poca frecuencia, deberían mejorar el servicio",2.0,11,28,7,0,Negativo
+e7abff9d,2024-02-08 04:24:00,Trolebús,No especificado,No especificado,Santiago Centro,"Tomé metro en la florida, en mediodía con clima lluvia, el metro estaba limpio, recomiendo la ruta",4.0,12,33,7,1,Positivo
+b223abec,2024-06-06 08:37:00,Trolebús,No especificado,No especificado,Peñalolén,El bus llegó a tiempo,4.0,10,8,0,1,Positivo
+e4c08c5a,2024-12-18 06:38:00,Metro,No especificado,L1,Puente Alto,"Viajé por trolebús, en noche con clima soleado, la ruta fue rápida",4.0,15,38,2,0,Positivo
+97342173,2024-12-10 23:15:00,Red Bus,Alsacia,No especificado,Peñalolén,"Tomé metrotren en la florida, en mediodía con clima lluvia, la aplicación funcionó perfecto, recomiendo la ruta",4.0,0,48,4,1,Positivo
+8c20fa56,2024-01-01 18:30:00,Bus Interurbano,Redbus,No especificado,Puente Alto,"Tomé red bus en maipú, en hora punta tarde con clima lluvia, sistema de pago falló, deberían mejorar el servicio",1.0,21,40,4,2,Negativo
+f12f05b6,2024-06-06 22:26:00,Bus Interurbano,Stp,No especificado,Cerrillos,"Viajé por bus interurbano, en noche con clima lluvia, hubo una detención prolongada sin explicación",1.0,20,37,4,0,Negativo
+af5be16d,2024-05-22 05:54:00,Bus Interurbano,Vule,No especificado,Recoleta,"Tomé metrotren en maipú, en noche con clima nublado, la aplicación funcionó perfecto",5.0,12,37,0,1,Positivo
+196cc151,2025-01-07 20:56:00,Bus Interurbano,Metbus,No especificado,Maipú,"Viajé por metrotren, en mediodía con clima nublado, me sentí inseguro por discusión entre pasajeros",2.0,18,51,8,0,Negativo
+581e9825,2025-05-25 15:15:00,Metrotren,No especificado,No especificado,La Florida,"Viajé por bus interurbano, el viaje fue normal",3.0,7,30,1,1,Neutro
+c4024faa,2024-03-04 05:32:00,Red Bus,Stp,No especificado,Independencia,"En mediodía con clima lluvia, bajó mucha gente en la estación",3.0,5,27,0,0,Neutro
+ed6d46ce,2024-07-29 01:27:00,Bus Interurbano,Redbus,No especificado,Lo Barnechea,"Viajé por metrotren, el conductor fue amable",4.0,7,20,0,0,Positivo
+2563a44d,2024-06-17 17:00:00,Bus Interurbano,Alsacia,No especificado,Estación Central,"Tomé trolebús en santiago centro, el conductor fue amable, recomiendo la ruta",5.0,8,33,9,1,Positivo
+d99e44a9,2024-04-14 01:45:00,Metro,No especificado,L3,Pedro Aguirre Cerda,"Tomé red bus en recoleta, en mediodía con clima soleado, la ruta fue rápida",4.0,14,43,10,0,Positivo
+ec3e1ab2,2024-07-21 07:29:00,Red Bus,Subus,No especificado,Pedro Aguirre Cerda,"Tomé metro en la pintana, en mediodía con clima lluvia, me sentí seguro durante el viaje",4.0,7,21,11,1,Positivo
+f0bd9b88,2024-03-10 09:04:00,Metro,No especificado,L2,Macul,"Viajé por trolebús, el metro estaba limpio",5.0,7,28,0,1,Positivo
+fa8cc841,2024-06-09 03:11:00,Trolebús,No especificado,No especificado,No especificado,"Viajé por metro, en mediodía con clima viento, mal olor en el vagón",1.0,16,31,3,2,Negativo
+4272af35,2024-12-16 06:46:00,Red Bus,Subus,No especificado,Conchalí,"Tomé metro en puente alto, en mediodía con clima viento, el viaje fue normal",3.0,14,33,9,1,Neutro
+7ceb9810,2024-07-13 17:41:00,Trolebús,No especificado,No especificado,Maipú,"Tomé bus interurbano en recoleta, en noche con clima nublado, hubo una detención prolongada sin explicación",2.0,18,36,0,2,Negativo
+783edb3e,2024-11-29 01:37:00,Trolebús,No especificado,No especificado,San Bernardo,"Viajé por trolebús, en mediodía con clima nublado, los asientos estaban disponibles",4.0,0,20,6,0,Positivo
+18eb8a69,2024-11-25 01:25:00,Metrotren,No especificado,No especificado,Macul,"Tomé red bus en maipú, mucha aglomeración",2.0,22,42,4,2,Negativo
+d672c9be,2024-07-19 12:43:00,Metrotren,No especificado,No especificado,Peñalolén,"En mediodía con clima viento, el bus se saltó la parada",2.0,25,50,3,0,Negativo
+d939f78b,2025-06-08 06:48:00,Bus Interurbano,Stp,No especificado,Recoleta,"Tomé metrotren en san bernardo, el tiempo de espera fue bajo",4.0,7,29,1,1,Positivo
+bdf25bca,2024-09-03 11:23:00,Red Bus,Stp,No especificado,Conchalí,Demora excesiva,1.0,13,38,1,0,Negativo
+b7bfa882,2024-01-06 05:05:00,Metrotren,No especificado,No especificado,Puente Alto,El aire acondicionado no funcionaba,2.0,21,28,12,1,Negativo
+2b01e48a,2024-01-31 06:44:00,Red Bus,Vule,No especificado,San Miguel,"Tomé bus interurbano en macul, cambio de andén de último minuto",3.0,9,39,4,1,Neutro
+41d5923d,2025-04-29 22:05:00,Bus Interurbano,Metbus,No especificado,La Pintana,"Tomé metrotren en estación central, los asientos estaban disponibles, recomiendo la ruta",5.0,8,20,1,1,Positivo
+65c7d1d1,2025-01-05 20:20:00,Metrotren,No especificado,No especificado,Providencia,"Viajé por red bus, en hora punta mañana con clima lluvia, muy buen servicio",4.0,7,42,7,1,Positivo
+9a9189a5,2025-01-28 05:09:00,Metro,No especificado,L2,Puente Alto,"Los asientos estaban disponibles, recomiendo la ruta",5.0,15,30,4,0,Positivo
+8b5a1c5c,2024-12-04 02:46:00,Red Bus,Redbus,No especificado,Quilicura,"Tomé metro en independencia, poca frecuencia",1.0,20,36,6,0,Negativo
+170b9135,2024-10-27 04:55:00,Metro,No especificado,L6,Conchalí,"Tomé trolebús en san bernardo, en hora punta mañana con clima nublado, demora excesiva",2.0,6,38,6,0,Negativo
+7799bced,2024-07-25 06:27:00,Bus Interurbano,Stp,No especificado,Santiago Centro,,2.0,17,25,6,1,Negativo
+f305e757,2025-05-13 14:22:00,Bus Interurbano,Metbus,No especificado,San Miguel,"Viajé por bus interurbano, en hora punta tarde con clima nublado, el conductor fue amable",5.0,6,43,8,1,Positivo
+640bb7a2,2024-06-01 14:48:00,Metro,No especificado,L6,Santiago Centro,"Viajé por metrotren, en hora punta tarde con clima soleado, poca frecuencia, deberían mejorar el servicio",1.0,24,47,9,1,Negativo
+1b56f21b,2024-12-21 17:35:00,Red Bus,Vule,No especificado,Recoleta,"Viajé por red bus, el aire acondicionado no funcionaba",2.0,8,55,9,0,Negativo
+9655bbaf,2024-05-16 01:25:00,Metro,No especificado,L5,La Florida,"En hora punta tarde con clima nublado, el tiempo de espera fue bajo",4.0,11,31,6,0,Positivo
+ae83ee2f,2024-06-30 05:48:00,Red Bus,Stp,No especificado,Providencia,"Tomé red bus en la pintana, en hora punta mañana con clima soleado, el viaje fue normal",3.0,14,24,14,0,Neutro
+132a63bd,2024-07-23 18:13:00,Bus Interurbano,Redbus,No especificado,Pedro Aguirre Cerda,"Tomé metrotren en ñuñoa, en hora punta tarde con clima lluvia, el bus llegó a tiempo, recomiendo la ruta",5.0,13,38,8,0,Positivo
+50071c86,2024-04-24 05:38:00,Metrotren,No especificado,No especificado,Puente Alto,La señalética estaba clara,5.0,6,53,4,0,Positivo
+5a6c1692,2024-06-09 17:53:00,Bus Interurbano,Vule,No especificado,Independencia,"En hora punta tarde con clima viento, el viaje fue normal",3.0,19,27,13,1,Neutro
+7ba7dec4,2024-04-07 06:24:00,Red Bus,Redbus,No especificado,San Bernardo,"Tomé red bus en peñalolén, en hora punta mañana con clima lluvia, los asientos estaban disponibles",5.0,0,20,9,0,Positivo
+afd422a9,2024-01-20 11:29:00,Bus Interurbano,Metbus,No especificado,Independencia,"Tomé metrotren en providencia, en hora punta mañana con clima soleado, ruidos molestos, deberían mejorar el servicio",1.0,21,49,0,0,Negativo
+8c27bc88,2024-04-19 02:17:00,Metrotren,No especificado,No especificado,Puente Alto,"Viajé por metrotren, hubo fiscalización",3.0,6,36,2,1,Neutro
+e4f1d412,2025-01-27 03:38:00,Metrotren,No especificado,No especificado,Renca,"En hora punta tarde con clima nublado, el chofer manejaba brusco",2.0,22,43,6,1,Negativo
+2d0b84e6,2024-09-22 14:00:00,Metro,No especificado,L5,San Miguel,"Viajé por trolebús, en hora punta tarde con clima nublado, no hubo novedades",3.0,9,39,11,1,Neutro
+12a2abef,2024-03-28 08:09:00,Trolebús,No especificado,No especificado,Ñuñoa,"Tomé bus interurbano en ñuñoa, bajó mucha gente en la estación",3.0,16,40,12,1,Neutro
+2cc4a8ab,2024-04-19 12:03:00,Metro,No especificado,L5,Huechuraba,El bus se saltó la parada,1.0,20,32,2,0,Negativo
+59bf2795,2024-05-19 10:14:00,Trolebús,No especificado,No especificado,Independencia,"Viajé por red bus, en noche con clima soleado, bajó mucha gente en la estación",3.0,11,44,6,1,Neutro
+e1a27bdf,2024-04-23 02:31:00,Metro,No especificado,L4,Recoleta,"Tomé trolebús en pedro aguirre cerda, demora excesiva",2.0,16,38,1,0,Negativo
+3699334b,2024-02-19 12:33:00,Trolebús,No especificado,No especificado,San Miguel,Cambio de andén de último minuto,3.0,6,31,0,0,Neutro
+d7895491,2024-11-05 10:33:00,Trolebús,No especificado,No especificado,Independencia,"Tomé trolebús en santiago centro, en hora punta mañana con clima lluvia, mucha aglomeración",1.0,11,45,6,0,Negativo
+110c2bfb,2024-01-20 08:07:00,Trolebús,No especificado,No especificado,Providencia,"Tomé metro en santiago centro, la aplicación funcionó perfecto",4.0,7,25,5,1,Positivo
+0899a5f7,2024-07-06 14:31:00,Metro,No especificado,L6,Providencia,"Viajé por metro, el metro estaba limpio",4.0,3,35,2,0,Positivo
+f27ea818,2025-03-07 07:48:00,Bus Interurbano,Alsacia,No especificado,Pedro Aguirre Cerda,La señalética estaba clara,5.0,3,23,2,0,Positivo
+a38633b9,2025-03-02 12:17:00,Trolebús,No especificado,No especificado,San Bernardo,"Viajé por trolebús, en hora punta tarde con clima soleado, sistema de pago falló",2.0,15,43,19,0,Negativo
+8776c3e3,2024-08-02 14:47:00,Red Bus,Alsacia,No especificado,No especificado,"Viajé por metrotren, en hora punta tarde con clima viento, hubo un leve retraso",3.0,1,29,8,3,Neutro
+6ff489d9,2025-01-04 22:19:00,Metro,No especificado,L6,Santiago Centro,Los asientos estaban disponibles,5.0,8,33,5,0,Positivo
+c5868d7d,2024-10-07 08:18:00,Trolebús,No especificado,No especificado,Providencia,"En noche con clima soleado, hubo fiscalización",3.0,22,36,4,1,Neutro
+85517d1b,2024-01-11 08:40:00,Trolebús,No especificado,No especificado,Cerrillos,"Viajé por trolebús, en mediodía con clima nublado, mal olor en el vagón",1.0,28,28,5,1,Negativo
+1802eb10,2024-04-02 00:31:00,Metrotren,No especificado,No especificado,Renca,"En mediodía con clima soleado, el conductor fue amable",4.0,12,27,3,1,Positivo
+fb6db4cb,2024-05-09 00:32:00,Metro,No especificado,L4A,San Bernardo,"En mediodía con clima nublado, el bus se saltó la parada",2.0,16,31,0,1,Negativo
+ff8169cf,2024-02-29 08:03:00,Metro,No especificado,L5,Renca,"Tomé metro en estación central, la ruta fue rápida, recomiendo la ruta",4.0,11,35,5,0,Positivo
+c050e64a,2025-05-18 05:58:00,Red Bus,Vule,No especificado,Puente Alto,"En hora punta tarde con clima viento, no hubo novedades",3.0,18,31,3,1,Neutro
+9843d564,2025-05-07 18:22:00,Red Bus,Redbus,No especificado,Las Condes,"Viajé por metro, el conductor fue amable, recomiendo la ruta",4.0,7,25,9,1,Positivo
+75fb1146,2025-01-05 17:04:00,Metro,No especificado,L1,Independencia,"Tomé metro en estación central, en noche con clima nublado, no hubo novedades",3.0,9,35,3,0,Neutro
+c341377f,2024-11-06 20:24:00,Trolebús,No especificado,No especificado,Huechuraba,"Viajé por red bus, en hora punta tarde con clima nublado, el bus llegó a tiempo",4.0,6,49,4,0,Positivo
+ed817a60,2025-03-13 14:28:00,Red Bus,Metbus,No especificado,Santiago Centro,"Tomé bus interurbano en ñuñoa, en mediodía con clima viento, sistema de pago falló",1.0,14,22,8,0,Negativo
+08aa6af7,2024-03-14 21:54:00,Trolebús,No especificado,No especificado,La Pintana,"Viajé por bus interurbano, en mediodía con clima soleado, el metro estaba limpio",5.0,14,30,0,0,Positivo
+cf8f4655,2024-05-28 21:06:00,Metrotren,No especificado,No especificado,Huechuraba,"Tomé red bus en la florida, en hora punta tarde con clima lluvia, hubo un leve retraso",3.0,10,30,3,2,Neutro
+3ce296a4,2025-03-22 19:15:00,Trolebús,No especificado,No especificado,San Miguel,"El bus llegó a tiempo, recomiendo la ruta",4.0,22,46,3,0,Positivo
+3a0da703,2024-06-03 21:27:00,Trolebús,No especificado,No especificado,Estación Central,"Tomé metro en cerrillos, en hora punta mañana con clima soleado, sistema de pago falló",1.0,18,46,4,1,Negativo
+461c466f,2024-11-25 19:53:00,Metro,No especificado,L4A,La Pintana,"Viajé por bus interurbano, en noche con clima viento, hubo una detención prolongada sin explicación, deberían mejorar el servicio",2.0,16,48,9,1,Negativo
+b0ae0913,2024-10-26 17:13:00,Red Bus,Metbus,No especificado,Providencia,"Tomé trolebús en santiago centro, en hora punta tarde con clima nublado, me tocó ir de pie parte del trayecto",3.0,17,35,1,1,Neutro
+d40aeaf2,2024-03-24 07:14:00,Bus Interurbano,Alsacia,No especificado,Santiago Centro,"En hora punta mañana con clima nublado, el conductor fue amable",5.0,2,19,3,1,Positivo
+728d8255,2024-05-13 02:48:00,Metro,No especificado,L1,San Miguel,El bus llegó a tiempo,4.0,17,36,2,0,Positivo
+b0b008bd,2024-11-07 10:57:00,Metro,No especificado,L3,San Bernardo,"Viajé por metro, en noche con clima nublado, me tocó ir de pie parte del trayecto",3.0,12,48,3,0,Neutro
+e461ff0f,2025-02-25 20:11:00,Metrotren,No especificado,No especificado,Independencia,"Viajé por metro, el tiempo de espera fue bajo, recomiendo la ruta",4.0,7,27,3,1,Positivo
+9a624732,2025-05-04 17:55:00,Metro,No especificado,L4A,San Bernardo,El metro estaba limpio,4.0,9,47,9,1,Positivo
+ffe4dcbc,2024-01-24 07:00:00,Red Bus,Stp,No especificado,San Bernardo,"Tomé metro en san bernardo, en hora punta mañana con clima nublado, sistema de pago falló",2.0,27,17,5,2,Negativo
+c7ec7926,2024-08-30 14:03:00,Trolebús,No especificado,No especificado,Macul,"En hora punta mañana con clima lluvia, bajó mucha gente en la estación",3.0,17,29,6,2,Neutro
+b3fca1e0,2024-09-23 22:41:00,Red Bus,Vule,No especificado,Maipú,"Tomé bus interurbano en macul, en mediodía con clima nublado, el conductor fue amable, recomiendo la ruta",5.0,10,27,10,2,Positivo
+96e34921,2024-08-29 05:14:00,Red Bus,Subus,No especificado,Independencia,"La ruta fue rápida, recomiendo la ruta",5.0,1,39,2,1,Positivo
+fa4f52d1,2025-03-03 16:20:00,Trolebús,No especificado,No especificado,Recoleta,"Tomé trolebús en la florida, en hora punta mañana con clima lluvia, hubo fiscalización",3.0,17,43,6,0,Neutro
+65a2f2a0,2025-04-02 17:11:00,Trolebús,No especificado,No especificado,Quilicura,"Viajé por metrotren, en noche con clima viento, el conductor fue amable",5.0,8,37,8,0,Positivo
+fae72d05,2024-08-20 15:27:00,Bus Interurbano,Subus,No especificado,Pedro Aguirre Cerda,"Tomé trolebús en cerrillos, me sentí seguro durante el viaje",4.0,9,47,0,1,Positivo
+8d5b7101,2024-02-07 22:44:00,Bus Interurbano,Metbus,No especificado,Independencia,"Tomé metro en maipú, los asientos estaban disponibles",4.0,8,30,0,1,Positivo
+c8ccc7d4,2025-05-24 17:46:00,Red Bus,Stp,No especificado,Recoleta,Me sentí inseguro por discusión entre pasajeros,2.0,14,43,4,1,Negativo
+d1a8f6bc,2025-01-24 15:17:00,Red Bus,Redbus,No especificado,La Florida,"Tomé metro en quilicura, el chofer manejaba brusco, deberían mejorar el servicio",2.0,19,31,6,2,Negativo
+d7e3db23,2024-05-09 11:33:00,Metrotren,No especificado,No especificado,Ñuñoa,"En noche con clima soleado, el aire acondicionado estaba adecuado",5.0,20,37,8,0,Positivo
+3889e386,2025-06-11 06:22:00,Trolebús,No especificado,No especificado,La Pintana,"Tomé red bus en cerrillos, sistema de pago falló",1.0,7,23,1,2,Negativo
+ac97479b,2025-02-24 06:42:00,Metro,No especificado,L4,Pedro Aguirre Cerda,"En hora punta tarde con clima nublado, ruidos molestos, deberían mejorar el servicio",2.0,18,14,6,0,Negativo
+84f43a76,2024-04-25 18:24:00,Red Bus,Alsacia,No especificado,Maipú,"En mediodía con clima lluvia, sistema de pago falló",1.0,24,30,2,0,Negativo
+90c4ff35,2024-08-02 12:01:00,Red Bus,Redbus,No especificado,Pedro Aguirre Cerda,Los asientos estaban disponibles,4.0,10,42,0,0,Positivo
+0d1c6b8a,2024-08-20 06:49:00,Red Bus,Vule,No especificado,San Bernardo,"Tomé metro en recoleta, en hora punta tarde con clima nublado, muy buen servicio",5.0,10,34,11,0,Positivo
+bf21fc7a,2025-06-30 09:00:00,Metro,No especificado,L1,Peñalolén,"Viajé por bus interurbano, cambio de andén de último minuto",3.0,4,31,14,1,Neutro
+b1480a2a,2024-12-02 20:31:00,Metrotren,No especificado,No especificado,Estación Central,"Tomé bus interurbano en la pintana, en hora punta mañana con clima lluvia, los asientos estaban disponibles",4.0,12,20,1,1,Positivo
+805ea1e4,2024-04-11 11:23:00,Bus Interurbano,Vule,No especificado,Las Condes,"Tomé metro en puente alto, hubo una detención prolongada sin explicación, deberían mejorar el servicio",1.0,13,38,8,2,Negativo
+7a382940,2024-08-13 17:07:00,Trolebús,No especificado,No especificado,Ñuñoa,"Viajé por metrotren, mal olor en el vagón, deberían mejorar el servicio",1.0,20,25,4,1,Negativo
+1320ee4e,2024-04-25 01:09:00,Bus Interurbano,Redbus,No especificado,Pedro Aguirre Cerda,"Viajé por metrotren, en noche con clima lluvia, me tocó ir de pie parte del trayecto",3.0,23,57,6,0,Neutro
+6d43eb0d,2025-02-26 22:49:00,Trolebús,No especificado,No especificado,Maipú,"Tomé red bus en maipú, en mediodía con clima viento, cambio de andén de último minuto",3.0,19,44,8,0,Neutro
+be54be94,2024-08-08 06:52:00,Trolebús,No especificado,No especificado,Maipú,"Viajé por red bus, en hora punta mañana con clima nublado, hubo una detención prolongada sin explicación",2.0,20,32,6,0,Negativo
+3864bb7a,2025-05-28 08:41:00,Metro,No especificado,L2,No especificado,La aplicación funcionó perfecto,5.0,0,22,0,2,Positivo
+58bf8eae,2024-05-16 16:02:00,Metrotren,No especificado,No especificado,Maipú,"Tomé bus interurbano en macul, en hora punta mañana con clima nublado, cambio de andén de último minuto",3.0,13,17,10,1,Neutro
+5b8ecbd6,2025-02-07 11:03:00,Red Bus,Vule,No especificado,Huechuraba,"Tomé metrotren en cerrillos, en hora punta tarde con clima nublado, el chofer manejaba brusco",2.0,18,29,0,0,Negativo
+68b8cbe1,2025-01-10 23:40:00,Trolebús,No especificado,No especificado,Maipú,"Viajé por trolebús, en noche con clima nublado, la aplicación funcionó perfecto, recomiendo la ruta",5.0,4,22,7,2,Positivo
+51b8dd65,2024-10-13 14:32:00,Trolebús,No especificado,No especificado,Ñuñoa,Me sentí inseguro por discusión entre pasajeros,2.0,14,23,8,0,Negativo
+786fc2f6,2024-06-12 12:39:00,Red Bus,Vule,No especificado,Estación Central,"En hora punta mañana con clima nublado, mal olor en el vagón, deberían mejorar el servicio",2.0,17,30,7,0,Negativo
+05b17243,2025-06-16 13:09:00,Bus Interurbano,Subus,No especificado,Quilicura,Me sentí seguro durante el viaje,5.0,0,51,5,1,Positivo
+08737145,2024-11-26 06:21:00,Metrotren,No especificado,No especificado,Conchalí,Muy buen servicio,5.0,12,15,1,1,Positivo
+6df3ea18,2024-05-24 17:29:00,Red Bus,Vule,No especificado,San Miguel,"En hora punta mañana con clima soleado, hubo una detención prolongada sin explicación",1.0,12,29,0,1,Negativo
+24b6e7d3,2024-10-05 04:36:00,Red Bus,Vule,No especificado,Puente Alto,"En noche con clima soleado, el viaje fue normal",3.0,12,29,4,0,Neutro
+1e1bbe93,2024-04-23 23:21:00,Red Bus,Alsacia,No especificado,Independencia,La señalética estaba clara,4.0,7,37,6,0,Positivo
+c57ae9f1,2024-05-14 22:05:00,Trolebús,No especificado,No especificado,Lo Barnechea,,4.0,9,53,5,0,Positivo
+755310d7,2024-06-14 03:34:00,Metro,No especificado,L4A,Las Condes,"En mediodía con clima nublado, el metro estaba limpio",4.0,16,44,0,2,Positivo
+e961612d,2025-06-18 11:11:00,Red Bus,Vule,No especificado,Puente Alto,"En noche con clima soleado, la señalética estaba clara",5.0,10,19,8,0,Positivo
+351b5658,2024-10-11 11:03:00,Trolebús,No especificado,No especificado,La Florida,"En hora punta mañana con clima nublado, el viaje fue normal",3.0,15,28,7,1,Neutro
+a4f58a05,2024-07-24 18:26:00,Metro,No especificado,L4A,Las Condes,"Tomé bus interurbano en san bernardo, en hora punta mañana con clima soleado, la aplicación funcionó perfecto",4.0,7,32,0,1,Positivo
+399f761d,2025-04-26 22:53:00,Bus Interurbano,Vule,No especificado,Independencia,"Tomé metrotren en providencia, en noche con clima soleado, no hubo novedades",3.0,10,54,0,0,Neutro
+509f4db1,2024-10-25 13:44:00,Metrotren,No especificado,No especificado,Quilicura,"Viajé por metrotren, el aire acondicionado no funcionaba",1.0,19,38,0,1,Negativo
+8856c658,2024-10-13 02:45:00,Metro,No especificado,L1,Macul,"Tomé bus interurbano en santiago centro, en mediodía con clima viento, mucha aglomeración, deberían mejorar el servicio",2.0,24,51,7,1,Negativo
+44cd6d12,2025-05-23 22:27:00,Red Bus,Redbus,No especificado,Lo Barnechea,"Tomé metrotren en la florida, en hora punta tarde con clima soleado, hubo una detención prolongada sin explicación",2.0,22,33,2,0,Negativo
+a8fde1db,2024-12-23 13:43:00,Metro,No especificado,L1,La Florida,"Viajé por metro, en noche con clima lluvia, demora excesiva, deberían mejorar el servicio",2.0,22,49,7,0,Negativo
+bf7f2a5b,2025-01-03 09:08:00,Bus Interurbano,Subus,No especificado,Quilicura,"Viajé por trolebús, me tocó ir de pie parte del trayecto",3.0,11,27,5,0,Neutro
+80f797b5,2025-01-09 02:21:00,Metrotren,No especificado,No especificado,Peñalolén,"Tomé bus interurbano en quilicura, bajó mucha gente en la estación",3.0,11,37,0,1,Neutro
+48770734,2024-03-15 17:24:00,Metrotren,No especificado,No especificado,Puente Alto,"Tomé trolebús en la pintana, en hora punta tarde con clima viento, me sentí inseguro por discusión entre pasajeros",2.0,19,41,7,0,Negativo
+39de1b20,2024-08-31 06:03:00,Metrotren,No especificado,No especificado,Estación Central,"En mediodía con clima nublado, me sentí seguro durante el viaje",4.0,8,30,3,1,Positivo
+9eed6d50,2024-07-01 03:24:00,Metrotren,No especificado,No especificado,Recoleta,"Viajé por red bus, en hora punta mañana con clima viento, no hubo novedades",3.0,8,41,7,0,Neutro
+766f4ae4,2025-02-04 02:37:00,Red Bus,Subus,No especificado,La Pintana,"Tomé metro en estación central, en hora punta mañana con clima lluvia, hubo fiscalización",3.0,9,38,0,0,Neutro
+0e3fb186,2025-01-04 13:51:00,Bus Interurbano,Vule,No especificado,Recoleta,"Tomé metrotren en la florida, no hubo novedades",3.0,20,29,5,0,Neutro
+f80caf79,2025-04-04 08:28:00,Bus Interurbano,Vule,No especificado,Ñuñoa,"Viajé por metro, la señalética estaba clara",5.0,1,41,0,0,Positivo
+a48a26cc,2025-04-23 01:05:00,Bus Interurbano,Alsacia,No especificado,Independencia,"Viajé por trolebús, el chofer manejaba brusco, deberían mejorar el servicio",2.0,22,36,4,1,Negativo
+bc7e198e,2024-05-19 00:52:00,Metrotren,No especificado,No especificado,Providencia,"El metro estaba limpio, recomiendo la ruta",4.0,4,35,0,0,Positivo
+bf7bc12c,2024-11-02 07:34:00,Trolebús,No especificado,No especificado,Quilicura,"Tomé trolebús en peñalolén, en hora punta tarde con clima nublado, cambio de andén de último minuto",3.0,14,44,0,2,Neutro
+59b7d614,2025-02-23 21:21:00,Metro,No especificado,L6,Quilicura,"Viajé por red bus, en noche con clima nublado, me tocó ir de pie parte del trayecto",3.0,15,27,7,0,Neutro
+90153833,2024-10-07 09:41:00,Trolebús,No especificado,No especificado,Providencia,"Tomé metro en macul, sistema de pago falló",1.0,17,44,3,1,Negativo
+782ed7f2,2024-11-27 17:40:00,Metrotren,No especificado,No especificado,Lo Barnechea,"En mediodía con clima viento, el bus llegó a tiempo",4.0,6,18,4,0,Positivo
+21b2c343,2024-08-05 20:45:00,Metrotren,No especificado,No especificado,La Florida,"Viajé por red bus, demora excesiva",1.0,20,32,6,2,Negativo
+4b00ba6c,2024-05-15 06:28:00,Red Bus,Stp,No especificado,Providencia,"Tomé bus interurbano en recoleta, poca frecuencia",2.0,18,41,12,2,Negativo
+b4685c1b,2024-02-21 08:20:00,Bus Interurbano,Subus,No especificado,Puente Alto,"En mediodía con clima lluvia, hubo una detención prolongada sin explicación",1.0,11,33,0,1,Negativo
+b2568db0,2024-08-16 20:20:00,Trolebús,No especificado,No especificado,Conchalí,"En noche con clima viento, bajó mucha gente en la estación",3.0,16,21,0,1,Neutro
+40c551ba,2024-01-30 01:11:00,Metrotren,No especificado,No especificado,Santiago Centro,Me tocó ir de pie parte del trayecto,3.0,23,38,7,0,Neutro
+a73ae3cf,2024-05-28 21:23:00,Metro,No especificado,L5,Macul,"Viajé por trolebús, la señalética estaba clara, recomiendo la ruta",4.0,6,28,1,0,Positivo
+c9173183,2024-04-19 09:50:00,Bus Interurbano,Stp,No especificado,Cerrillos,"Tomé trolebús en pedro aguirre cerda, hubo un leve retraso",3.0,7,32,0,1,Neutro
+dca2cd3a,2024-07-19 12:47:00,Metrotren,No especificado,No especificado,Pedro Aguirre Cerda,"Tomé trolebús en lo barnechea, ruidos molestos",2.0,18,30,0,0,Negativo
+92eaee45,2025-06-23 00:18:00,Red Bus,Vule,No especificado,Maipú,"En hora punta tarde con clima viento, me sentí seguro durante el viaje",4.0,10,24,10,2,Positivo
+e27fa1ee,2024-09-14 18:01:00,Red Bus,Alsacia,No especificado,Conchalí,"Tomé metro en providencia, en hora punta tarde con clima viento, no hubo novedades",3.0,6,31,5,0,Neutro
+27dd62f5,2024-10-22 14:22:00,Metrotren,No especificado,No especificado,Puente Alto,"Tomé red bus en la florida, en hora punta mañana con clima soleado, la ruta fue rápida, recomiendo la ruta",4.0,8,32,0,0,Positivo
+bbc35d7e,2024-02-11 13:36:00,Metro,No especificado,L6,Peñalolén,El bus se saltó la parada,1.0,18,55,6,1,Negativo
+a44e3f08,2024-07-05 08:58:00,Metro,No especificado,L4,Independencia,"Viajé por trolebús, la ruta fue rápida",5.0,12,34,3,0,Positivo
+6591517d,2025-06-18 11:42:00,Trolebús,No especificado,No especificado,Renca,"En hora punta tarde con clima viento, el tiempo de espera fue bajo",5.0,6,22,2,0,Positivo
+ff29678d,2024-12-04 13:08:00,Trolebús,No especificado,No especificado,Huechuraba,"Viajé por metro, en noche con clima lluvia, el aire acondicionado estaba adecuado",5.0,2,38,4,0,Positivo
+18a89827,2025-04-08 21:32:00,Red Bus,Metbus,No especificado,San Miguel,"Viajé por trolebús, en noche con clima viento, el aire acondicionado estaba adecuado, recomiendo la ruta",5.0,7,39,3,0,Positivo
+1afe3d93,2025-06-28 12:21:00,Metrotren,No especificado,No especificado,Puente Alto,"En noche con clima nublado, poca frecuencia",1.0,27,47,0,2,Negativo
+3535be82,2025-02-08 15:52:00,Metro,No especificado,L5,Santiago Centro,Hubo un leve retraso,3.0,14,36,8,0,Neutro
+be4ba3c8,2024-08-05 22:56:00,Metrotren,No especificado,No especificado,San Miguel,"En noche con clima nublado, hubo una detención prolongada sin explicación",2.0,21,38,6,0,Negativo
+66b674ed,2024-02-20 14:33:00,Metro,No especificado,L3,Providencia,"En hora punta mañana con clima viento, mal olor en el vagón",2.0,17,21,0,1,Negativo
+75fb63a9,2024-04-14 20:50:00,Metrotren,No especificado,No especificado,San Miguel,"Tomé metro en quilicura, mucha aglomeración",1.0,20,31,8,1,Negativo
+18755243,2024-03-07 11:10:00,Bus Interurbano,Redbus,No especificado,Cerrillos,"Viajé por bus interurbano, en mediodía con clima lluvia, muy buen servicio, recomiendo la ruta",4.0,7,40,5,1,Positivo
+a636270b,2024-05-27 08:07:00,Trolebús,No especificado,No especificado,Macul,"Viajé por metro, me sentí inseguro por discusión entre pasajeros, deberían mejorar el servicio",2.0,17,45,0,1,Negativo
+7cd9b0f6,2024-11-29 15:10:00,Red Bus,Vule,No especificado,Independencia,"Tomé metrotren en independencia, en hora punta mañana con clima lluvia, muy buen servicio, recomiendo la ruta",4.0,4,40,3,0,Positivo
+d268fde6,2024-06-13 06:49:00,Bus Interurbano,Subus,No especificado,San Bernardo,"Tomé metrotren en peñalolén, en noche con clima lluvia, hubo una detención prolongada sin explicación",2.0,22,45,3,1,Negativo
+fe2319d9,2024-07-29 16:30:00,Metrotren,No especificado,No especificado,Maipú,Me tocó ir de pie parte del trayecto,3.0,18,36,8,0,Neutro
+e78bcdba,2024-03-06 14:21:00,Red Bus,Alsacia,No especificado,Maipú,"Viajé por bus interurbano, mucha aglomeración",1.0,16,47,9,0,Negativo
+40dc66cb,2025-02-17 18:57:00,Red Bus,Redbus,No especificado,Santiago Centro,Hubo fiscalización,3.0,10,40,3,0,Neutro
+57e2b130,2024-01-28 03:40:00,Trolebús,No especificado,No especificado,Pedro Aguirre Cerda,"En noche con clima nublado, el bus se saltó la parada, deberían mejorar el servicio",2.0,29,36,8,1,Negativo
+cc233a17,2025-05-10 02:33:00,Metrotren,No especificado,No especificado,Providencia,"En mediodía con clima viento, el tiempo de espera fue bajo, recomiendo la ruta",5.0,3,39,0,2,Positivo
+79eb3f01,2025-06-11 00:50:00,Metro,No especificado,L5,Conchalí,"Tomé bus interurbano en conchalí, en noche con clima soleado, hubo una detención prolongada sin explicación",2.0,19,34,16,0,Negativo
+7ae76b2f,2024-01-22 21:27:00,Metro,No especificado,L6,Huechuraba,"Sistema de pago falló, deberían mejorar el servicio",1.0,26,31,2,0,Negativo
+3c85db3d,2024-11-02 04:36:00,Bus Interurbano,Stp,No especificado,Lo Barnechea,"Poca frecuencia, deberían mejorar el servicio",2.0,19,40,5,0,Negativo
+41ef218e,2025-07-01 11:46:00,Bus Interurbano,Alsacia,No especificado,Macul,"Tomé red bus en providencia, en hora punta tarde con clima viento, el aire acondicionado no funcionaba, deberían mejorar el servicio",2.0,22,23,8,0,Negativo
+ccdfcba5,2024-10-18 13:10:00,Metrotren,No especificado,No especificado,Pedro Aguirre Cerda,"Tomé trolebús en la florida, el chofer manejaba brusco, deberían mejorar el servicio",2.0,19,27,3,1,Negativo
+bd392e00,2024-02-16 23:17:00,Metro,No especificado,L1,San Miguel,"En noche con clima viento, el conductor fue amable, recomiendo la ruta",4.0,17,43,1,2,Positivo
+668ec70c,2025-03-24 06:07:00,Metrotren,No especificado,No especificado,Maipú,"Tomé metrotren en estación central, el conductor fue amable",5.0,11,27,4,0,Positivo
+071f9536,2024-10-10 03:52:00,Metro,No especificado,L4,Cerrillos,"En mediodía con clima lluvia, el chofer manejaba brusco",1.0,14,42,6,1,Negativo
+5cd5f990,2024-10-02 13:55:00,Red Bus,Subus,No especificado,Ñuñoa,"Tomé metro en maipú, el metro estaba limpio, recomiendo la ruta",5.0,2,22,10,0,Positivo
+090b7fbf,2024-12-17 18:06:00,Red Bus,Redbus,No especificado,Conchalí,"Viajé por metrotren, el conductor fue amable",5.0,11,26,7,0,Positivo
+ffe126fd,2024-05-16 01:16:00,Trolebús,No especificado,No especificado,Peñalolén,,3.0,11,19,4,1,Neutro
+67662d89,2024-06-23 09:58:00,Red Bus,Alsacia,No especificado,Pedro Aguirre Cerda,Hubo una detención prolongada sin explicación,2.0,20,39,6,2,Negativo
+2d8c7514,2024-09-21 11:04:00,Trolebús,No especificado,No especificado,Peñalolén,"En hora punta tarde con clima viento, el bus se saltó la parada",2.0,10,37,6,0,Negativo
+579a85ff,2025-04-17 13:51:00,Red Bus,Stp,No especificado,Santiago Centro,"Viajé por trolebús, en hora punta mañana con clima lluvia, el aire acondicionado estaba adecuado, recomiendo la ruta",4.0,0,35,8,2,Positivo
+0671c5a6,2024-03-03 11:28:00,Bus Interurbano,Subus,No especificado,Cerrillos,Me sentí inseguro por discusión entre pasajeros,1.0,15,28,3,1,Negativo
+d31e7e9d,2024-08-24 14:30:00,Red Bus,Alsacia,No especificado,San Bernardo,"En mediodía con clima lluvia, mucha aglomeración, deberían mejorar el servicio",1.0,22,34,12,0,Negativo
+9316e6cd,2024-04-26 11:33:00,Red Bus,Redbus,No especificado,La Florida,,3.0,15,32,7,2,Neutro
+fc30cc7c,2024-01-22 07:41:00,Red Bus,Stp,No especificado,Puente Alto,"Viajé por metrotren, el bus llegó a tiempo, recomiendo la ruta",4.0,3,11,4,1,Positivo
+6c1d89b8,2024-06-28 09:24:00,Trolebús,No especificado,No especificado,Recoleta,"Tomé trolebús en estación central, el viaje fue normal",3.0,9,41,8,0,Neutro
+fbcb2253,2025-03-04 02:23:00,Metro,No especificado,L4,Estación Central,"Viajé por bus interurbano, en hora punta tarde con clima lluvia, me sentí seguro durante el viaje",4.0,8,24,2,0,Positivo
+75a55339,2025-05-16 11:52:00,Trolebús,No especificado,No especificado,Maipú,"En hora punta mañana con clima soleado, cambio de andén de último minuto",3.0,10,64,2,1,Neutro
+c36bc5a6,2024-05-17 17:10:00,Metrotren,No especificado,No especificado,Peñalolén,"Tomé metro en conchalí, el tiempo de espera fue bajo, recomiendo la ruta",4.0,6,44,0,0,Positivo
+4bd7b1f2,2024-03-02 23:05:00,Bus Interurbano,Metbus,No especificado,San Miguel,"Viajé por bus interurbano, en mediodía con clima viento, hubo fiscalización",3.0,15,37,4,0,Neutro
+390cd4d5,2024-05-29 11:32:00,Metro,No especificado,L1,San Bernardo,,4.0,3,23,2,1,Positivo
+0eb3230a,2024-10-22 05:39:00,Trolebús,No especificado,No especificado,Santiago Centro,"En mediodía con clima soleado, el metro estaba limpio",5.0,13,41,0,0,Positivo
+dbd6e2ce,2024-12-31 14:08:00,Trolebús,No especificado,No especificado,Renca,"Tomé trolebús en conchalí, en noche con clima soleado, hubo un leve retraso",3.0,10,28,7,1,Neutro
+f871f026,2025-03-12 10:49:00,Metro,No especificado,L6,Renca,Los asientos estaban disponibles,4.0,5,33,8,0,Positivo
+d8229b14,2025-01-25 17:16:00,Metro,No especificado,L1,Pedro Aguirre Cerda,"El aire acondicionado estaba adecuado, recomiendo la ruta",4.0,17,29,0,0,Positivo
+95c0541a,2024-01-22 07:09:00,Bus Interurbano,Redbus,No especificado,Puente Alto,"Tomé red bus en macul, el chofer manejaba brusco",2.0,18,26,2,0,Negativo
+1fada796,2025-02-05 19:19:00,Red Bus,Metbus,No especificado,Estación Central,"Tomé metro en estación central, en hora punta tarde con clima lluvia, hubo un leve retraso",3.0,12,57,3,1,Neutro
+cbffb0ce,2024-04-23 13:37:00,Trolebús,No especificado,No especificado,Maipú,"Tomé red bus en las condes, hubo fiscalización",3.0,11,14,8,1,Neutro
+afa51c7b,2024-08-31 13:00:00,Red Bus,Redbus,No especificado,Estación Central,Me sentí inseguro por discusión entre pasajeros,2.0,22,55,11,1,Negativo
+2415f814,2024-04-01 04:54:00,Metro,No especificado,L3,Lo Barnechea,,4.0,11,46,6,1,Positivo
+fd5113b3,2024-02-17 06:28:00,Metro,No especificado,L1,La Pintana,"Tomé bus interurbano en peñalolén, me sentí seguro durante el viaje, recomiendo la ruta",5.0,0,26,2,2,Positivo
+c32bdbb2,2024-07-22 02:53:00,Bus Interurbano,Stp,No especificado,Maipú,"Tomé metro en puente alto, muy buen servicio, recomiendo la ruta",4.0,5,31,9,0,Positivo
+0a8d39f6,2024-05-25 03:26:00,Bus Interurbano,Stp,No especificado,Estación Central,"Tomé trolebús en puente alto, el conductor fue amable",4.0,4,55,11,1,Positivo
+fda32590,2025-04-03 06:50:00,Metro,No especificado,L4,Cerrillos,"Tomé metro en santiago centro, en hora punta mañana con clima soleado, me sentí inseguro por discusión entre pasajeros, deberían mejorar el servicio",1.0,12,25,1,0,Negativo
+5c2e7e7c,2025-03-20 21:41:00,Trolebús,No especificado,No especificado,Santiago Centro,"Viajé por metro, el bus llegó a tiempo, recomiendo la ruta",5.0,9,46,4,0,Positivo
+92cc6036,2024-01-25 02:03:00,Red Bus,Vule,No especificado,Pedro Aguirre Cerda,"Viajé por bus interurbano, en mediodía con clima nublado, mucha aglomeración, deberían mejorar el servicio",2.0,9,19,2,1,Negativo
+02c784f1,2024-04-18 10:44:00,Trolebús,No especificado,No especificado,Lo Barnechea,"Tomé metrotren en maipú, en noche con clima nublado, me sentí inseguro por discusión entre pasajeros",1.0,12,40,6,1,Negativo
+8197c2a4,2025-03-23 00:03:00,Red Bus,Redbus,No especificado,Independencia,"Tomé bus interurbano en peñalolén, hubo fiscalización",3.0,16,28,8,0,Neutro
+682f45c7,2024-09-25 16:09:00,Bus Interurbano,Redbus,No especificado,Macul,"Viajé por red bus, mucha aglomeración",1.0,14,44,0,0,Negativo
+57295f86,2024-08-15 05:10:00,Trolebús,No especificado,No especificado,Providencia,"Viajé por metrotren, en hora punta mañana con clima nublado, muy buen servicio, recomiendo la ruta",4.0,6,64,5,2,Positivo
+fe131cf7,2024-01-30 03:25:00,Bus Interurbano,Metbus,No especificado,Providencia,"Tomé metrotren en cerrillos, en hora punta mañana con clima lluvia, la señalética estaba clara",4.0,10,7,2,1,Positivo
+91479ae8,2025-01-13 17:59:00,Trolebús,No especificado,No especificado,Macul,"En hora punta mañana con clima lluvia, el chofer manejaba brusco, deberían mejorar el servicio",1.0,6,40,4,1,Negativo
+a14c6dd8,2024-10-15 09:21:00,Trolebús,No especificado,No especificado,Recoleta,"Viajé por metro, en noche con clima nublado, me sentí inseguro por discusión entre pasajeros, deberían mejorar el servicio",2.0,29,35,2,0,Negativo
+c56bb3bd,2024-03-27 17:14:00,Trolebús,No especificado,No especificado,La Pintana,"Viajé por metro, en hora punta mañana con clima soleado, el chofer manejaba brusco",2.0,17,32,1,2,Negativo
+0e62bfbf,2024-11-19 10:22:00,Red Bus,Alsacia,No especificado,Peñalolén,"En hora punta mañana con clima nublado, los asientos estaban disponibles",4.0,8,16,4,0,Positivo
+dea1c54e,2024-08-22 00:02:00,Red Bus,Redbus,No especificado,Las Condes,El metro estaba limpio,4.0,6,45,3,1,Positivo
+2e8497ff,2024-10-20 01:27:00,Metro,No especificado,L1,Huechuraba,"Viajé por red bus, el bus llegó a tiempo",4.0,5,29,4,1,Positivo
+a5ac2b78,2025-03-07 02:55:00,Metrotren,No especificado,No especificado,Independencia,"Viajé por red bus, la señalética estaba clara",5.0,10,15,8,0,Positivo
+01439916,2024-11-22 16:15:00,Trolebús,No especificado,No especificado,Puente Alto,El aire acondicionado estaba adecuado,4.0,7,20,4,1,Positivo
+ca95353e,2025-01-06 22:29:00,Red Bus,Redbus,No especificado,Ñuñoa,"Tomé metrotren en huechuraba, el bus se saltó la parada",2.0,15,25,11,2,Negativo
+13efbfca,2024-10-31 21:20:00,Bus Interurbano,Metbus,No especificado,Lo Barnechea,"En mediodía con clima nublado, el aire acondicionado estaba adecuado",5.0,4,38,1,1,Positivo
+591c24d2,2024-06-13 14:33:00,Trolebús,No especificado,No especificado,Ñuñoa,"En hora punta mañana con clima soleado, hubo un leve retraso",3.0,11,30,8,0,Neutro
+f6f9db9d,2025-02-07 12:54:00,Bus Interurbano,Redbus,No especificado,Independencia,"Viajé por metrotren, me tocó ir de pie parte del trayecto",3.0,4,29,4,0,Neutro
+f256e924,2024-04-04 05:49:00,Bus Interurbano,Alsacia,No especificado,Macul,"Tomé trolebús en san bernardo, en mediodía con clima nublado, me tocó ir de pie parte del trayecto",3.0,8,36,3,1,Neutro
+1f34c387,2024-05-09 01:42:00,Red Bus,Vule,No especificado,La Florida,"Viajé por metrotren, demora excesiva, deberían mejorar el servicio",1.0,17,41,0,1,Negativo
+8421bd2a,2024-02-23 07:04:00,Red Bus,Subus,No especificado,Peñalolén,"Tomé metrotren en huechuraba, en mediodía con clima soleado, cambio de andén de último minuto",3.0,18,40,7,1,Neutro
+c17a3042,2024-11-18 00:12:00,Bus Interurbano,Subus,No especificado,Quilicura,"Tomé metrotren en providencia, en noche con clima soleado, ruidos molestos",1.0,19,20,4,0,Negativo
+25bafb46,2025-03-17 00:18:00,Trolebús,No especificado,No especificado,Maipú,"Viajé por red bus, muy buen servicio",4.0,6,28,5,1,Positivo
+85bbc1e1,2024-12-26 19:34:00,Trolebús,No especificado,No especificado,Ñuñoa,"Tomé bus interurbano en providencia, en noche con clima lluvia, hubo una detención prolongada sin explicación, deberían mejorar el servicio",1.0,12,38,0,0,Negativo
+4c15a1fe,2024-05-17 02:15:00,Metro,No especificado,L3,La Pintana,"Viajé por metrotren, en mediodía con clima soleado, el aire acondicionado estaba adecuado",5.0,10,54,11,0,Positivo
+4ef00fdd,2024-04-27 10:13:00,Red Bus,Subus,No especificado,Huechuraba,"Tomé metro en san bernardo, en hora punta tarde con clima viento, el bus se saltó la parada, deberían mejorar el servicio",2.0,17,30,3,0,Negativo
+e6745c18,2024-04-09 18:32:00,Metro,No especificado,L4A,Pedro Aguirre Cerda,"Tomé metro en ñuñoa, en hora punta tarde con clima nublado, hubo fiscalización",3.0,8,28,4,1,Neutro
+d1f33479,2024-01-31 07:38:00,Metrotren,No especificado,No especificado,Conchalí,"Viajé por metrotren, la aplicación funcionó perfecto",5.0,10,32,3,0,Positivo
+4417b376,2024-08-22 15:00:00,Metro,No especificado,L4A,San Miguel,"Tomé metro en quilicura, demora excesiva",2.0,17,55,0,0,Negativo
+8cca1327,2024-02-08 11:33:00,Trolebús,No especificado,No especificado,Santiago Centro,"En hora punta mañana con clima lluvia, el bus llegó a tiempo",4.0,10,26,10,0,Positivo
+2b58ae58,2024-06-26 01:58:00,Metro,No especificado,L5,La Florida,"Viajé por metro, en noche con clima viento, el tiempo de espera fue bajo",5.0,14,30,0,1,Positivo
+c5a2a6de,2024-02-22 10:43:00,Bus Interurbano,Alsacia,No especificado,Maipú,"Viajé por bus interurbano, el bus se saltó la parada, deberían mejorar el servicio",1.0,17,39,3,3,Negativo
+0ecd74c4,2025-01-13 17:48:00,Bus Interurbano,Stp,No especificado,Peñalolén,"Viajé por trolebús, demora excesiva",2.0,14,44,6,1,Negativo
+3f829092,2025-06-28 23:14:00,Metro,No especificado,L5,Estación Central,"Viajé por metro, el tiempo de espera fue bajo",4.0,13,45,1,1,Positivo
+6c353e34,2024-06-01 00:20:00,Trolebús,No especificado,No especificado,Providencia,"Viajé por bus interurbano, el conductor fue amable",4.0,8,32,8,1,Positivo
+2a39fa8d,2024-11-03 17:55:00,Metro,No especificado,L4A,La Pintana,No hubo novedades,3.0,4,39,5,0,Neutro
+fc74fa18,2024-07-04 06:45:00,Metro,No especificado,L4A,Providencia,"Tomé metro en san miguel, cambio de andén de último minuto",3.0,13,23,0,1,Neutro
+e085cb79,2024-01-23 08:18:00,Metrotren,No especificado,No especificado,Providencia,"Viajé por red bus, en mediodía con clima viento, el tiempo de espera fue bajo, recomiendo la ruta",5.0,18,25,0,0,Positivo
+02449e61,2024-07-07 14:15:00,Bus Interurbano,Redbus,No especificado,La Pintana,Bajó mucha gente en la estación,3.0,15,32,0,0,Neutro
+f8a3c37d,2024-10-17 12:25:00,Bus Interurbano,Metbus,No especificado,Renca,"Viajé por trolebús, ruidos molestos",2.0,28,45,12,0,Negativo
+6646446a,2024-05-07 01:19:00,Metro,No especificado,L2,Maipú,"Tomé red bus en ñuñoa, en hora punta mañana con clima soleado, el viaje fue normal",3.0,8,32,1,0,Neutro
+2cd32701,2024-01-04 16:37:00,Bus Interurbano,Vule,No especificado,Las Condes,"Tomé metro en lo barnechea, sistema de pago falló",2.0,19,24,11,1,Negativo
+c5586562,2024-10-21 05:38:00,Metrotren,No especificado,No especificado,Pedro Aguirre Cerda,El metro estaba limpio,5.0,8,29,5,1,Positivo
+0dc1984e,2025-02-19 21:01:00,Bus Interurbano,Subus,No especificado,Renca,"Viajé por metrotren, me sentí seguro durante el viaje",4.0,7,38,10,1,Positivo
+2e375a69,2025-01-27 02:22:00,Trolebús,No especificado,No especificado,Lo Barnechea,"Tomé trolebús en macul, ruidos molestos",2.0,27,27,0,1,Negativo
+09900801,2025-04-10 21:36:00,Trolebús,No especificado,No especificado,Renca,"Viajé por metro, en hora punta mañana con clima viento, ruidos molestos",2.0,15,41,5,1,Negativo
+6bd3855a,2024-02-25 15:35:00,Bus Interurbano,Stp,No especificado,Pedro Aguirre Cerda,"En noche con clima viento, hubo un leve retraso",3.0,8,36,1,0,Neutro
+308f4ba2,2024-03-14 19:47:00,Metrotren,No especificado,No especificado,Las Condes,"Viajé por bus interurbano, el conductor fue amable, recomiendo la ruta",4.0,0,35,5,0,Positivo
+d9355a1c,2025-06-29 09:23:00,Red Bus,Alsacia,No especificado,San Bernardo,"Tomé metrotren en pedro aguirre cerda, poca frecuencia",2.0,20,50,2,2,Negativo
+73aa2fd8,2024-08-14 01:56:00,Red Bus,Redbus,No especificado,La Florida,Demora excesiva,1.0,16,41,2,0,Negativo
+8d013270,2024-03-14 02:52:00,Trolebús,No especificado,No especificado,Puente Alto,"Tomé metrotren en puente alto, el tiempo de espera fue bajo",5.0,6,31,7,1,Positivo
+1c20299c,2025-04-24 23:18:00,Trolebús,No especificado,No especificado,Las Condes,"Tomé bus interurbano en peñalolén, poca frecuencia",1.0,26,44,7,0,Negativo
+35e539dd,2024-03-14 10:22:00,Red Bus,Alsacia,No especificado,San Miguel,Hubo fiscalización,3.0,3,35,0,0,Neutro
+0b426db2,2024-07-26 15:16:00,Trolebús,No especificado,No especificado,Puente Alto,"Viajé por trolebús, en hora punta tarde con clima viento, hubo un leve retraso",3.0,5,60,10,0,Neutro
+66705bbc,2024-01-16 22:12:00,Metro,No especificado,L1,No especificado,"En mediodía con clima nublado, me sentí inseguro por discusión entre pasajeros, deberían mejorar el servicio",2.0,23,55,10,1,Negativo
+ec92952d,2024-01-22 03:12:00,Bus Interurbano,Stp,No especificado,Las Condes,"Tomé bus interurbano en la pintana, el viaje fue normal",3.0,4,35,5,0,Neutro
+33196dca,2025-01-02 04:12:00,Red Bus,Vule,No especificado,Puente Alto,"Tomé red bus en las condes, hubo una detención prolongada sin explicación, deberían mejorar el servicio",1.0,28,43,5,1,Negativo
+8075b513,2025-06-16 13:55:00,Metro,No especificado,L1,Las Condes,"Viajé por trolebús, me tocó ir de pie parte del trayecto",3.0,1,51,8,2,Neutro
+c8744672,2024-12-12 11:16:00,Metro,No especificado,L6,San Miguel,"En hora punta mañana con clima lluvia, muy buen servicio",4.0,9,24,5,1,Positivo
+e0579bde,2024-06-24 08:11:00,Bus Interurbano,Vule,No especificado,Conchalí,"Tomé metrotren en san miguel, en mediodía con clima viento, muy buen servicio, recomiendo la ruta",5.0,6,38,0,0,Positivo
+24e49d57,2024-06-08 23:34:00,Metro,No especificado,L3,Ñuñoa,"Viajé por metro, me tocó ir de pie parte del trayecto",3.0,6,36,1,0,Neutro
+85c62e55,2025-01-21 18:08:00,Red Bus,Subus,No especificado,Puente Alto,"Tomé bus interurbano en lo barnechea, poca frecuencia, deberían mejorar el servicio",2.0,26,29,6,0,Negativo
+d19b12c3,2024-02-15 05:11:00,Red Bus,Redbus,No especificado,Recoleta,"En noche con clima lluvia, poca frecuencia",1.0,20,18,4,2,Negativo
+84e11165,2025-05-10 22:24:00,Metro,No especificado,L4,Santiago Centro,"En hora punta tarde con clima soleado, sistema de pago falló",2.0,28,40,5,2,Negativo
+2392af95,2025-05-18 12:20:00,Trolebús,No especificado,No especificado,La Pintana,Cambio de andén de último minuto,3.0,17,31,4,0,Neutro
+62e9ee48,2025-06-07 07:03:00,Metrotren,No especificado,No especificado,Pedro Aguirre Cerda,"Viajé por trolebús, en hora punta mañana con clima soleado, la aplicación funcionó perfecto",4.0,0,19,5,3,Positivo
+24893a70,2025-06-23 05:21:00,Red Bus,Stp,No especificado,La Florida,"Viajé por red bus, en hora punta mañana con clima nublado, mucha aglomeración",1.0,19,51,4,0,Negativo
+d817d3ac,2025-03-04 12:41:00,Metrotren,No especificado,No especificado,Peñalolén,"Tomé trolebús en cerrillos, en noche con clima lluvia, hubo fiscalización",3.0,8,21,2,0,Neutro
+f199ebff,2024-03-29 14:24:00,Metrotren,No especificado,No especificado,Conchalí,"Viajé por trolebús, en hora punta tarde con clima viento, la señalética estaba clara, recomiendo la ruta",5.0,8,35,2,0,Positivo
+ec5b692c,2024-12-21 00:37:00,Red Bus,Redbus,No especificado,Recoleta,"Viajé por bus interurbano, el aire acondicionado no funcionaba",2.0,15,35,1,0,Negativo
+00f9dddf,2025-01-30 04:41:00,Bus Interurbano,Stp,No especificado,Recoleta,"Viajé por metrotren, en hora punta tarde con clima soleado, bajó mucha gente en la estación",3.0,14,30,7,2,Neutro
+77391afd,2025-04-24 00:27:00,Metrotren,No especificado,No especificado,Las Condes,"Viajé por bus interurbano, me tocó ir de pie parte del trayecto",3.0,12,22,11,1,Neutro
+7736dbf6,2024-04-19 02:45:00,Red Bus,Metbus,No especificado,Cerrillos,"Tomé bus interurbano en puente alto, en hora punta mañana con clima soleado, me tocó ir de pie parte del trayecto",3.0,0,38,5,0,Neutro
+d917607a,2024-03-23 03:35:00,Metro,No especificado,L4A,Macul,"Tomé bus interurbano en san miguel, en noche con clima viento, el tiempo de espera fue bajo",4.0,7,34,2,0,Positivo
+7cd89d09,2025-02-15 10:37:00,Metrotren,No especificado,No especificado,No especificado,"En noche con clima nublado, la ruta fue rápida",4.0,9,32,5,2,Positivo
+ac2b191d,2025-04-19 11:34:00,Metro,No especificado,L2,Pedro Aguirre Cerda,No hubo novedades,3.0,7,44,0,2,Neutro
+926c9b99,2024-05-18 12:04:00,Trolebús,No especificado,No especificado,Santiago Centro,"Tomé bus interurbano en la florida, el metro estaba limpio, recomiendo la ruta",4.0,6,37,7,0,Positivo
+083cd84a,2025-02-19 05:05:00,Trolebús,No especificado,No especificado,Peñalolén,"La ruta fue rápida, recomiendo la ruta",5.0,14,31,8,2,Positivo
+63fa4ed9,2025-01-02 03:50:00,Bus Interurbano,Vule,No especificado,San Bernardo,"Tomé metrotren en peñalolén, en hora punta mañana con clima viento, hubo fiscalización",3.0,4,32,0,1,Neutro
+8365c96c,2025-05-09 14:22:00,Metro,No especificado,L6,Santiago Centro,"Viajé por metrotren, me sentí seguro durante el viaje",4.0,9,12,9,1,Positivo
+64436c05,2024-01-11 11:07:00,Trolebús,No especificado,No especificado,Las Condes,"Tomé bus interurbano en san miguel, el aire acondicionado estaba adecuado, recomiendo la ruta",4.0,6,37,7,2,Positivo
+558bddf5,2024-10-02 15:09:00,Trolebús,No especificado,No especificado,Maipú,"Tomé metrotren en san bernardo, en hora punta mañana con clima lluvia, mucha aglomeración, deberían mejorar el servicio",2.0,16,14,10,1,Negativo
+7301d389,2024-01-07 10:27:00,Trolebús,No especificado,No especificado,San Miguel,"Viajé por metrotren, sistema de pago falló, deberían mejorar el servicio",1.0,17,31,13,1,Negativo
+b16a128a,2025-03-17 21:35:00,Metrotren,No especificado,No especificado,Macul,"Viajé por red bus, en mediodía con clima viento, me sentí seguro durante el viaje, recomiendo la ruta",4.0,10,47,0,1,Positivo
+ddbc0d8d,2024-04-14 16:59:00,Metro,No especificado,L4,No especificado,,4.0,15,31,5,0,Positivo
+fe561a29,2024-03-11 21:07:00,Trolebús,No especificado,No especificado,Lo Barnechea,"Viajé por red bus, en hora punta tarde con clima lluvia, no hubo novedades",3.0,12,24,12,0,Neutro
+50a5c219,2024-06-13 14:54:00,Metrotren,No especificado,No especificado,Puente Alto,"Viajé por bus interurbano, el bus llegó a tiempo, recomiendo la ruta",4.0,13,47,5,1,Positivo
+e552e5b5,2024-05-07 18:59:00,Metro,No especificado,L6,Cerrillos,Me sentí seguro durante el viaje,4.0,6,59,9,0,Positivo
+b57fc8e9,2024-06-11 11:03:00,Bus Interurbano,Redbus,No especificado,Cerrillos,"Tomé red bus en recoleta, muy buen servicio, recomiendo la ruta",4.0,4,34,6,2,Positivo
+976816ec,2024-10-17 09:55:00,Trolebús,No especificado,No especificado,Puente Alto,"Tomé trolebús en cerrillos, en mediodía con clima lluvia, hubo una detención prolongada sin explicación",2.0,16,39,2,0,Negativo
+db12bc46,2025-05-15 04:02:00,Red Bus,Stp,No especificado,Santiago Centro,"Viajé por bus interurbano, en hora punta mañana con clima lluvia, el metro estaba limpio",5.0,5,33,7,0,Positivo
+fb41cb89,2025-03-15 23:55:00,Bus Interurbano,Alsacia,No especificado,San Bernardo,"Tomé bus interurbano en huechuraba, el bus llegó a tiempo",5.0,6,27,7,1,Positivo
+8aa3e884,2024-07-02 01:32:00,Metro,No especificado,L5,Recoleta,"Viajé por bus interurbano, el metro estaba limpio, recomiendo la ruta",5.0,0,19,4,1,Positivo
+2c9472bb,2025-03-09 00:17:00,Bus Interurbano,Alsacia,No especificado,San Bernardo,"Los asientos estaban disponibles, recomiendo la ruta",5.0,7,35,3,0,Positivo
+140e5c40,2024-12-03 02:25:00,Metro,No especificado,L3,Puente Alto,"Tomé bus interurbano en las condes, el metro estaba limpio",4.0,7,47,0,0,Positivo
+911fcc48,2025-07-04 02:38:00,Bus Interurbano,Stp,No especificado,Las Condes,"Tomé metrotren en lo barnechea, bajó mucha gente en la estación",3.0,19,47,3,1,Neutro
+ad7347ce,2024-05-15 16:56:00,Metrotren,No especificado,No especificado,La Florida,"Tomé trolebús en puente alto, la ruta fue rápida",4.0,8,24,6,1,Positivo
+02a3f82b,2024-03-23 16:44:00,Metro,No especificado,L5,Peñalolén,"Mal olor en el vagón, deberían mejorar el servicio",2.0,21,36,3,0,Negativo
+27aa7f5c,2024-01-15 02:30:00,Metro,No especificado,L4A,Macul,"Tomé metrotren en conchalí, poca frecuencia",2.0,22,39,14,1,Negativo
+91ac5ed9,2024-10-05 17:26:00,Metro,No especificado,L5,San Miguel,"Viajé por metrotren, me tocó ir de pie parte del trayecto",3.0,9,21,6,0,Neutro
+b3061bc1,2025-03-24 12:09:00,Metrotren,No especificado,No especificado,Maipú,"Muy buen servicio, recomiendo la ruta",5.0,8,33,0,1,Positivo
+0d7ac8c6,2024-10-31 03:26:00,Trolebús,No especificado,No especificado,Santiago Centro,Me sentí seguro durante el viaje,5.0,7,36,6,0,Positivo
+d073bf6e,2024-07-02 10:23:00,Metro,No especificado,L4A,Huechuraba,"Viajé por metrotren, el metro estaba limpio",4.0,13,28,3,0,Positivo
+c7b55f8c,2024-05-25 23:55:00,Red Bus,Redbus,No especificado,Maipú,"Viajé por metro, el bus llegó a tiempo, recomiendo la ruta",4.0,6,35,7,0,Positivo
+7695fe72,2025-04-14 15:02:00,Trolebús,No especificado,No especificado,Maipú,"Tomé trolebús en san bernardo, hubo un leve retraso",3.0,10,34,4,1,Neutro
+dcb7c157,2024-02-05 11:06:00,Metrotren,No especificado,No especificado,La Pintana,"Tomé trolebús en puente alto, en hora punta mañana con clima viento, demora excesiva",1.0,22,36,7,0,Negativo
+8a23d9ea,2024-04-07 12:33:00,Trolebús,No especificado,No especificado,Lo Barnechea,El conductor fue amable,5.0,7,16,0,1,Positivo
+d2dea948,2024-02-26 17:52:00,Metrotren,No especificado,No especificado,Estación Central,"En hora punta mañana con clima nublado, me sentí inseguro por discusión entre pasajeros",2.0,20,31,0,0,Negativo
+a0cdfc99,2025-01-08 02:44:00,Trolebús,No especificado,No especificado,Estación Central,"Viajé por trolebús, en hora punta mañana con clima viento, hubo una detención prolongada sin explicación",1.0,17,44,0,1,Negativo
+56e58cc9,2024-06-28 00:19:00,Red Bus,Vule,No especificado,Cerrillos,"Tomé red bus en la pintana, no hubo novedades",3.0,13,27,7,1,Neutro
+2d2957cb,2024-04-23 12:57:00,Trolebús,No especificado,No especificado,Quilicura,"Viajé por trolebús, en noche con clima viento, hubo una detención prolongada sin explicación",2.0,13,41,0,0,Negativo
+fa943eb1,2025-01-25 14:34:00,Bus Interurbano,Subus,No especificado,Pedro Aguirre Cerda,"En hora punta mañana con clima lluvia, hubo un leve retraso",3.0,10,39,7,0,Neutro
+253e3bcb,2024-07-23 15:09:00,Metro,No especificado,L1,No especificado,El metro estaba limpio,5.0,14,24,1,1,Positivo
+574bd80a,2025-03-24 01:02:00,Red Bus,Subus,No especificado,Renca,"Tomé bus interurbano en recoleta, en hora punta tarde con clima viento, el bus llegó a tiempo, recomiendo la ruta",5.0,5,22,7,0,Positivo
+6df61d55,2024-02-16 12:43:00,Metro,No especificado,L4A,Huechuraba,El viaje fue normal,3.0,21,41,6,0,Neutro
+cf08def6,2024-02-24 15:54:00,Trolebús,No especificado,No especificado,Pedro Aguirre Cerda,"Viajé por bus interurbano, en hora punta mañana con clima lluvia, el aire acondicionado estaba adecuado",5.0,0,18,0,0,Positivo
+04c07158,2024-11-12 09:37:00,Metro,No especificado,L5,Maipú,"Tomé red bus en santiago centro, en mediodía con clima nublado, el metro estaba limpio",5.0,0,25,0,0,Positivo
+6030cc5f,2024-06-06 06:25:00,Bus Interurbano,Stp,No especificado,Renca,"Viajé por bus interurbano, me sentí seguro durante el viaje, recomiendo la ruta",5.0,6,41,10,2,Positivo
+d0193a3a,2025-02-18 19:35:00,Red Bus,Redbus,No especificado,Ñuñoa,"Viajé por metrotren, en noche con clima soleado, el conductor fue amable, recomiendo la ruta",5.0,8,23,9,1,Positivo
+49e8174a,2024-02-09 20:27:00,Trolebús,No especificado,No especificado,Conchalí,Mal olor en el vagón,1.0,19,33,4,1,Negativo
+b7e214ed,2024-01-16 22:26:00,Trolebús,No especificado,No especificado,Maipú,"Viajé por trolebús, en hora punta mañana con clima soleado, me tocó ir de pie parte del trayecto",3.0,15,41,2,0,Neutro
+8d500526,2025-01-25 12:20:00,Metro,No especificado,L3,Renca,"Viajé por trolebús, en mediodía con clima nublado, hubo fiscalización",3.0,22,34,5,0,Neutro
+ffb01c13,2024-08-23 05:57:00,Metro,No especificado,L2,Recoleta,El viaje fue normal,3.0,13,39,2,1,Neutro
+c49336e3,2025-01-13 05:24:00,Bus Interurbano,Metbus,No especificado,La Pintana,"En hora punta mañana con clima soleado, me sentí seguro durante el viaje",4.0,6,39,13,2,Positivo
+144bae07,2024-11-28 20:44:00,Red Bus,Metbus,No especificado,Maipú,"Tomé bus interurbano en huechuraba, en hora punta mañana con clima lluvia, el viaje fue normal",3.0,12,42,3,2,Neutro
+9a0cca2b,2024-07-04 00:26:00,Bus Interurbano,Stp,No especificado,Huechuraba,"Viajé por red bus, en hora punta mañana con clima nublado, me sentí inseguro por discusión entre pasajeros",1.0,11,56,1,1,Negativo
+e8dc229b,2024-12-28 10:43:00,Metrotren,No especificado,No especificado,Maipú,"Viajé por red bus, en noche con clima lluvia, la señalética estaba clara, recomiendo la ruta",4.0,3,39,0,2,Positivo
+ce786153,2025-02-26 09:09:00,Metrotren,No especificado,No especificado,Independencia,El aire acondicionado estaba adecuado,5.0,12,35,9,1,Positivo
+a0fe4102,2025-05-02 21:54:00,Metro,No especificado,L2,Conchalí,"Viajé por red bus, los asientos estaban disponibles, recomiendo la ruta",5.0,13,31,0,0,Positivo
+d583f896,2024-09-02 03:14:00,Bus Interurbano,Stp,No especificado,Maipú,"Viajé por bus interurbano, en hora punta tarde con clima lluvia, demora excesiva, deberían mejorar el servicio",2.0,25,33,3,0,Negativo
+a0796d65,2024-12-11 22:10:00,Metro,No especificado,L2,Puente Alto,"Viajé por trolebús, no hubo novedades",3.0,10,41,0,1,Neutro
+4f930995,2025-06-26 09:50:00,Metrotren,No especificado,No especificado,Conchalí,"Viajé por metro, en mediodía con clima nublado, bajó mucha gente en la estación",3.0,15,23,7,1,Neutro
+b55a64ec,2025-02-27 08:58:00,Bus Interurbano,Alsacia,No especificado,Las Condes,"Viajé por metro, el metro estaba limpio, recomiendo la ruta",5.0,4,37,4,0,Positivo
+9a5c8a5f,2024-09-18 20:48:00,Bus Interurbano,Metbus,No especificado,Ñuñoa,"Viajé por metrotren, en hora punta mañana con clima lluvia, el viaje fue normal",3.0,14,44,6,1,Neutro
+e22a545a,2024-03-26 11:19:00,Metrotren,No especificado,No especificado,Huechuraba,"Tomé metrotren en la pintana, en mediodía con clima lluvia, la ruta fue rápida",5.0,9,44,3,0,Positivo
+830bf69b,2025-05-26 15:46:00,Red Bus,Stp,No especificado,San Bernardo,El chofer manejaba brusco,2.0,11,27,0,2,Negativo
+c9c424bd,2024-10-02 09:06:00,Metro,No especificado,L5,Peñalolén,La señalética estaba clara,5.0,14,20,3,1,Positivo
+62f4b415,2024-03-24 08:46:00,Metrotren,No especificado,No especificado,Estación Central,"Tomé red bus en la pintana, en mediodía con clima viento, mal olor en el vagón",2.0,25,30,10,0,Negativo
+35376665,2024-08-11 09:26:00,Metro,No especificado,L4,Huechuraba,"Tomé bus interurbano en estación central, el viaje fue normal",3.0,5,56,4,1,Neutro
+836be956,2025-04-18 20:16:00,Metro,No especificado,L5,Santiago Centro,"Tomé bus interurbano en las condes, en hora punta mañana con clima viento, mucha aglomeración",2.0,21,35,0,0,Negativo
+57ce16d6,2024-10-09 23:30:00,Trolebús,No especificado,No especificado,Providencia,"Tomé bus interurbano en maipú, poca frecuencia",2.0,14,29,5,1,Negativo
+652d94cb,2024-04-19 09:35:00,Metro,No especificado,L5,Santiago Centro,"En hora punta mañana con clima viento, ruidos molestos",2.0,24,49,0,0,Negativo
+f94358d6,2024-10-09 11:20:00,Bus Interurbano,Metbus,No especificado,Independencia,"En noche con clima lluvia, el metro estaba limpio, recomiendo la ruta",4.0,14,35,5,1,Positivo
+cca9a2d9,2024-08-03 16:00:00,Bus Interurbano,Metbus,No especificado,Providencia,Hubo fiscalización,3.0,9,42,8,1,Neutro
+a8d76133,2024-01-21 13:22:00,Bus Interurbano,Redbus,No especificado,Lo Barnechea,"Tomé trolebús en ñuñoa, mal olor en el vagón, deberían mejorar el servicio",1.0,24,26,10,2,Negativo
+729ad2d5,2025-07-04 04:35:00,Metro,No especificado,L4A,Maipú,"Viajé por bus interurbano, en hora punta mañana con clima nublado, poca frecuencia",1.0,17,34,19,1,Negativo
+59af3cc6,2024-02-04 01:41:00,Metro,No especificado,L6,Lo Barnechea,"Viajé por metrotren, la ruta fue rápida",5.0,9,35,4,1,Positivo
+3a12b385,2025-05-12 13:50:00,Metro,No especificado,L5,Cerrillos,"Viajé por metro, el bus se saltó la parada, deberían mejorar el servicio",1.0,13,39,14,0,Negativo
+b1d8fdea,2024-04-09 13:08:00,Red Bus,Vule,No especificado,Maipú,"Viajé por trolebús, en hora punta tarde con clima viento, el metro estaba limpio",5.0,4,22,3,1,Positivo
+ff11c2ff,2024-02-15 10:12:00,Red Bus,Alsacia,No especificado,Santiago Centro,"Tomé metrotren en estación central, en noche con clima soleado, el metro estaba limpio",4.0,8,22,9,0,Positivo
+c349c425,2024-11-16 00:03:00,Bus Interurbano,Alsacia,No especificado,Las Condes,"Viajé por metrotren, en mediodía con clima lluvia, el viaje fue normal",3.0,16,30,7,1,Neutro
+cdeaa57b,2025-01-10 11:40:00,Trolebús,No especificado,No especificado,Puente Alto,"Tomé metro en la florida, me tocó ir de pie parte del trayecto",3.0,0,26,5,0,Neutro
+1a8a8cbd,2025-05-13 02:11:00,Metrotren,No especificado,No especificado,Cerrillos,"Tomé metro en recoleta, en hora punta tarde con clima lluvia, hubo una detención prolongada sin explicación",2.0,6,35,5,0,Negativo
+e416ede5,2025-04-07 11:49:00,Red Bus,Subus,No especificado,Puente Alto,"Viajé por bus interurbano, en hora punta mañana con clima nublado, la aplicación funcionó perfecto",4.0,1,36,7,1,Positivo
+2c695ac4,2025-03-22 04:42:00,Trolebús,No especificado,No especificado,Renca,"Tomé metrotren en recoleta, en mediodía con clima viento, me sentí inseguro por discusión entre pasajeros",2.0,23,22,0,0,Negativo
+eec995f1,2025-04-18 23:55:00,Bus Interurbano,Vule,No especificado,Renca,"Viajé por metro, en noche con clima soleado, bajó mucha gente en la estación",3.0,1,30,0,0,Neutro
+fbe36abe,2025-02-17 12:37:00,Bus Interurbano,Subus,No especificado,Providencia,"Tomé metrotren en ñuñoa, el tiempo de espera fue bajo",4.0,12,49,12,0,Positivo
+8ed0454d,2024-12-09 13:01:00,Red Bus,Metbus,No especificado,Providencia,"Tomé red bus en estación central, hubo un leve retraso",3.0,15,29,11,1,Neutro
+37c4b478,2025-03-23 10:44:00,Trolebús,No especificado,No especificado,La Florida,La señalética estaba clara,5.0,3,51,6,0,Positivo
+c06821d5,2024-02-20 02:42:00,Red Bus,Alsacia,No especificado,Ñuñoa,"Tomé metrotren en peñalolén, en noche con clima lluvia, bajó mucha gente en la estación",3.0,10,17,2,2,Neutro
+40167a27,2024-04-30 17:28:00,Bus Interurbano,Metbus,No especificado,Renca,"Viajé por metrotren, en hora punta mañana con clima nublado, no hubo novedades",3.0,9,26,5,1,Neutro
+4af94a86,2024-07-29 14:37:00,Metro,No especificado,L5,Pedro Aguirre Cerda,"Tomé red bus en la pintana, el bus llegó a tiempo",5.0,4,42,6,0,Positivo
+044b741c,2024-01-26 04:25:00,Metrotren,No especificado,No especificado,Santiago Centro,"Me sentí seguro durante el viaje, recomiendo la ruta",4.0,12,40,3,1,Positivo
+50e22f5a,2024-02-25 07:16:00,Red Bus,Vule,No especificado,Maipú,,3.0,5,25,0,0,Neutro
+0748ae0b,2024-06-13 20:55:00,Metro,No especificado,L2,Independencia,Hubo fiscalización,3.0,11,38,3,1,Neutro
+725d538f,2024-12-13 16:39:00,Metro,No especificado,L5,Providencia,"Tomé metrotren en peñalolén, en noche con clima viento, la ruta fue rápida",4.0,9,35,7,1,Positivo
+8a1284b4,2025-06-23 18:51:00,Trolebús,No especificado,No especificado,Lo Barnechea,"Viajé por metrotren, en hora punta mañana con clima viento, el tiempo de espera fue bajo",4.0,1,46,7,1,Positivo
+0281c673,2025-04-26 06:53:00,Red Bus,Subus,No especificado,Independencia,"En hora punta tarde con clima nublado, el bus llegó a tiempo",4.0,11,27,8,1,Positivo
+aa9370b2,2024-03-28 18:49:00,Metrotren,No especificado,No especificado,Las Condes,"Viajé por bus interurbano, la señalética estaba clara",5.0,12,23,1,1,Positivo
+50952956,2024-04-21 20:14:00,Bus Interurbano,Alsacia,No especificado,Maipú,"Viajé por metrotren, muy buen servicio",4.0,2,31,0,0,Positivo
+44f3af5c,2024-03-31 07:26:00,Metro,No especificado,L6,Ñuñoa,"Viajé por bus interurbano, en hora punta tarde con clima lluvia, la ruta fue rápida",5.0,10,35,3,1,Positivo
+50fa445b,2025-04-15 22:42:00,Red Bus,Stp,No especificado,Las Condes,"Tomé metrotren en puente alto, la ruta fue rápida, recomiendo la ruta",4.0,12,38,9,1,Positivo
+bd0f1ccb,2024-01-19 02:03:00,Trolebús,No especificado,No especificado,Renca,"Viajé por metro, el viaje fue normal",3.0,7,25,2,0,Neutro
+65c12620,2024-09-06 11:23:00,Metrotren,No especificado,No especificado,Huechuraba,"Tomé bus interurbano en peñalolén, el aire acondicionado estaba adecuado",5.0,3,36,2,0,Positivo
+15491b36,2024-01-19 01:56:00,Trolebús,No especificado,No especificado,Pedro Aguirre Cerda,"Viajé por trolebús, demora excesiva",2.0,15,37,8,1,Negativo
+c0c9257d,2024-04-09 14:05:00,Metro,No especificado,L4A,Conchalí,"Viajé por trolebús, en hora punta tarde con clima nublado, el conductor fue amable",5.0,10,35,8,0,Positivo
+806a013f,2024-12-25 01:15:00,Red Bus,Subus,No especificado,San Miguel,"En noche con clima soleado, no hubo novedades",3.0,18,23,0,1,Neutro
+6dc2e831,2024-03-11 05:18:00,Metrotren,No especificado,No especificado,Providencia,"Tomé trolebús en conchalí, en noche con clima nublado, el aire acondicionado no funcionaba, deberían mejorar el servicio",1.0,17,50,8,0,Negativo
+41c904c4,2024-05-13 14:49:00,Red Bus,Vule,No especificado,Recoleta,"Tomé red bus en san bernardo, el metro estaba limpio, recomiendo la ruta",5.0,4,22,0,0,Positivo
+3e884134,2025-02-28 22:50:00,Trolebús,No especificado,No especificado,Santiago Centro,"Tomé metrotren en san miguel, bajó mucha gente en la estación",3.0,20,35,5,2,Neutro
+7039ad93,2024-03-09 16:30:00,Red Bus,Subus,No especificado,Renca,"Tomé red bus en huechuraba, el bus llegó a tiempo",4.0,5,27,5,0,Positivo
+8c81f568,2025-05-26 11:50:00,Bus Interurbano,Alsacia,No especificado,Peñalolén,"Tomé metrotren en santiago centro, el aire acondicionado no funcionaba",1.0,17,17,0,0,Negativo

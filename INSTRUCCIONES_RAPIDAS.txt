@@ -1,0 +1,185 @@
+╔════════════════════════════════════════════════════════════════════════════╗
+║                      INSTRUCCIONES RÁPIDAS DE EJECUCIÓN                     ║
+║          Análisis de Sentimientos - Transporte Santiago                     ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+📋 ORDEN DE EJECUCIÓN:
+
+┌────────────────────────────────────────────────────────────────────────────┐
+│ PASO 1: Instalar Dependencias (Solo una vez)                               │
+└────────────────────────────────────────────────────────────────────────────┘
+
+Abrir terminal en la carpeta del proyecto y ejecutar:
+
+    pip install -r requirements.txt
+
+Tiempo estimado: 2-3 minutos
+
+
+┌────────────────────────────────────────────────────────────────────────────┐
+│ PASO 2: Entrenar el Modelo                                                │
+└────────────────────────────────────────────────────────────────────────────┘
+
+Ejecutar en la terminal:
+
+    python 1_entrenamiento_modelo.py
+
+✓ Carga datos
+✓ Entrena modelo LSTM
+✓ Guarda modelo y tokenizer
+✓ Genera gráficos
+
+Tiempo estimado: 5-10 minutos
+
+Archivos generados:
+  - modelo_sentimientos.h5
+  - tokenizer.pkl
+  - config.pkl
+  - metricas_entrenamiento.png
+  - matriz_confusion.png
+
+
+┌────────────────────────────────────────────────────────────────────────────┐
+│ PASO 3: Optimizar Modelo (OPCIONAL)                                       │
+└────────────────────────────────────────────────────────────────────────────┘
+
+Ejecutar en la terminal:
+
+    python 2_optimizacion_modelo.py
+
+✓ Entrena 3 modelos optimizados
+✓ Compara rendimiento
+✓ Guarda mejor modelo
+
+Tiempo estimado: 10-15 minutos
+
+Archivos generados:
+  - modelo_optimizado_final.h5
+  - comparacion_modelos.png
+  - comparacion_modelos.csv
+
+
+┌────────────────────────────────────────────────────────────────────────────┐
+│ PASO 4: Iniciar Servidor Flask                                            │
+└────────────────────────────────────────────────────────────────────────────┘
+
+Ejecutar en la terminal:
+
+    python 3_api_flask.py
+
+⚠️ IMPORTANTE: Dejar esta terminal abierta
+
+El servidor estará en: http://localhost:5000
+
+Endpoints disponibles:
+  - POST /predict         → Predicción de sentimiento
+  - POST /predict_batch   → Predicción múltiple
+  - GET  /health          → Estado del servidor
+  - GET  /stats           → Estadísticas del modelo
+
+
+┌────────────────────────────────────────────────────────────────────────────┐
+│ PASO 5: Abrir Interfaz Web                                                │
+└────────────────────────────────────────────────────────────────────────────┘
+
+Opción A: Hacer doble clic en el archivo:
+    4_interfaz_web.html
+
+Opción B: Abrir navegador y presionar Ctrl+O, luego seleccionar:
+    4_interfaz_web.html
+
+
+╔════════════════════════════════════════════════════════════════════════════╗
+║                              FLUJO COMPLETO                                 ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+Terminal 1:
+-----------
+> pip install -r requirements.txt
+> python 1_entrenamiento_modelo.py        # Esperar a que termine
+> python 2_optimizacion_modelo.py         # OPCIONAL - Esperar a que termine
+> python 3_api_flask.py                   # DEJAR CORRIENDO
+
+Terminal 2 o Navegador:
+----------------------
+> Abrir 4_interfaz_web.html en el navegador
+
+
+╔════════════════════════════════════════════════════════════════════════════╗
+║                          EJEMPLO DE USO FINAL                               ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+1. Usuario abre la página web (4_interfaz_web.html)
+2. Escribe una reseña:
+   "El metro estaba limpio y llegó a tiempo"
+3. Presiona "Analizar Sentimiento"
+4. El sistema muestra:
+   ✓ Sentimiento: POSITIVO
+   ✓ Confianza: 92.3%
+   ✓ Probabilidades:
+     - Positivo: 92.3%
+     - Neutro: 5.2%
+     - Negativo: 2.5%
+
+
+╔════════════════════════════════════════════════════════════════════════════╗
+║                        SOLUCIÓN DE PROBLEMAS                                ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+Problema: "No module named tensorflow"
+Solución: pip install -r requirements.txt
+
+Problema: "FileNotFoundError: transporte_santiago_clean.csv"
+Solución: Asegúrate de que el CSV esté en la misma carpeta
+
+Problema: "Connection refused" en la web
+Solución: Verifica que python 3_api_flask.py esté corriendo
+
+Problema: La interfaz no responde
+Solución: 
+  1. Abre la consola del navegador (F12)
+  2. Verifica que no haya errores
+  3. Asegúrate de que el servidor Flask esté en http://localhost:5000
+
+
+╔════════════════════════════════════════════════════════════════════════════╗
+║                         ARCHIVOS DEL PROYECTO                               ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+Archivos principales (debes tenerlos):
+  ✓ transporte_santiago_clean.csv
+  ✓ 1_entrenamiento_modelo.py
+  ✓ 2_optimizacion_modelo.py
+  ✓ 3_api_flask.py
+  ✓ 4_interfaz_web.html
+  ✓ requirements.txt
+  ✓ README.md
+
+Archivos generados (se crean al ejecutar):
+  • modelo_sentimientos.h5
+  • modelo_optimizado_final.h5
+  • tokenizer.pkl
+  • config.pkl
+  • *.png (gráficos)
+  • *.csv (resultados)
+
+
+╔════════════════════════════════════════════════════════════════════════════╗
+║                            NOTAS IMPORTANTES                                ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+✓ El Paso 1 solo se hace UNA VEZ (instalación de dependencias)
+✓ El Paso 2 genera el modelo, también UNA VEZ (o cuando quieras reentrenar)
+✓ El Paso 3 es OPCIONAL pero recomendado para mejor rendimiento
+✓ El Paso 4 debe estar SIEMPRE corriendo mientras uses la interfaz web
+✓ El Paso 5 es la interfaz que usará el usuario final
+
+
+╔════════════════════════════════════════════════════════════════════════════╗
+║                             ¡TODO LISTO! 🎉                                 ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+Para cualquier duda, consulta el archivo README.md con instrucciones detalladas.
+
+¡Disfruta analizando sentimientos del transporte de Santiago! 🚇✨
+
