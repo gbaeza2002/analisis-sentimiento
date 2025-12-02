@@ -30,7 +30,7 @@ Este proyecto consta de 4 archivos principales que implementan un sistema comple
 ### 1. Clonar o descargar el proyecto
 
 ```bash
-cd "C:\Users\Graciany\Desktop\Inacap 8\Machine Learning\ev 3 y 4"
+cd "C:\Users\Juanito\Desktop"
 ```
 
 ### 2. Crear entorno virtual (recomendado)
@@ -149,11 +149,6 @@ Abre el archivo HTML en tu navegador:
 - Abre tu navegador
 - Presiona `Ctrl + O` (o `Cmd + O` en Mac)
 - Selecciona el archivo `4_interfaz_web.html`
-
-**Opción 3 - Ruta directa:**
-```
-file:///C:/Users/Graciany/Desktop/Inacap%208/Machine%20Learning/ev%203%20y%204/4_interfaz_web.html
-```
 
 ### ¡Listo! 🎉
 
